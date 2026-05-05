@@ -1,0 +1,1001 @@
+Age,Gender,State,Rural_Urban,Monthly_Income_INR,BPL_Card,Ration_Card,Aadhar_Linked,Has_Bank_Account,Disability,Chronic_Illness,Lives_Alone,Widow_Widower,Family_Support,Num_Dependents,Land_Ownership,Education_Level,Years_At_Address,Applied_Before,Scheme_Name,Approval_Score,Approved
+66,Female,Madhya Pradesh,Semi-Urban,11964,No,No,No,Yes,No,Yes,Yes,No,None,1,No,Illiterate,33,Yes,Annapurna Scheme,46,0
+84,Male,Kerala,Semi-Urban,18431,Yes,No,Yes,No,No,No,No,No,Partial,4,No,Illiterate,14,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),66,1
+79,Female,West Bengal,Semi-Urban,15787,No,Yes,No,Yes,Yes,No,No,No,Partial,3,No,Secondary,36,No,Senior Citizen Savings Scheme (SCSS),72,1
+73,Male,Bihar,Urban,24253,Yes,No,Yes,No,No,Yes,Yes,No,None,4,No,Primary,8,No,Rashtriya Vayoshri Yojana,51,1
+67,Male,Tamil Nadu,Semi-Urban,12666,Yes,Yes,Yes,No,No,Yes,Yes,No,Partial,5,Yes,Primary,1,No,Varishtha Pension Bima Yojana,52,1
+60,Male,Kerala,Rural,502,No,Yes,Yes,Yes,No,No,No,Yes,None,0,Yes,Illiterate,15,No,Varishtha Pension Bima Yojana,56,1
+78,Female,Uttar Pradesh,Urban,10921,No,Yes,No,No,No,No,No,Yes,Full,3,No,Illiterate,13,Yes,Senior Citizen Savings Scheme (SCSS),42,0
+68,Female,Gujarat,Rural,13545,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Partial,3,No,Secondary,17,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),59,1
+60,Male,Tamil Nadu,Urban,13949,Yes,Yes,Yes,Yes,No,No,No,No,Full,5,Yes,Secondary,16,No,Varishtha Pension Bima Yojana,80,1
+75,Male,Tamil Nadu,Rural,17043,Yes,No,Yes,No,Yes,No,No,No,None,1,No,Illiterate,31,No,National Social Assistance Programme (NSAP),65,1
+75,Male,Karnataka,Semi-Urban,11835,Yes,No,Yes,Yes,No,No,No,No,None,2,Yes,Secondary,8,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),82,1
+75,Female,Bihar,Urban,16482,No,Yes,Yes,Yes,Yes,No,Yes,No,Full,0,Yes,Primary,3,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),26,0
+78,Female,West Bengal,Rural,17429,Yes,Yes,Yes,No,No,No,No,No,Full,0,No,Primary,17,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),68,1
+80,Female,Tamil Nadu,Semi-Urban,1060,No,Yes,Yes,No,No,No,No,Yes,None,0,Yes,Secondary,3,No,Varishtha Pension Bima Yojana,39,0
+81,Male,Uttar Pradesh,Urban,24190,No,No,No,Yes,No,No,No,No,Partial,1,Yes,Secondary,36,No,Varishtha Pension Bima Yojana,73,1
+75,Female,Tamil Nadu,Rural,22998,Yes,No,Yes,Yes,No,No,No,No,None,1,No,Illiterate,37,Yes,State Senior Citizen Pension Scheme,56,1
+71,Male,West Bengal,Urban,21699,No,Yes,Yes,Yes,Yes,Yes,No,No,None,5,No,Illiterate,26,No,Senior Citizen Savings Scheme (SCSS),88,1
+71,Male,Maharashtra,Rural,1081,No,No,Yes,Yes,No,Yes,Yes,No,Full,4,No,Illiterate,37,Yes,Annapurna Scheme,24,0
+74,Male,Karnataka,Urban,11151,Yes,Yes,Yes,Yes,No,No,No,No,Partial,3,No,Primary,1,No,Annapurna Scheme,70,1
+83,Female,West Bengal,Rural,16347,No,Yes,No,Yes,No,Yes,No,No,Partial,3,No,Primary,13,No,Annapurna Scheme,53,1
+77,Male,West Bengal,Rural,23132,No,Yes,No,Yes,Yes,No,No,No,Partial,3,No,Illiterate,24,No,Annapurna Scheme,50,1
+63,Female,Maharashtra,Semi-Urban,2143,Yes,Yes,No,Yes,No,Yes,No,No,Full,0,Yes,Secondary,36,Yes,Rashtriya Vayoshri Yojana,61,1
+68,Male,Karnataka,Semi-Urban,21330,No,Yes,No,Yes,Yes,No,Yes,No,None,0,No,Primary,5,No,National Social Assistance Programme (NSAP),40,0
+77,Male,Bihar,Semi-Urban,23625,No,Yes,Yes,Yes,No,No,No,No,Partial,4,No,Illiterate,22,No,Senior Citizen Savings Scheme (SCSS),92,1
+63,Female,Rajasthan,Rural,23803,Yes,Yes,Yes,Yes,No,No,No,No,None,1,No,Graduate,39,Yes,Annapurna Scheme,86,1
+84,Female,Maharashtra,Rural,5029,Yes,Yes,Yes,Yes,No,Yes,No,No,None,4,No,Illiterate,14,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),67,1
+75,Male,Bihar,Rural,7114,Yes,Yes,Yes,Yes,No,No,No,No,None,1,Yes,Primary,27,Yes,Senior Citizen Savings Scheme (SCSS),90,1
+80,Female,Tamil Nadu,Rural,19708,No,No,Yes,No,No,Yes,No,No,Full,0,No,Illiterate,26,No,Annapurna Scheme,36,0
+72,Male,Uttar Pradesh,Rural,10344,Yes,No,Yes,No,Yes,Yes,Yes,No,Full,4,No,Secondary,9,Yes,Annapurna Scheme,62,1
+63,Female,Maharashtra,Urban,4976,No,No,No,Yes,Yes,Yes,Yes,Yes,Partial,3,No,Primary,17,Yes,Senior Citizen Savings Scheme (SCSS),54,1
+64,Male,Uttar Pradesh,Rural,20914,No,Yes,Yes,Yes,No,No,No,Yes,Partial,3,Yes,Primary,17,No,Senior Citizen Savings Scheme (SCSS),100,1
+69,Male,Karnataka,Rural,4164,No,Yes,Yes,Yes,No,No,Yes,No,None,2,Yes,Illiterate,3,Yes,Varishtha Pension Bima Yojana,82,1
+78,Male,Gujarat,Rural,21508,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Partial,5,No,Primary,22,Yes,Rashtriya Vayoshri Yojana,55,1
+76,Female,Karnataka,Urban,13568,Yes,No,Yes,Yes,No,No,No,No,None,1,No,Graduate,23,Yes,State Senior Citizen Pension Scheme,57,1
+77,Female,Rajasthan,Rural,6882,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Full,3,Yes,Primary,18,No,State Senior Citizen Pension Scheme,61,1
+74,Female,Madhya Pradesh,Rural,15728,No,No,Yes,No,No,No,Yes,Yes,None,4,No,Primary,4,Yes,State Senior Citizen Pension Scheme,38,0
+82,Male,Tamil Nadu,Urban,2590,Yes,Yes,Yes,Yes,No,No,Yes,No,Full,5,No,Graduate,8,No,Rashtriya Vayoshri Yojana,64,1
+65,Female,Rajasthan,Urban,16608,No,Yes,Yes,No,No,No,No,No,Partial,2,No,Illiterate,10,No,Annapurna Scheme,26,0
+79,Male,Gujarat,Rural,10568,No,Yes,Yes,Yes,No,No,No,No,Full,1,No,Illiterate,35,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),22,0
+70,Male,Gujarat,Semi-Urban,22797,No,No,Yes,Yes,No,No,Yes,No,Full,0,Yes,Primary,38,No,Senior Citizen Savings Scheme (SCSS),90,1
+84,Male,Maharashtra,Urban,11246,Yes,Yes,Yes,Yes,No,No,No,No,Full,1,No,Illiterate,39,No,National Social Assistance Programme (NSAP),55,1
+64,Male,West Bengal,Rural,2336,Yes,Yes,Yes,No,No,No,No,No,Full,4,Yes,Illiterate,4,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),83,1
+78,Female,Karnataka,Urban,793,Yes,Yes,Yes,No,No,Yes,Yes,No,Partial,2,No,Primary,12,No,State Senior Citizen Pension Scheme,94,1
+83,Male,Madhya Pradesh,Rural,126,Yes,Yes,No,Yes,No,No,No,No,Full,0,No,Secondary,1,No,Varishtha Pension Bima Yojana,42,0
+74,Male,Bihar,Rural,9524,Yes,Yes,No,Yes,No,No,Yes,Yes,Partial,1,No,Primary,24,No,Senior Citizen Savings Scheme (SCSS),65,1
+76,Male,Rajasthan,Rural,19097,Yes,Yes,Yes,No,No,Yes,Yes,No,Partial,0,Yes,Illiterate,19,Yes,Annapurna Scheme,81,1
+72,Male,Madhya Pradesh,Rural,23570,Yes,Yes,No,Yes,No,No,No,No,Partial,3,No,Primary,10,No,Varishtha Pension Bima Yojana,60,1
+82,Male,Uttar Pradesh,Rural,19846,No,Yes,Yes,Yes,Yes,No,Yes,No,None,4,Yes,Secondary,32,Yes,Varishtha Pension Bima Yojana,100,1
+70,Female,Karnataka,Semi-Urban,22003,No,No,Yes,No,Yes,Yes,Yes,No,None,4,Yes,Illiterate,5,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),56,1
+62,Male,West Bengal,Urban,20875,No,No,Yes,Yes,No,No,No,No,None,0,No,Secondary,17,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),8,0
+67,Female,Bihar,Rural,23752,Yes,No,Yes,Yes,No,No,No,Yes,None,4,Yes,Illiterate,38,Yes,Senior Citizen Savings Scheme (SCSS),99,1
+81,Male,Bihar,Urban,15646,No,Yes,Yes,Yes,No,No,No,Yes,Full,5,No,Illiterate,36,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),25,0
+67,Male,Karnataka,Semi-Urban,24762,Yes,Yes,No,Yes,No,No,No,No,Full,3,Yes,Graduate,34,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),63,1
+68,Female,Maharashtra,Semi-Urban,22144,No,Yes,Yes,Yes,No,No,No,No,Full,5,No,Secondary,17,Yes,State Senior Citizen Pension Scheme,74,1
+71,Female,Madhya Pradesh,Urban,338,No,No,No,Yes,No,No,No,No,None,2,No,Secondary,7,Yes,Varishtha Pension Bima Yojana,56,1
+73,Male,Gujarat,Rural,24070,Yes,No,Yes,No,No,No,No,No,Full,2,No,Primary,34,No,Senior Citizen Savings Scheme (SCSS),61,1
+66,Male,Madhya Pradesh,Rural,6640,No,No,Yes,Yes,No,No,No,No,Full,1,No,Primary,32,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),79,1
+76,Male,Gujarat,Urban,12984,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Partial,2,No,Illiterate,37,No,Rashtriya Vayoshri Yojana,48,0
+74,Male,Maharashtra,Rural,24440,No,No,No,No,Yes,No,No,No,Partial,2,No,Illiterate,8,No,State Senior Citizen Pension Scheme,43,0
+72,Female,Kerala,Rural,7274,Yes,No,No,No,Yes,No,Yes,Yes,None,0,No,Primary,18,Yes,Rashtriya Vayoshri Yojana,57,1
+65,Male,Madhya Pradesh,Urban,892,No,No,No,Yes,No,No,No,No,None,2,Yes,Secondary,5,No,Rashtriya Vayoshri Yojana,29,0
+65,Female,Gujarat,Urban,5295,No,Yes,No,Yes,Yes,No,Yes,No,Full,5,No,Illiterate,27,Yes,National Social Assistance Programme (NSAP),38,0
+75,Female,Maharashtra,Semi-Urban,18088,Yes,Yes,No,Yes,Yes,No,No,Yes,None,1,No,Secondary,30,Yes,Annapurna Scheme,81,1
+73,Male,West Bengal,Semi-Urban,10177,Yes,Yes,Yes,Yes,No,No,No,No,Partial,5,No,Illiterate,28,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),83,1
+79,Female,Karnataka,Urban,17649,No,No,Yes,Yes,Yes,Yes,No,Yes,None,1,Yes,Primary,12,No,Senior Citizen Savings Scheme (SCSS),95,1
+74,Male,Tamil Nadu,Rural,11801,Yes,No,Yes,Yes,No,No,No,Yes,Partial,3,No,Secondary,3,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),100,1
+75,Male,Karnataka,Urban,16133,No,No,Yes,Yes,No,No,Yes,No,Full,0,Yes,Secondary,25,No,Rashtriya Vayoshri Yojana,19,0
+73,Female,Karnataka,Rural,6342,No,No,Yes,No,Yes,No,Yes,No,Full,0,No,Primary,22,No,State Senior Citizen Pension Scheme,52,1
+70,Female,Maharashtra,Rural,4167,No,No,Yes,No,No,No,No,Yes,Partial,5,No,Secondary,12,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),20,0
+81,Female,Karnataka,Urban,2720,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Partial,1,Yes,Illiterate,15,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),56,1
+67,Male,Tamil Nadu,Semi-Urban,17018,Yes,Yes,No,Yes,No,No,Yes,No,Full,3,No,Secondary,4,Yes,State Senior Citizen Pension Scheme,27,0
+68,Female,Kerala,Rural,4109,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,None,4,No,Secondary,18,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),69,1
+83,Male,Tamil Nadu,Urban,14025,Yes,No,Yes,Yes,Yes,No,No,No,None,4,No,Secondary,24,No,Senior Citizen Savings Scheme (SCSS),88,1
+63,Female,Gujarat,Urban,22015,No,Yes,No,Yes,No,No,No,Yes,None,4,Yes,Graduate,36,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),81,1
+73,Female,Uttar Pradesh,Rural,374,Yes,Yes,Yes,Yes,Yes,No,No,No,Partial,1,No,Primary,35,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),87,1
+71,Female,Karnataka,Rural,12588,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Partial,0,No,Illiterate,20,No,Rashtriya Vayoshri Yojana,84,1
+64,Female,Gujarat,Rural,3568,No,No,Yes,Yes,No,Yes,No,No,None,4,No,Primary,5,Yes,Rashtriya Vayoshri Yojana,36,0
+69,Female,Gujarat,Rural,2289,No,Yes,Yes,Yes,Yes,No,No,Yes,Partial,3,No,Secondary,8,Yes,Senior Citizen Savings Scheme (SCSS),62,1
+65,Male,Rajasthan,Urban,17582,No,Yes,No,Yes,No,No,No,No,Partial,0,No,Primary,19,No,National Social Assistance Programme (NSAP),35,0
+64,Male,Kerala,Semi-Urban,8125,No,Yes,Yes,No,No,No,Yes,No,Full,0,No,Primary,19,No,Annapurna Scheme,13,0
+82,Male,Maharashtra,Rural,1367,Yes,Yes,Yes,Yes,No,No,Yes,No,Partial,0,Yes,Primary,11,No,Annapurna Scheme,74,1
+61,Female,Bihar,Urban,9218,No,Yes,Yes,No,No,Yes,No,Yes,None,4,Yes,Secondary,21,Yes,National Social Assistance Programme (NSAP),44,0
+80,Female,Bihar,Rural,8906,Yes,No,Yes,Yes,Yes,No,No,No,Partial,2,No,Illiterate,30,No,State Senior Citizen Pension Scheme,48,0
+84,Female,West Bengal,Urban,15710,No,Yes,No,Yes,No,No,Yes,No,None,3,No,Secondary,13,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),33,0
+68,Male,Kerala,Rural,10617,Yes,No,No,Yes,No,Yes,No,No,Partial,3,No,Illiterate,5,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),46,0
+60,Male,Gujarat,Urban,16336,Yes,Yes,Yes,Yes,No,No,Yes,Yes,None,5,No,Primary,39,No,Rashtriya Vayoshri Yojana,53,1
+78,Female,Kerala,Rural,1125,No,Yes,Yes,Yes,Yes,Yes,Yes,No,None,5,Yes,Secondary,5,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),57,1
+65,Female,Uttar Pradesh,Semi-Urban,8258,No,Yes,Yes,Yes,No,No,Yes,Yes,Partial,5,No,Graduate,29,Yes,Senior Citizen Savings Scheme (SCSS),95,1
+69,Female,Bihar,Urban,3083,Yes,No,Yes,No,No,Yes,No,No,Partial,3,Yes,Illiterate,6,No,Annapurna Scheme,40,0
+80,Female,Rajasthan,Urban,9715,No,Yes,Yes,Yes,Yes,No,Yes,No,None,0,No,Primary,6,No,Rashtriya Vayoshri Yojana,39,0
+79,Female,Maharashtra,Rural,12329,No,Yes,Yes,Yes,No,No,No,No,None,0,Yes,Secondary,14,Yes,State Senior Citizen Pension Scheme,61,1
+84,Male,Rajasthan,Rural,20643,No,Yes,Yes,No,Yes,No,No,No,Full,4,No,Illiterate,12,No,Annapurna Scheme,47,0
+73,Female,Uttar Pradesh,Rural,19420,Yes,Yes,Yes,Yes,No,No,Yes,Yes,None,1,Yes,Secondary,15,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),82,1
+80,Male,Tamil Nadu,Semi-Urban,6406,No,Yes,Yes,No,Yes,Yes,No,No,Partial,3,Yes,Secondary,35,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),28,0
+66,Male,Rajasthan,Semi-Urban,3716,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Full,4,Yes,Illiterate,18,Yes,Varishtha Pension Bima Yojana,81,1
+62,Male,Gujarat,Rural,18739,Yes,No,Yes,No,Yes,No,Yes,No,Partial,3,No,Illiterate,17,No,Annapurna Scheme,31,0
+75,Male,Maharashtra,Urban,23561,No,Yes,Yes,No,Yes,Yes,No,Yes,Partial,0,No,Primary,1,Yes,Rashtriya Vayoshri Yojana,37,0
+84,Male,Maharashtra,Rural,7788,No,No,Yes,Yes,Yes,No,Yes,Yes,Partial,2,No,Primary,30,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),14,0
+65,Male,Maharashtra,Rural,17630,No,No,Yes,Yes,Yes,Yes,No,No,None,0,Yes,Illiterate,36,No,Rashtriya Vayoshri Yojana,47,0
+80,Female,Uttar Pradesh,Semi-Urban,16905,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Partial,3,No,Primary,21,Yes,State Senior Citizen Pension Scheme,66,1
+76,Female,Bihar,Urban,11182,Yes,No,Yes,No,No,Yes,No,No,Full,5,No,Secondary,2,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),72,1
+74,Male,West Bengal,Rural,20567,Yes,No,Yes,Yes,No,No,No,No,None,3,Yes,Primary,16,Yes,State Senior Citizen Pension Scheme,47,0
+60,Female,Madhya Pradesh,Semi-Urban,21727,No,Yes,Yes,Yes,No,No,Yes,Yes,Partial,4,No,Secondary,12,No,National Social Assistance Programme (NSAP),21,0
+80,Male,Karnataka,Urban,19018,No,Yes,Yes,Yes,No,Yes,No,Yes,Partial,5,No,Illiterate,21,No,Senior Citizen Savings Scheme (SCSS),92,1
+79,Male,West Bengal,Rural,10822,No,No,Yes,Yes,No,Yes,Yes,No,Partial,5,No,Primary,19,No,Senior Citizen Savings Scheme (SCSS),85,1
+80,Male,Karnataka,Rural,16063,No,No,Yes,Yes,No,No,Yes,No,Partial,2,Yes,Illiterate,6,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),19,0
+65,Male,West Bengal,Rural,14472,No,No,No,No,Yes,Yes,No,No,Full,4,No,Illiterate,35,No,State Senior Citizen Pension Scheme,29,0
+79,Male,Gujarat,Rural,15433,No,Yes,Yes,Yes,No,No,No,No,Full,5,No,Graduate,20,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),26,0
+69,Female,Rajasthan,Urban,9435,Yes,Yes,No,No,Yes,No,No,No,Partial,3,No,Primary,21,Yes,State Senior Citizen Pension Scheme,46,0
+65,Male,Uttar Pradesh,Rural,17055,No,No,Yes,No,No,Yes,No,No,Partial,4,Yes,Illiterate,24,No,Rashtriya Vayoshri Yojana,11,0
+84,Male,Bihar,Urban,6304,Yes,No,Yes,No,Yes,Yes,Yes,No,Partial,3,Yes,Primary,6,No,Senior Citizen Savings Scheme (SCSS),69,1
+80,Male,Uttar Pradesh,Urban,14357,No,No,Yes,Yes,No,Yes,No,Yes,Partial,5,Yes,Secondary,32,Yes,National Social Assistance Programme (NSAP),8,0
+73,Female,Rajasthan,Semi-Urban,5774,Yes,Yes,Yes,No,No,Yes,No,No,Partial,0,No,Illiterate,33,No,Senior Citizen Savings Scheme (SCSS),56,1
+79,Male,Bihar,Semi-Urban,18810,Yes,No,Yes,Yes,No,Yes,No,No,None,4,No,Primary,18,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),66,1
+61,Male,Tamil Nadu,Semi-Urban,11116,No,Yes,Yes,Yes,Yes,No,No,No,None,2,No,Illiterate,9,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),25,0
+60,Male,West Bengal,Rural,21492,No,Yes,Yes,No,No,No,Yes,No,None,2,Yes,Primary,5,No,Rashtriya Vayoshri Yojana,8,0
+79,Female,Uttar Pradesh,Semi-Urban,645,No,Yes,Yes,No,No,Yes,No,Yes,Partial,3,No,Primary,33,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),33,0
+78,Male,Uttar Pradesh,Rural,5433,No,No,Yes,Yes,No,Yes,No,No,Full,3,Yes,Secondary,39,Yes,Rashtriya Vayoshri Yojana,5,0
+67,Male,West Bengal,Urban,9794,No,No,Yes,Yes,No,No,Yes,No,Partial,3,No,Illiterate,18,No,State Senior Citizen Pension Scheme,46,0
+83,Female,Rajasthan,Rural,141,No,No,Yes,No,No,No,No,No,Partial,5,Yes,Illiterate,3,No,National Social Assistance Programme (NSAP),49,0
+72,Male,Bihar,Semi-Urban,11002,No,Yes,Yes,Yes,No,Yes,No,No,None,5,Yes,Illiterate,35,Yes,Rashtriya Vayoshri Yojana,13,0
+63,Male,Karnataka,Urban,17371,No,Yes,Yes,No,No,Yes,No,No,None,5,Yes,Illiterate,21,No,Rashtriya Vayoshri Yojana,2,0
+71,Male,Gujarat,Rural,2044,No,No,Yes,Yes,Yes,Yes,No,No,None,3,No,Graduate,29,Yes,National Social Assistance Programme (NSAP),45,0
+79,Male,Tamil Nadu,Rural,18230,No,Yes,Yes,Yes,Yes,Yes,No,No,Full,0,No,Secondary,17,Yes,Varishtha Pension Bima Yojana,97,1
+78,Female,Kerala,Semi-Urban,24000,No,No,Yes,Yes,No,Yes,No,No,Partial,5,No,Primary,33,No,Annapurna Scheme,26,0
+69,Male,Rajasthan,Rural,22760,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Partial,2,No,Illiterate,19,No,Annapurna Scheme,77,1
+71,Male,Maharashtra,Urban,22630,No,Yes,Yes,Yes,No,Yes,No,No,Full,1,Yes,Secondary,37,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),34,0
+76,Male,Kerala,Urban,24306,Yes,No,Yes,Yes,No,No,No,No,Partial,2,Yes,Primary,27,No,Senior Citizen Savings Scheme (SCSS),92,1
+75,Female,Madhya Pradesh,Urban,22785,Yes,No,Yes,Yes,No,Yes,Yes,Yes,None,0,Yes,Primary,18,No,Rashtriya Vayoshri Yojana,48,0
+80,Female,Kerala,Urban,3259,Yes,Yes,Yes,Yes,No,Yes,No,No,None,1,No,Secondary,34,Yes,National Social Assistance Programme (NSAP),93,1
+64,Female,Maharashtra,Rural,18990,Yes,No,Yes,Yes,Yes,No,No,Yes,None,0,No,Illiterate,12,Yes,Rashtriya Vayoshri Yojana,86,1
+72,Female,Gujarat,Rural,7069,Yes,Yes,Yes,Yes,No,No,No,No,None,2,Yes,Illiterate,37,No,Senior Citizen Savings Scheme (SCSS),94,1
+62,Male,Rajasthan,Urban,785,No,Yes,Yes,No,No,Yes,Yes,No,Partial,4,Yes,Primary,23,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),37,0
+78,Female,Maharashtra,Semi-Urban,340,Yes,No,Yes,Yes,Yes,No,No,No,Partial,4,Yes,Illiterate,18,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),68,1
+64,Male,Gujarat,Rural,18951,Yes,Yes,Yes,Yes,No,No,No,Yes,Full,3,No,Graduate,20,No,Annapurna Scheme,50,1
+76,Male,Tamil Nadu,Semi-Urban,4761,No,Yes,Yes,Yes,No,No,No,No,None,2,Yes,Primary,14,No,National Social Assistance Programme (NSAP),44,0
+74,Female,West Bengal,Rural,364,No,Yes,Yes,Yes,No,No,Yes,No,None,5,Yes,Primary,16,No,Varishtha Pension Bima Yojana,60,1
+62,Female,Kerala,Rural,22313,No,Yes,No,Yes,No,No,No,No,Partial,2,No,Secondary,3,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),70,1
+74,Male,Madhya Pradesh,Rural,12935,No,Yes,Yes,No,No,No,No,No,None,5,No,Primary,3,Yes,State Senior Citizen Pension Scheme,46,0
+72,Male,Tamil Nadu,Rural,5242,No,No,Yes,No,No,No,Yes,No,Partial,4,Yes,Illiterate,23,No,Senior Citizen Savings Scheme (SCSS),66,1
+80,Male,Maharashtra,Urban,15592,Yes,Yes,No,Yes,Yes,No,Yes,Yes,None,5,No,Secondary,14,No,National Social Assistance Programme (NSAP),79,1
+81,Female,Karnataka,Urban,1228,No,Yes,Yes,Yes,No,Yes,No,No,Full,3,No,Secondary,18,Yes,Rashtriya Vayoshri Yojana,42,0
+67,Male,Rajasthan,Rural,22852,No,No,No,No,Yes,No,No,Yes,Partial,3,No,Illiterate,12,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),5,0
+84,Female,West Bengal,Rural,6318,Yes,Yes,Yes,No,No,No,No,No,Full,0,No,Secondary,37,No,State Senior Citizen Pension Scheme,68,1
+62,Male,Uttar Pradesh,Rural,7935,Yes,No,Yes,No,No,No,Yes,No,Full,0,No,Primary,23,No,National Social Assistance Programme (NSAP),47,0
+66,Female,Uttar Pradesh,Rural,23554,Yes,Yes,Yes,Yes,No,Yes,No,No,Full,4,Yes,Illiterate,10,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),81,1
+81,Male,Karnataka,Urban,4493,Yes,Yes,Yes,Yes,No,No,No,No,None,1,No,Primary,17,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),74,1
+74,Female,Bihar,Urban,15493,Yes,No,Yes,Yes,No,No,Yes,No,Partial,2,No,Illiterate,32,No,National Social Assistance Programme (NSAP),47,0
+72,Female,Karnataka,Urban,12903,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Partial,0,Yes,Secondary,32,No,Senior Citizen Savings Scheme (SCSS),100,1
+66,Female,Bihar,Urban,25,No,No,No,No,No,No,Yes,Yes,Full,2,Yes,Primary,31,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),31,0
+77,Male,Karnataka,Urban,5939,Yes,No,No,Yes,Yes,No,No,No,Partial,4,No,Secondary,13,No,State Senior Citizen Pension Scheme,60,1
+67,Female,Maharashtra,Rural,24272,No,No,Yes,Yes,No,Yes,No,Yes,None,2,No,Graduate,19,Yes,National Social Assistance Programme (NSAP),32,0
+65,Female,Tamil Nadu,Rural,3642,Yes,Yes,Yes,No,No,No,No,No,Partial,3,No,Graduate,24,No,State Senior Citizen Pension Scheme,100,1
+68,Male,Kerala,Semi-Urban,20003,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Partial,2,No,Illiterate,10,No,National Social Assistance Programme (NSAP),56,1
+78,Male,Bihar,Urban,20806,Yes,Yes,Yes,No,No,Yes,No,No,Partial,4,Yes,Graduate,1,Yes,Senior Citizen Savings Scheme (SCSS),79,1
+82,Female,Bihar,Rural,20584,Yes,Yes,Yes,Yes,No,No,Yes,No,Partial,2,No,Illiterate,7,No,National Social Assistance Programme (NSAP),62,1
+64,Male,Karnataka,Urban,11030,No,Yes,Yes,Yes,No,Yes,Yes,No,Partial,5,No,Illiterate,3,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),3,0
+61,Male,Madhya Pradesh,Urban,10775,No,No,Yes,Yes,Yes,No,No,Yes,Partial,4,Yes,Illiterate,37,No,State Senior Citizen Pension Scheme,51,1
+65,Male,Karnataka,Semi-Urban,5634,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Partial,1,No,Secondary,14,No,Annapurna Scheme,39,0
+81,Female,West Bengal,Rural,5141,Yes,Yes,No,Yes,No,No,No,No,Full,5,Yes,Primary,4,Yes,Varishtha Pension Bima Yojana,79,1
+65,Male,Maharashtra,Semi-Urban,5310,No,No,No,No,No,Yes,No,Yes,Full,1,No,Secondary,29,Yes,Rashtriya Vayoshri Yojana,9,0
+79,Male,Tamil Nadu,Rural,3408,No,Yes,Yes,No,No,No,No,No,Partial,3,Yes,Primary,33,No,National Social Assistance Programme (NSAP),48,0
+83,Male,Tamil Nadu,Semi-Urban,4997,No,Yes,Yes,Yes,No,No,Yes,No,Full,5,Yes,Secondary,20,Yes,National Social Assistance Programme (NSAP),21,0
+83,Female,Tamil Nadu,Rural,20792,No,Yes,Yes,Yes,Yes,No,No,No,Full,3,Yes,Secondary,12,Yes,National Social Assistance Programme (NSAP),33,0
+64,Female,Madhya Pradesh,Rural,19488,Yes,No,Yes,Yes,No,Yes,No,No,Partial,3,No,Illiterate,29,Yes,Annapurna Scheme,47,0
+69,Male,Bihar,Urban,22745,No,Yes,Yes,Yes,No,No,Yes,No,Partial,0,Yes,Graduate,34,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),24,0
+65,Female,Kerala,Urban,1518,No,No,Yes,Yes,Yes,Yes,Yes,No,Partial,5,Yes,Primary,6,No,Senior Citizen Savings Scheme (SCSS),66,1
+63,Male,Tamil Nadu,Semi-Urban,9369,Yes,Yes,Yes,No,No,No,Yes,No,Full,0,No,Illiterate,9,Yes,State Senior Citizen Pension Scheme,63,1
+68,Male,Kerala,Urban,23455,No,Yes,Yes,Yes,No,No,Yes,Yes,None,0,No,Primary,26,No,Varishtha Pension Bima Yojana,85,1
+84,Male,Kerala,Rural,4017,No,Yes,Yes,No,Yes,Yes,Yes,No,None,5,Yes,Secondary,3,Yes,Rashtriya Vayoshri Yojana,65,1
+77,Female,West Bengal,Semi-Urban,1361,No,Yes,Yes,Yes,No,No,No,No,Partial,2,No,Illiterate,6,Yes,National Social Assistance Programme (NSAP),45,0
+81,Male,Bihar,Rural,18257,No,No,Yes,Yes,No,No,No,Yes,Partial,2,No,Secondary,11,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),11,0
+70,Female,Madhya Pradesh,Urban,8003,Yes,No,No,Yes,Yes,Yes,No,No,Full,4,Yes,Primary,20,No,Annapurna Scheme,40,0
+63,Female,Madhya Pradesh,Semi-Urban,21225,No,Yes,Yes,No,No,Yes,No,No,Partial,4,No,Secondary,33,No,National Social Assistance Programme (NSAP),25,0
+78,Male,Tamil Nadu,Urban,23590,Yes,Yes,Yes,No,No,Yes,No,No,Full,0,No,Secondary,23,Yes,State Senior Citizen Pension Scheme,61,1
+64,Female,Uttar Pradesh,Rural,13917,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,None,2,Yes,Secondary,19,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),57,1
+70,Male,Bihar,Urban,15534,No,Yes,Yes,Yes,No,Yes,No,No,None,5,Yes,Secondary,29,No,Annapurna Scheme,66,1
+66,Male,Gujarat,Rural,15810,Yes,No,Yes,Yes,No,No,No,No,None,4,No,Secondary,28,Yes,Varishtha Pension Bima Yojana,100,1
+68,Male,Tamil Nadu,Rural,6773,No,No,No,No,No,No,Yes,Yes,Partial,0,Yes,Secondary,22,Yes,State Senior Citizen Pension Scheme,32,0
+63,Male,Karnataka,Urban,11064,No,Yes,Yes,No,No,No,No,No,Full,2,Yes,Illiterate,4,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),65,1
+70,Female,Maharashtra,Rural,15240,Yes,Yes,Yes,Yes,No,No,No,No,Full,4,No,Illiterate,19,No,Annapurna Scheme,71,1
+68,Male,Rajasthan,Rural,2972,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Full,1,No,Secondary,2,No,State Senior Citizen Pension Scheme,86,1
+70,Male,Maharashtra,Rural,20185,No,No,Yes,Yes,No,No,No,No,None,2,No,Secondary,28,Yes,Varishtha Pension Bima Yojana,93,1
+66,Female,Kerala,Rural,19430,No,Yes,Yes,No,No,Yes,No,No,Full,3,No,Secondary,32,Yes,Rashtriya Vayoshri Yojana,13,0
+77,Female,Rajasthan,Semi-Urban,2103,Yes,No,No,Yes,No,No,No,No,None,5,No,Secondary,31,No,Rashtriya Vayoshri Yojana,52,1
+72,Male,Tamil Nadu,Urban,12638,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Full,3,No,Primary,32,Yes,Varishtha Pension Bima Yojana,100,1
+62,Male,Gujarat,Rural,10776,Yes,No,Yes,Yes,No,No,No,No,Partial,2,No,Illiterate,21,No,Varishtha Pension Bima Yojana,91,1
+69,Female,Rajasthan,Rural,14232,No,Yes,Yes,Yes,No,Yes,No,No,None,4,No,Secondary,22,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),28,0
+60,Male,Madhya Pradesh,Urban,9941,No,Yes,Yes,Yes,No,Yes,No,Yes,None,3,Yes,Secondary,26,No,Varishtha Pension Bima Yojana,79,1
+76,Female,Uttar Pradesh,Rural,20259,Yes,No,No,Yes,No,No,Yes,No,None,3,Yes,Secondary,27,No,Rashtriya Vayoshri Yojana,38,0
+62,Male,Karnataka,Semi-Urban,10020,No,No,No,Yes,No,No,No,No,None,4,Yes,Secondary,19,No,Varishtha Pension Bima Yojana,66,1
+71,Female,Uttar Pradesh,Rural,4145,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Full,3,No,Graduate,30,Yes,National Social Assistance Programme (NSAP),71,1
+63,Male,Karnataka,Urban,18532,Yes,Yes,No,Yes,No,No,No,No,None,2,Yes,Graduate,24,Yes,Varishtha Pension Bima Yojana,91,1
+60,Male,Kerala,Semi-Urban,4920,No,Yes,Yes,Yes,Yes,No,No,Yes,Partial,1,No,Illiterate,9,No,Rashtriya Vayoshri Yojana,72,1
+72,Female,Bihar,Semi-Urban,446,No,Yes,No,Yes,No,No,No,No,None,0,No,Secondary,6,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),43,0
+81,Female,West Bengal,Semi-Urban,13383,Yes,No,Yes,Yes,No,Yes,Yes,No,None,5,Yes,Illiterate,8,No,Annapurna Scheme,67,1
+69,Male,Maharashtra,Rural,9018,No,No,Yes,Yes,No,Yes,Yes,No,None,5,No,Illiterate,13,No,Varishtha Pension Bima Yojana,75,1
+74,Male,Maharashtra,Rural,16279,No,Yes,Yes,Yes,No,No,Yes,No,None,4,No,Illiterate,18,Yes,Varishtha Pension Bima Yojana,100,1
+77,Male,Uttar Pradesh,Rural,2828,No,Yes,Yes,Yes,No,No,Yes,No,Partial,4,No,Illiterate,1,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),55,1
+68,Female,Maharashtra,Semi-Urban,19692,Yes,No,Yes,Yes,No,No,Yes,No,Full,2,Yes,Primary,23,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),85,1
+64,Male,Tamil Nadu,Rural,4917,Yes,Yes,Yes,Yes,Yes,No,No,No,None,3,Yes,Illiterate,38,Yes,Varishtha Pension Bima Yojana,68,1
+81,Female,Maharashtra,Rural,11939,No,Yes,Yes,Yes,Yes,No,No,Yes,Full,5,Yes,Primary,33,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),100,1
+77,Female,Rajasthan,Urban,11755,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Partial,1,No,Illiterate,10,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),82,1
+75,Male,Tamil Nadu,Urban,12392,No,Yes,Yes,No,No,No,No,Yes,Full,0,Yes,Secondary,20,No,Varishtha Pension Bima Yojana,50,1
+79,Female,Kerala,Urban,249,Yes,Yes,Yes,Yes,No,Yes,No,No,Partial,3,Yes,Primary,3,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),99,1
+76,Female,West Bengal,Urban,4298,No,Yes,Yes,Yes,Yes,Yes,No,No,Full,2,Yes,Illiterate,28,Yes,Rashtriya Vayoshri Yojana,67,1
+67,Male,Rajasthan,Rural,8923,No,Yes,Yes,Yes,Yes,No,No,Yes,None,0,Yes,Illiterate,21,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),27,0
+72,Female,Madhya Pradesh,Rural,6845,No,Yes,No,Yes,No,Yes,Yes,No,Partial,5,No,Primary,31,No,State Senior Citizen Pension Scheme,45,0
+64,Female,Kerala,Rural,24368,Yes,No,No,Yes,No,No,No,No,Partial,0,No,Illiterate,15,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),41,0
+62,Male,Tamil Nadu,Urban,18323,No,Yes,Yes,No,No,Yes,No,Yes,Partial,2,Yes,Primary,15,No,Rashtriya Vayoshri Yojana,15,0
+75,Female,Karnataka,Rural,4524,Yes,No,Yes,Yes,No,Yes,No,No,Full,4,Yes,Illiterate,16,No,Varishtha Pension Bima Yojana,67,1
+77,Male,Gujarat,Rural,16806,No,No,Yes,No,No,Yes,Yes,No,Full,4,No,Primary,32,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),10,0
+75,Female,Tamil Nadu,Rural,19561,Yes,No,Yes,Yes,No,No,No,Yes,Partial,2,No,Secondary,3,No,State Senior Citizen Pension Scheme,43,0
+60,Female,Maharashtra,Semi-Urban,14586,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Partial,1,No,Illiterate,30,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),13,0
+62,Female,Uttar Pradesh,Urban,9993,Yes,Yes,Yes,No,Yes,No,No,No,None,0,No,Illiterate,18,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),65,1
+65,Male,Kerala,Rural,16459,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Partial,5,No,Primary,17,No,Varishtha Pension Bima Yojana,79,1
+75,Female,Rajasthan,Rural,15972,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Partial,5,Yes,Primary,29,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),58,1
+61,Female,Uttar Pradesh,Urban,7108,No,Yes,Yes,No,No,No,Yes,No,Full,3,Yes,Illiterate,15,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),3,0
+77,Female,Gujarat,Urban,23165,No,Yes,Yes,No,Yes,Yes,Yes,No,Partial,2,No,Illiterate,31,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),16,0
+79,Female,Uttar Pradesh,Rural,22721,Yes,No,Yes,Yes,No,No,No,Yes,Partial,4,No,Graduate,33,No,Varishtha Pension Bima Yojana,89,1
+80,Female,West Bengal,Rural,21889,No,No,No,Yes,No,Yes,Yes,Yes,Full,1,Yes,Illiterate,30,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),69,1
+69,Female,Maharashtra,Rural,9036,No,No,Yes,Yes,No,No,Yes,Yes,None,0,No,Illiterate,9,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),81,1
+75,Female,West Bengal,Rural,20539,No,Yes,Yes,Yes,No,No,No,Yes,Full,3,Yes,Primary,14,Yes,Varishtha Pension Bima Yojana,91,1
+71,Female,Madhya Pradesh,Rural,5573,No,No,Yes,Yes,Yes,No,No,No,Full,3,No,Graduate,5,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),18,0
+66,Male,Rajasthan,Urban,10635,Yes,No,Yes,Yes,No,Yes,No,Yes,None,3,No,Illiterate,14,No,Varishtha Pension Bima Yojana,77,1
+76,Female,Tamil Nadu,Rural,5229,Yes,No,No,No,No,Yes,No,Yes,Partial,5,Yes,Primary,1,Yes,Rashtriya Vayoshri Yojana,35,0
+66,Male,Rajasthan,Urban,17751,Yes,Yes,No,No,Yes,No,Yes,Yes,Partial,0,No,Primary,33,No,Rashtriya Vayoshri Yojana,66,1
+71,Female,Karnataka,Rural,3144,No,Yes,Yes,Yes,No,No,No,Yes,Partial,3,No,Secondary,8,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),25,0
+72,Female,Bihar,Urban,13331,No,Yes,Yes,Yes,No,No,No,No,None,5,Yes,Illiterate,28,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),100,1
+81,Male,Madhya Pradesh,Urban,262,No,Yes,Yes,Yes,No,Yes,Yes,No,Partial,4,No,Primary,4,No,State Senior Citizen Pension Scheme,88,1
+70,Female,Rajasthan,Rural,14312,Yes,Yes,Yes,No,Yes,No,No,No,None,5,Yes,Primary,30,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),78,1
+83,Male,Tamil Nadu,Urban,14693,Yes,No,Yes,Yes,No,No,No,No,Full,0,No,Illiterate,38,No,State Senior Citizen Pension Scheme,56,1
+80,Female,Uttar Pradesh,Urban,1539,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Full,2,No,Primary,18,No,Annapurna Scheme,27,0
+74,Male,Karnataka,Semi-Urban,20900,Yes,No,Yes,Yes,No,Yes,No,No,None,3,No,Secondary,1,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),67,1
+65,Female,Madhya Pradesh,Semi-Urban,11927,Yes,Yes,No,No,No,No,No,No,Partial,5,No,Secondary,33,Yes,State Senior Citizen Pension Scheme,41,0
+79,Male,Gujarat,Urban,16555,Yes,No,Yes,Yes,No,Yes,No,No,Partial,2,Yes,Illiterate,22,Yes,Senior Citizen Savings Scheme (SCSS),99,1
+84,Male,Bihar,Urban,11348,Yes,Yes,Yes,Yes,No,No,No,No,Partial,5,No,Illiterate,10,No,Annapurna Scheme,61,1
+74,Male,Tamil Nadu,Urban,2395,Yes,Yes,Yes,No,No,No,No,No,Full,3,Yes,Graduate,16,Yes,Senior Citizen Savings Scheme (SCSS),48,0
+72,Male,Bihar,Rural,6470,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,None,0,No,Primary,14,Yes,State Senior Citizen Pension Scheme,70,1
+65,Male,Gujarat,Rural,5649,No,Yes,Yes,Yes,Yes,Yes,Yes,No,None,0,Yes,Illiterate,34,Yes,National Social Assistance Programme (NSAP),35,0
+75,Female,West Bengal,Urban,19037,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Partial,3,Yes,Illiterate,35,Yes,Varishtha Pension Bima Yojana,100,1
+81,Male,Madhya Pradesh,Rural,10472,No,Yes,Yes,Yes,No,No,No,Yes,Full,2,Yes,Illiterate,37,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),17,0
+67,Female,Rajasthan,Rural,15997,No,No,No,Yes,No,Yes,Yes,No,None,5,Yes,Primary,23,No,Varishtha Pension Bima Yojana,70,1
+82,Female,Uttar Pradesh,Rural,5974,Yes,Yes,Yes,Yes,No,Yes,Yes,No,None,1,No,Illiterate,31,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),62,1
+72,Male,West Bengal,Rural,14436,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Partial,5,No,Illiterate,35,Yes,Annapurna Scheme,51,1
+79,Male,Madhya Pradesh,Rural,17442,No,No,Yes,No,Yes,Yes,Yes,Yes,Full,2,No,Primary,33,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),82,1
+61,Male,Rajasthan,Semi-Urban,2068,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Partial,3,Yes,Illiterate,9,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),79,1
+62,Male,Karnataka,Rural,3332,No,Yes,Yes,No,No,No,No,Yes,Full,2,Yes,Graduate,35,No,National Social Assistance Programme (NSAP),48,0
+83,Male,Gujarat,Urban,24059,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Full,4,No,Illiterate,20,No,Varishtha Pension Bima Yojana,76,1
+84,Male,Kerala,Semi-Urban,11110,No,Yes,Yes,Yes,No,No,No,No,Partial,2,No,Illiterate,4,No,State Senior Citizen Pension Scheme,47,0
+82,Female,Maharashtra,Semi-Urban,5586,No,Yes,Yes,Yes,No,No,Yes,Yes,None,3,Yes,Primary,10,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),42,0
+82,Female,Bihar,Urban,1462,No,No,Yes,Yes,No,No,No,No,Full,2,No,Illiterate,8,No,State Senior Citizen Pension Scheme,81,1
+68,Male,Maharashtra,Urban,2716,No,Yes,Yes,No,No,Yes,Yes,No,None,5,No,Illiterate,33,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),33,0
+76,Male,Gujarat,Semi-Urban,9775,No,No,Yes,No,No,Yes,Yes,No,Partial,3,Yes,Secondary,15,No,Rashtriya Vayoshri Yojana,17,0
+63,Male,Madhya Pradesh,Rural,20046,Yes,No,Yes,No,No,Yes,Yes,No,None,4,Yes,Primary,34,Yes,Rashtriya Vayoshri Yojana,40,0
+73,Female,Rajasthan,Semi-Urban,13668,No,Yes,Yes,Yes,No,Yes,No,No,None,0,No,Secondary,39,Yes,Senior Citizen Savings Scheme (SCSS),86,1
+84,Male,Gujarat,Rural,14783,Yes,No,Yes,Yes,Yes,No,Yes,Yes,None,5,No,Illiterate,18,Yes,National Social Assistance Programme (NSAP),50,1
+83,Female,Karnataka,Rural,10364,Yes,Yes,Yes,Yes,No,No,No,No,None,1,No,Illiterate,18,Yes,National Social Assistance Programme (NSAP),75,1
+66,Male,Kerala,Semi-Urban,13264,No,Yes,Yes,No,No,No,Yes,No,Full,5,No,Primary,29,No,Senior Citizen Savings Scheme (SCSS),64,1
+71,Female,Tamil Nadu,Rural,11461,Yes,Yes,Yes,Yes,No,No,Yes,No,None,5,Yes,Illiterate,22,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),98,1
+68,Female,Uttar Pradesh,Semi-Urban,6080,No,No,Yes,Yes,Yes,No,Yes,No,None,2,No,Illiterate,1,Yes,State Senior Citizen Pension Scheme,34,0
+60,Male,Maharashtra,Urban,22746,No,Yes,No,Yes,Yes,No,No,No,None,2,No,Illiterate,15,No,National Social Assistance Programme (NSAP),43,0
+73,Female,West Bengal,Rural,21087,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Full,4,No,Secondary,23,Yes,State Senior Citizen Pension Scheme,71,1
+60,Male,Karnataka,Urban,10860,No,Yes,Yes,Yes,Yes,No,No,No,Partial,5,No,Secondary,33,No,National Social Assistance Programme (NSAP),22,0
+77,Male,West Bengal,Rural,17000,Yes,Yes,Yes,Yes,No,No,No,No,Partial,3,No,Illiterate,12,Yes,State Senior Citizen Pension Scheme,74,1
+76,Female,Uttar Pradesh,Rural,17849,Yes,Yes,Yes,Yes,Yes,Yes,No,No,None,2,No,Secondary,24,Yes,Rashtriya Vayoshri Yojana,86,1
+83,Male,Bihar,Rural,19585,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Partial,2,No,Illiterate,17,Yes,Senior Citizen Savings Scheme (SCSS),84,1
+72,Female,Maharashtra,Semi-Urban,18504,No,Yes,Yes,Yes,Yes,No,Yes,No,Partial,2,Yes,Primary,25,No,Annapurna Scheme,41,0
+77,Female,Gujarat,Rural,14785,No,No,Yes,Yes,No,No,Yes,No,Full,2,No,Illiterate,36,No,Senior Citizen Savings Scheme (SCSS),80,1
+76,Male,Kerala,Rural,18895,Yes,Yes,Yes,Yes,No,No,No,No,Partial,1,Yes,Primary,3,Yes,Senior Citizen Savings Scheme (SCSS),100,1
+61,Female,Maharashtra,Semi-Urban,21209,No,No,Yes,Yes,No,Yes,Yes,No,None,1,Yes,Illiterate,2,No,Senior Citizen Savings Scheme (SCSS),92,1
+82,Female,Madhya Pradesh,Rural,7489,No,No,Yes,No,No,No,Yes,No,Partial,3,Yes,Primary,32,Yes,Senior Citizen Savings Scheme (SCSS),70,1
+64,Female,West Bengal,Semi-Urban,11332,Yes,Yes,Yes,Yes,No,No,Yes,No,Partial,1,Yes,Primary,24,No,Rashtriya Vayoshri Yojana,53,1
+69,Female,Rajasthan,Semi-Urban,363,Yes,Yes,Yes,Yes,No,No,No,No,Full,3,No,Secondary,18,No,Varishtha Pension Bima Yojana,66,1
+69,Female,Rajasthan,Rural,4732,No,No,Yes,Yes,No,No,No,No,Partial,4,No,Primary,14,Yes,Senior Citizen Savings Scheme (SCSS),66,1
+77,Female,West Bengal,Rural,11283,No,Yes,Yes,Yes,No,No,Yes,No,Partial,5,Yes,Illiterate,10,No,Varishtha Pension Bima Yojana,80,1
+80,Male,West Bengal,Urban,2007,No,Yes,No,Yes,No,Yes,No,Yes,None,3,Yes,Secondary,23,No,Rashtriya Vayoshri Yojana,22,0
+60,Male,Uttar Pradesh,Semi-Urban,12817,Yes,No,Yes,No,No,No,No,No,Partial,4,Yes,Illiterate,2,No,National Social Assistance Programme (NSAP),54,1
+72,Female,Bihar,Rural,16195,No,Yes,Yes,Yes,No,Yes,Yes,Yes,None,4,Yes,Illiterate,13,No,Senior Citizen Savings Scheme (SCSS),97,1
+71,Female,Uttar Pradesh,Rural,10828,No,No,Yes,Yes,No,Yes,Yes,No,Partial,3,Yes,Secondary,13,No,State Senior Citizen Pension Scheme,59,1
+69,Female,West Bengal,Rural,5159,Yes,No,Yes,Yes,Yes,Yes,No,Yes,None,4,No,Primary,39,Yes,Annapurna Scheme,90,1
+63,Female,Gujarat,Urban,13161,Yes,No,Yes,No,No,Yes,No,No,Partial,3,No,Illiterate,14,No,State Senior Citizen Pension Scheme,45,0
+66,Female,Bihar,Rural,17607,No,No,No,Yes,No,Yes,Yes,No,Partial,3,Yes,Illiterate,23,Yes,Senior Citizen Savings Scheme (SCSS),77,1
+68,Male,Gujarat,Rural,4753,No,Yes,Yes,Yes,No,No,No,Yes,Partial,3,Yes,Primary,39,Yes,Senior Citizen Savings Scheme (SCSS),67,1
+73,Female,Rajasthan,Rural,8102,Yes,Yes,Yes,Yes,No,No,No,No,Partial,5,Yes,Illiterate,34,No,Rashtriya Vayoshri Yojana,55,1
+84,Male,Karnataka,Rural,15823,No,Yes,Yes,Yes,No,Yes,No,Yes,Full,3,No,Illiterate,23,No,Rashtriya Vayoshri Yojana,20,0
+64,Male,Maharashtra,Rural,3057,No,Yes,Yes,Yes,No,No,No,No,Full,0,No,Primary,10,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),6,0
+64,Female,Kerala,Rural,13833,No,Yes,Yes,Yes,No,No,Yes,No,None,0,Yes,Secondary,38,Yes,Annapurna Scheme,57,1
+60,Male,Madhya Pradesh,Rural,6752,No,No,Yes,Yes,No,Yes,No,No,Full,4,No,Primary,38,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),67,1
+74,Female,Bihar,Semi-Urban,5724,No,Yes,Yes,No,No,Yes,No,No,Partial,5,No,Primary,23,Yes,Annapurna Scheme,41,0
+82,Male,Maharashtra,Semi-Urban,10748,No,Yes,Yes,Yes,No,No,Yes,No,Partial,1,Yes,Graduate,7,No,Varishtha Pension Bima Yojana,87,1
+63,Female,Bihar,Rural,7837,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Partial,1,No,Secondary,15,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),2,0
+81,Male,Tamil Nadu,Urban,17483,No,No,Yes,Yes,Yes,Yes,No,No,None,1,Yes,Illiterate,29,No,State Senior Citizen Pension Scheme,46,0
+66,Female,Uttar Pradesh,Rural,15867,No,No,No,Yes,No,No,No,No,Full,5,Yes,Graduate,14,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),24,0
+65,Male,Karnataka,Urban,24014,Yes,No,Yes,Yes,No,No,Yes,No,None,1,Yes,Illiterate,7,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),61,1
+82,Female,Rajasthan,Rural,15857,No,Yes,No,No,No,No,Yes,No,Full,2,No,Illiterate,17,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),48,0
+69,Male,Madhya Pradesh,Urban,22032,Yes,Yes,Yes,Yes,No,Yes,No,No,None,2,No,Primary,35,Yes,National Social Assistance Programme (NSAP),72,1
+72,Female,Rajasthan,Semi-Urban,5904,Yes,Yes,Yes,No,Yes,No,No,No,None,1,Yes,Secondary,12,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),31,0
+72,Male,Bihar,Urban,10932,No,Yes,Yes,Yes,No,Yes,No,Yes,Partial,4,Yes,Primary,34,Yes,National Social Assistance Programme (NSAP),32,0
+66,Male,Uttar Pradesh,Semi-Urban,1093,Yes,No,Yes,Yes,No,No,Yes,No,None,5,No,Primary,22,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),66,1
+67,Male,Maharashtra,Rural,5408,No,Yes,No,Yes,No,Yes,Yes,No,Partial,1,Yes,Illiterate,38,Yes,Senior Citizen Savings Scheme (SCSS),87,1
+68,Female,Gujarat,Semi-Urban,19830,Yes,No,Yes,Yes,Yes,No,No,No,Partial,1,Yes,Illiterate,15,Yes,Varishtha Pension Bima Yojana,100,1
+68,Female,Rajasthan,Rural,4732,Yes,Yes,Yes,No,No,No,No,No,Partial,2,No,Primary,36,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),35,0
+62,Male,West Bengal,Urban,2944,No,Yes,Yes,Yes,No,Yes,Yes,No,Full,0,No,Secondary,12,No,Annapurna Scheme,19,0
+65,Female,Maharashtra,Urban,16770,No,Yes,Yes,Yes,No,Yes,No,No,None,2,Yes,Secondary,13,Yes,State Senior Citizen Pension Scheme,61,1
+81,Male,Rajasthan,Urban,11353,Yes,No,Yes,No,No,No,No,No,Partial,2,Yes,Illiterate,31,No,Annapurna Scheme,48,0
+74,Female,Kerala,Rural,20981,Yes,Yes,No,Yes,Yes,Yes,Yes,Yes,Full,5,Yes,Primary,27,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),73,1
+76,Male,Madhya Pradesh,Rural,726,No,Yes,Yes,Yes,No,No,No,No,Partial,0,No,Secondary,6,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),61,1
+77,Male,Uttar Pradesh,Rural,2251,No,Yes,Yes,Yes,No,No,No,Yes,Partial,5,Yes,Illiterate,26,No,Annapurna Scheme,44,0
+62,Female,Karnataka,Rural,16335,Yes,No,No,No,No,Yes,Yes,No,Partial,2,No,Primary,34,Yes,Senior Citizen Savings Scheme (SCSS),41,0
+66,Male,West Bengal,Semi-Urban,2096,No,Yes,Yes,No,Yes,Yes,No,Yes,Full,3,No,Illiterate,36,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),58,1
+60,Male,Tamil Nadu,Rural,11797,No,Yes,Yes,Yes,No,Yes,No,Yes,None,0,Yes,Illiterate,39,Yes,National Social Assistance Programme (NSAP),46,0
+75,Female,Tamil Nadu,Semi-Urban,5192,Yes,No,Yes,Yes,No,Yes,Yes,No,Partial,2,Yes,Primary,16,No,Senior Citizen Savings Scheme (SCSS),100,1
+82,Female,Tamil Nadu,Rural,8697,No,No,Yes,No,No,No,Yes,No,None,5,Yes,Secondary,29,No,Rashtriya Vayoshri Yojana,17,0
+84,Male,West Bengal,Rural,719,No,Yes,No,Yes,No,No,No,No,Partial,1,No,Illiterate,33,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),51,1
+61,Female,Gujarat,Rural,15733,No,Yes,Yes,Yes,No,Yes,Yes,Yes,None,0,No,Primary,4,Yes,Senior Citizen Savings Scheme (SCSS),91,1
+62,Male,West Bengal,Urban,1468,Yes,No,No,No,No,Yes,No,No,Partial,3,No,Illiterate,30,Yes,Senior Citizen Savings Scheme (SCSS),12,0
+72,Male,Kerala,Rural,16696,No,Yes,Yes,Yes,No,Yes,No,No,Partial,1,No,Secondary,22,Yes,Varishtha Pension Bima Yojana,100,1
+67,Female,Bihar,Urban,2926,No,Yes,Yes,Yes,No,Yes,No,No,None,1,Yes,Secondary,33,Yes,National Social Assistance Programme (NSAP),69,1
+75,Male,West Bengal,Urban,20319,Yes,Yes,Yes,No,Yes,No,No,No,None,2,No,Primary,16,Yes,Rashtriya Vayoshri Yojana,80,1
+60,Male,Rajasthan,Rural,1392,No,Yes,No,Yes,No,No,Yes,No,Partial,4,Yes,Secondary,12,No,State Senior Citizen Pension Scheme,85,1
+66,Female,Uttar Pradesh,Semi-Urban,16984,No,Yes,Yes,Yes,No,Yes,No,No,Partial,1,No,Illiterate,6,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),100,1
+62,Female,West Bengal,Semi-Urban,328,Yes,Yes,Yes,Yes,No,No,Yes,No,Partial,3,No,Secondary,35,Yes,Senior Citizen Savings Scheme (SCSS),68,1
+62,Female,Rajasthan,Rural,10894,Yes,No,No,No,Yes,No,Yes,Yes,Partial,1,Yes,Graduate,14,Yes,Varishtha Pension Bima Yojana,52,1
+81,Female,Uttar Pradesh,Rural,17800,No,No,Yes,No,Yes,No,Yes,Yes,Partial,4,Yes,Illiterate,39,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),9,0
+68,Male,Gujarat,Urban,8802,No,Yes,Yes,Yes,No,Yes,No,No,Full,0,No,Primary,21,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),99,1
+65,Female,Uttar Pradesh,Urban,9752,No,Yes,Yes,Yes,No,Yes,No,No,None,0,No,Primary,39,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),27,0
+80,Female,Gujarat,Semi-Urban,3543,No,Yes,Yes,Yes,No,Yes,No,Yes,None,0,Yes,Secondary,9,Yes,Senior Citizen Savings Scheme (SCSS),82,1
+72,Female,Uttar Pradesh,Urban,1550,Yes,Yes,Yes,Yes,No,No,Yes,No,None,4,No,Secondary,23,Yes,Senior Citizen Savings Scheme (SCSS),55,1
+84,Male,Maharashtra,Rural,15638,No,No,No,Yes,No,No,No,No,Partial,5,No,Secondary,17,No,Varishtha Pension Bima Yojana,64,1
+61,Female,Bihar,Rural,7875,No,Yes,Yes,No,No,Yes,Yes,Yes,Partial,2,Yes,Illiterate,36,Yes,Varishtha Pension Bima Yojana,70,1
+83,Male,Karnataka,Urban,9281,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Full,1,No,Illiterate,7,No,Annapurna Scheme,64,1
+76,Female,Madhya Pradesh,Rural,11683,Yes,No,Yes,No,Yes,Yes,No,Yes,Full,4,No,Primary,22,No,Senior Citizen Savings Scheme (SCSS),52,1
+70,Male,Maharashtra,Urban,11759,No,Yes,Yes,Yes,No,No,Yes,No,None,1,No,Secondary,38,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),90,1
+83,Female,Madhya Pradesh,Urban,9628,Yes,Yes,Yes,Yes,No,No,Yes,No,Full,3,Yes,Primary,25,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),73,1
+75,Female,Gujarat,Rural,3771,No,No,Yes,No,Yes,No,No,No,Partial,4,Yes,Illiterate,17,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),38,0
+62,Female,Karnataka,Rural,3083,Yes,Yes,Yes,Yes,No,Yes,No,No,Full,5,Yes,Illiterate,24,Yes,Rashtriya Vayoshri Yojana,74,1
+70,Female,Rajasthan,Rural,3095,Yes,Yes,No,Yes,No,No,Yes,No,Partial,1,No,Secondary,18,Yes,State Senior Citizen Pension Scheme,82,1
+80,Female,Karnataka,Rural,7642,No,No,Yes,Yes,Yes,No,Yes,No,None,3,No,Primary,38,Yes,Varishtha Pension Bima Yojana,100,1
+84,Male,Rajasthan,Urban,12955,Yes,Yes,Yes,No,No,Yes,No,Yes,Partial,4,No,Illiterate,18,No,Varishtha Pension Bima Yojana,69,1
+73,Female,Bihar,Rural,15762,No,Yes,Yes,Yes,Yes,No,Yes,No,None,5,No,Primary,18,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),85,1
+70,Male,Madhya Pradesh,Semi-Urban,11484,No,No,No,Yes,No,No,No,No,Full,3,No,Secondary,32,No,State Senior Citizen Pension Scheme,25,0
+67,Female,Gujarat,Urban,13072,Yes,No,Yes,Yes,No,No,No,No,Full,1,Yes,Primary,22,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),55,1
+62,Male,Rajasthan,Urban,19253,No,Yes,No,Yes,Yes,Yes,No,No,Full,4,No,Secondary,21,No,State Senior Citizen Pension Scheme,58,1
+84,Male,Maharashtra,Rural,9491,Yes,No,Yes,No,Yes,Yes,Yes,No,Partial,0,Yes,Primary,39,No,Rashtriya Vayoshri Yojana,68,1
+71,Female,Tamil Nadu,Rural,19276,No,No,Yes,No,No,No,No,No,Partial,4,No,Secondary,39,Yes,Senior Citizen Savings Scheme (SCSS),57,1
+68,Male,Uttar Pradesh,Semi-Urban,9196,Yes,No,Yes,No,Yes,Yes,No,No,Partial,2,Yes,Primary,37,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),60,1
+73,Male,Bihar,Semi-Urban,17740,No,No,Yes,Yes,No,Yes,No,No,None,2,No,Illiterate,39,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),87,1
+76,Female,Maharashtra,Urban,14317,Yes,No,Yes,No,No,Yes,No,No,Full,2,No,Primary,8,No,National Social Assistance Programme (NSAP),48,0
+63,Female,West Bengal,Rural,21392,Yes,Yes,Yes,No,No,No,No,No,Full,2,Yes,Secondary,5,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),59,1
+81,Male,Kerala,Rural,23223,No,No,Yes,Yes,Yes,No,No,No,Full,5,No,Primary,37,No,State Senior Citizen Pension Scheme,52,1
+60,Male,Rajasthan,Urban,1963,No,Yes,Yes,Yes,No,No,No,No,None,2,No,Graduate,17,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),77,1
+72,Female,Maharashtra,Rural,6371,No,No,Yes,No,Yes,No,No,Yes,Partial,5,No,Primary,19,No,Rashtriya Vayoshri Yojana,45,0
+77,Female,West Bengal,Urban,9727,No,Yes,Yes,Yes,No,No,Yes,Yes,Full,0,Yes,Illiterate,7,No,National Social Assistance Programme (NSAP),31,0
+62,Male,Karnataka,Semi-Urban,18147,No,Yes,No,No,Yes,No,Yes,No,Full,4,Yes,Illiterate,11,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),36,0
+75,Male,Gujarat,Rural,11856,No,Yes,No,Yes,No,No,Yes,No,None,4,Yes,Secondary,39,No,State Senior Citizen Pension Scheme,45,0
+76,Male,Gujarat,Urban,6941,No,Yes,Yes,Yes,Yes,No,No,Yes,Partial,4,Yes,Illiterate,27,No,Annapurna Scheme,28,0
+64,Female,Gujarat,Rural,23184,Yes,No,Yes,Yes,Yes,Yes,No,No,Partial,0,No,Primary,17,No,Annapurna Scheme,45,0
+83,Female,Madhya Pradesh,Rural,21847,No,Yes,Yes,No,No,Yes,No,No,Partial,0,Yes,Primary,3,Yes,Annapurna Scheme,37,0
+75,Male,Maharashtra,Urban,19239,No,No,Yes,No,No,Yes,No,Yes,None,3,Yes,Primary,37,No,State Senior Citizen Pension Scheme,53,1
+83,Male,Kerala,Rural,12231,No,No,Yes,Yes,Yes,No,No,No,Full,5,Yes,Primary,31,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),13,0
+82,Male,Bihar,Rural,12041,Yes,No,Yes,Yes,No,Yes,No,No,None,3,No,Secondary,18,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),56,1
+67,Female,Uttar Pradesh,Urban,9258,Yes,No,Yes,Yes,No,No,Yes,No,Partial,4,Yes,Primary,18,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),58,1
+63,Male,Madhya Pradesh,Rural,3003,Yes,No,Yes,Yes,No,Yes,No,No,Partial,2,No,Primary,39,No,Rashtriya Vayoshri Yojana,62,1
+79,Female,Kerala,Rural,4811,No,Yes,Yes,Yes,No,No,No,No,Partial,0,No,Secondary,34,Yes,Senior Citizen Savings Scheme (SCSS),74,1
+80,Male,Karnataka,Semi-Urban,18299,No,Yes,Yes,Yes,Yes,No,Yes,No,Full,5,No,Secondary,39,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),96,1
+81,Female,Madhya Pradesh,Rural,9148,No,No,Yes,Yes,No,No,No,No,Partial,3,Yes,Illiterate,33,No,Annapurna Scheme,22,0
+84,Male,Kerala,Semi-Urban,17216,No,Yes,No,No,No,Yes,No,Yes,None,3,No,Secondary,33,No,Varishtha Pension Bima Yojana,36,0
+68,Female,Kerala,Semi-Urban,20493,No,Yes,Yes,Yes,No,Yes,Yes,No,Full,2,Yes,Primary,39,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),15,0
+74,Female,Karnataka,Rural,15702,No,Yes,Yes,Yes,No,No,No,Yes,Partial,4,Yes,Secondary,17,No,Rashtriya Vayoshri Yojana,15,0
+69,Female,Tamil Nadu,Rural,22844,Yes,No,No,Yes,No,No,No,No,Partial,0,No,Illiterate,36,No,State Senior Citizen Pension Scheme,33,0
+81,Male,Kerala,Semi-Urban,801,No,Yes,Yes,No,No,Yes,Yes,No,None,1,No,Illiterate,19,No,Annapurna Scheme,60,1
+79,Female,Gujarat,Semi-Urban,21329,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Partial,5,No,Illiterate,6,No,Annapurna Scheme,62,1
+70,Female,West Bengal,Urban,4663,No,No,Yes,Yes,No,No,Yes,No,Partial,0,Yes,Illiterate,34,Yes,National Social Assistance Programme (NSAP),6,0
+65,Female,Rajasthan,Urban,15015,No,Yes,No,Yes,Yes,No,Yes,No,Full,5,Yes,Primary,3,No,State Senior Citizen Pension Scheme,38,0
+61,Male,Rajasthan,Semi-Urban,11294,No,Yes,Yes,Yes,Yes,No,Yes,No,None,2,Yes,Illiterate,9,Yes,Varishtha Pension Bima Yojana,94,1
+70,Female,Tamil Nadu,Rural,9268,Yes,Yes,Yes,No,Yes,Yes,No,No,Partial,2,No,Primary,9,No,National Social Assistance Programme (NSAP),70,1
+65,Female,West Bengal,Rural,15835,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Partial,1,No,Primary,33,Yes,Annapurna Scheme,77,1
+74,Female,Uttar Pradesh,Semi-Urban,10960,No,No,Yes,No,No,No,Yes,No,Partial,5,No,Primary,15,Yes,Varishtha Pension Bima Yojana,78,1
+60,Male,West Bengal,Urban,21774,Yes,No,Yes,Yes,No,Yes,Yes,No,Partial,3,No,Primary,8,Yes,Rashtriya Vayoshri Yojana,44,0
+82,Male,Bihar,Rural,1543,Yes,Yes,Yes,Yes,Yes,Yes,No,No,None,0,No,Illiterate,27,No,Senior Citizen Savings Scheme (SCSS),73,1
+84,Female,Tamil Nadu,Rural,18542,Yes,No,Yes,Yes,Yes,No,Yes,No,None,2,Yes,Secondary,17,Yes,Varishtha Pension Bima Yojana,100,1
+68,Male,Madhya Pradesh,Rural,16182,No,Yes,Yes,Yes,Yes,No,No,No,Partial,5,Yes,Illiterate,37,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),25,0
+68,Female,Uttar Pradesh,Semi-Urban,1725,Yes,Yes,Yes,No,No,Yes,No,No,Partial,2,No,Illiterate,2,No,Rashtriya Vayoshri Yojana,70,1
+74,Female,Madhya Pradesh,Urban,6766,No,Yes,Yes,Yes,Yes,No,No,No,Partial,5,No,Illiterate,32,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),21,0
+82,Female,Karnataka,Rural,21198,No,Yes,Yes,Yes,Yes,No,Yes,No,None,3,Yes,Primary,10,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),97,1
+74,Female,West Bengal,Rural,5872,No,Yes,No,No,No,Yes,No,Yes,Partial,1,No,Illiterate,3,No,Rashtriya Vayoshri Yojana,9,0
+64,Female,Karnataka,Rural,18158,Yes,Yes,Yes,No,No,Yes,No,No,Partial,1,No,Illiterate,18,Yes,Senior Citizen Savings Scheme (SCSS),55,1
+66,Male,Rajasthan,Rural,15082,No,No,Yes,Yes,No,No,No,No,None,1,No,Graduate,21,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),15,0
+80,Female,Uttar Pradesh,Urban,4287,No,Yes,Yes,Yes,No,No,Yes,No,Full,3,Yes,Illiterate,6,No,Senior Citizen Savings Scheme (SCSS),77,1
+70,Female,Tamil Nadu,Rural,148,No,Yes,Yes,No,Yes,No,No,Yes,None,3,No,Secondary,31,No,Rashtriya Vayoshri Yojana,66,1
+65,Female,Madhya Pradesh,Urban,2586,No,No,Yes,No,No,No,Yes,No,None,5,No,Primary,14,Yes,National Social Assistance Programme (NSAP),44,0
+82,Male,West Bengal,Semi-Urban,18642,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Partial,2,Yes,Illiterate,15,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),67,1
+81,Female,Madhya Pradesh,Semi-Urban,13532,No,Yes,Yes,Yes,Yes,Yes,No,No,Partial,2,Yes,Illiterate,25,No,Rashtriya Vayoshri Yojana,50,1
+66,Female,Uttar Pradesh,Rural,18074,No,No,Yes,Yes,Yes,No,No,No,Partial,1,No,Illiterate,26,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),100,1
+70,Female,Maharashtra,Rural,4725,Yes,Yes,Yes,Yes,No,No,No,No,Partial,4,No,Illiterate,10,Yes,Senior Citizen Savings Scheme (SCSS),67,1
+60,Male,Maharashtra,Rural,37,Yes,Yes,No,Yes,Yes,Yes,No,No,Full,0,No,Secondary,1,No,Rashtriya Vayoshri Yojana,96,1
+78,Female,Uttar Pradesh,Rural,21505,No,Yes,Yes,Yes,No,Yes,Yes,No,None,0,Yes,Secondary,33,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),95,1
+83,Male,Rajasthan,Urban,13025,Yes,Yes,Yes,Yes,No,No,Yes,Yes,Full,5,Yes,Primary,32,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),92,1
+80,Male,Gujarat,Rural,13769,No,Yes,Yes,No,No,Yes,Yes,Yes,Partial,0,No,Illiterate,27,No,Varishtha Pension Bima Yojana,53,1
+75,Female,Gujarat,Rural,20344,No,No,Yes,Yes,No,No,No,Yes,Full,2,No,Secondary,13,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),6,0
+69,Female,Madhya Pradesh,Urban,5546,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,None,4,No,Primary,11,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),60,1
+60,Female,West Bengal,Urban,16158,Yes,Yes,Yes,Yes,No,No,No,No,None,2,No,Illiterate,5,No,State Senior Citizen Pension Scheme,62,1
+83,Male,Bihar,Rural,8848,Yes,Yes,Yes,Yes,No,Yes,No,No,Partial,4,No,Illiterate,4,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),98,1
+80,Female,Maharashtra,Rural,23147,Yes,No,Yes,Yes,No,No,No,Yes,None,0,Yes,Primary,29,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),68,1
+77,Male,Maharashtra,Urban,10415,No,No,No,Yes,No,No,Yes,No,Partial,5,No,Illiterate,1,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),73,1
+76,Female,Maharashtra,Urban,16312,Yes,Yes,Yes,No,No,No,No,No,Full,4,No,Secondary,33,Yes,Rashtriya Vayoshri Yojana,44,0
+68,Male,Tamil Nadu,Urban,3770,Yes,No,No,Yes,Yes,No,No,No,Partial,2,No,Primary,23,No,Annapurna Scheme,46,0
+60,Male,Maharashtra,Rural,22491,No,Yes,No,No,No,No,No,Yes,Full,3,Yes,Illiterate,16,No,Rashtriya Vayoshri Yojana,7,0
+79,Female,Maharashtra,Rural,16105,No,Yes,No,Yes,No,Yes,No,Yes,Full,0,No,Graduate,21,No,Senior Citizen Savings Scheme (SCSS),75,1
+60,Female,Gujarat,Semi-Urban,4262,Yes,No,Yes,Yes,No,No,No,No,Full,1,No,Secondary,20,Yes,Rashtriya Vayoshri Yojana,63,1
+67,Male,Gujarat,Semi-Urban,632,Yes,No,No,No,No,Yes,No,No,Partial,4,Yes,Secondary,22,Yes,Rashtriya Vayoshri Yojana,58,1
+60,Female,Karnataka,Semi-Urban,6618,No,Yes,Yes,Yes,No,Yes,No,Yes,Full,0,No,Primary,33,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),64,1
+75,Female,Maharashtra,Semi-Urban,15185,No,Yes,No,Yes,No,No,No,No,Partial,4,Yes,Secondary,16,No,Senior Citizen Savings Scheme (SCSS),88,1
+70,Male,Bihar,Urban,19615,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Full,4,No,Secondary,9,Yes,National Social Assistance Programme (NSAP),61,1
+63,Male,Maharashtra,Rural,18657,No,No,Yes,No,No,No,No,No,None,0,No,Illiterate,22,Yes,Senior Citizen Savings Scheme (SCSS),53,1
+76,Male,Karnataka,Urban,14593,No,No,Yes,Yes,Yes,Yes,No,No,Full,4,Yes,Secondary,5,No,Annapurna Scheme,15,0
+84,Male,Gujarat,Rural,24841,No,No,No,Yes,No,Yes,No,No,Partial,1,No,Secondary,3,Yes,Senior Citizen Savings Scheme (SCSS),79,1
+67,Male,West Bengal,Urban,849,No,No,Yes,No,No,Yes,Yes,No,Full,2,Yes,Illiterate,36,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),34,0
+64,Female,West Bengal,Rural,17165,No,Yes,Yes,Yes,No,Yes,Yes,No,None,5,Yes,Primary,23,No,Annapurna Scheme,52,1
+72,Male,Uttar Pradesh,Rural,13435,No,Yes,Yes,No,Yes,Yes,No,No,None,2,No,Illiterate,26,Yes,Varishtha Pension Bima Yojana,83,1
+67,Female,Madhya Pradesh,Semi-Urban,12911,No,No,Yes,No,Yes,No,No,No,Partial,1,Yes,Primary,28,No,Annapurna Scheme,23,0
+81,Male,Uttar Pradesh,Urban,21573,No,Yes,Yes,Yes,Yes,No,Yes,No,Full,5,No,Graduate,29,No,Senior Citizen Savings Scheme (SCSS),84,1
+62,Male,Kerala,Urban,21604,No,Yes,No,Yes,No,Yes,No,No,Full,5,Yes,Illiterate,19,No,National Social Assistance Programme (NSAP),29,0
+62,Male,Karnataka,Urban,24552,Yes,Yes,Yes,Yes,No,No,Yes,No,None,1,Yes,Illiterate,30,Yes,Rashtriya Vayoshri Yojana,46,0
+76,Male,Uttar Pradesh,Semi-Urban,20704,No,Yes,Yes,Yes,No,No,No,No,None,0,No,Secondary,12,No,Senior Citizen Savings Scheme (SCSS),83,1
+84,Female,Karnataka,Rural,7902,Yes,Yes,Yes,Yes,No,No,Yes,No,Partial,0,Yes,Primary,13,Yes,State Senior Citizen Pension Scheme,75,1
+77,Male,Karnataka,Rural,19421,No,No,Yes,Yes,Yes,Yes,No,Yes,Partial,0,No,Illiterate,6,Yes,National Social Assistance Programme (NSAP),22,0
+77,Female,Bihar,Urban,24710,No,Yes,Yes,Yes,No,No,No,No,Full,3,Yes,Primary,26,No,National Social Assistance Programme (NSAP),32,0
+81,Male,Uttar Pradesh,Rural,23406,No,No,Yes,Yes,No,Yes,No,No,Full,4,No,Illiterate,33,No,Varishtha Pension Bima Yojana,87,1
+71,Male,Tamil Nadu,Rural,18268,Yes,No,Yes,Yes,No,Yes,No,No,Partial,0,No,Secondary,29,No,Rashtriya Vayoshri Yojana,51,1
+81,Female,West Bengal,Rural,23602,Yes,No,Yes,Yes,No,No,Yes,No,None,4,No,Illiterate,13,No,Varishtha Pension Bima Yojana,90,1
+83,Male,Kerala,Rural,11957,No,No,Yes,Yes,Yes,No,No,No,Full,1,No,Primary,3,No,Annapurna Scheme,26,0
+70,Female,West Bengal,Rural,13795,Yes,No,No,Yes,Yes,Yes,No,No,None,2,Yes,Illiterate,7,No,Senior Citizen Savings Scheme (SCSS),83,1
+69,Male,Rajasthan,Urban,20676,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Full,4,No,Secondary,2,No,State Senior Citizen Pension Scheme,48,0
+82,Male,Uttar Pradesh,Urban,14547,No,Yes,Yes,No,No,Yes,Yes,No,Partial,4,Yes,Illiterate,13,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),22,0
+61,Female,Rajasthan,Rural,18057,No,Yes,Yes,Yes,Yes,Yes,Yes,No,Partial,4,No,Primary,18,No,Senior Citizen Savings Scheme (SCSS),93,1
+62,Female,Madhya Pradesh,Rural,13833,No,Yes,Yes,No,Yes,No,No,No,None,2,No,Secondary,32,No,Annapurna Scheme,40,0
+78,Female,Madhya Pradesh,Rural,9411,No,Yes,Yes,Yes,No,Yes,No,No,Partial,0,No,Primary,23,No,National Social Assistance Programme (NSAP),21,0
+82,Male,Rajasthan,Rural,3937,No,No,No,No,No,Yes,No,No,Full,3,No,Primary,4,No,Rashtriya Vayoshri Yojana,29,0
+65,Female,Madhya Pradesh,Rural,11228,No,No,Yes,Yes,No,No,No,No,Full,2,No,Illiterate,2,Yes,Rashtriya Vayoshri Yojana,20,0
+81,Male,Kerala,Rural,8656,No,No,No,Yes,No,Yes,No,No,Partial,4,No,Secondary,30,Yes,Varishtha Pension Bima Yojana,78,1
+78,Female,Bihar,Urban,22731,No,Yes,Yes,Yes,No,No,No,No,Partial,2,No,Illiterate,6,No,State Senior Citizen Pension Scheme,65,1
+83,Male,Bihar,Rural,10426,No,Yes,Yes,No,No,No,Yes,No,None,5,No,Secondary,31,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),31,0
+81,Male,Tamil Nadu,Rural,16226,No,No,Yes,Yes,No,Yes,No,No,Partial,0,No,Illiterate,19,Yes,Rashtriya Vayoshri Yojana,16,0
+60,Female,West Bengal,Urban,8720,No,Yes,Yes,No,No,No,No,Yes,Partial,5,Yes,Primary,11,Yes,Rashtriya Vayoshri Yojana,0,0
+77,Male,Kerala,Rural,17124,No,No,Yes,Yes,No,Yes,No,No,Full,4,No,Secondary,19,Yes,National Social Assistance Programme (NSAP),14,0
+81,Female,West Bengal,Rural,20844,No,Yes,Yes,Yes,No,Yes,No,Yes,Partial,4,No,Illiterate,5,Yes,Varishtha Pension Bima Yojana,92,1
+76,Female,Uttar Pradesh,Rural,7351,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Partial,3,No,Illiterate,26,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),51,1
+84,Female,Gujarat,Rural,23095,No,No,Yes,Yes,No,No,No,No,Partial,0,No,Illiterate,10,Yes,Annapurna Scheme,29,0
+78,Female,Maharashtra,Rural,2696,No,No,Yes,Yes,Yes,No,Yes,Yes,Full,3,No,Secondary,20,No,Annapurna Scheme,24,0
+64,Male,Kerala,Urban,15202,No,Yes,Yes,Yes,No,No,Yes,No,Partial,3,Yes,Primary,3,No,Annapurna Scheme,17,0
+77,Male,Kerala,Rural,13563,Yes,Yes,Yes,No,No,No,No,No,None,0,No,Primary,21,No,National Social Assistance Programme (NSAP),70,1
+64,Female,Gujarat,Semi-Urban,18284,No,Yes,Yes,Yes,No,Yes,Yes,No,Partial,3,No,Illiterate,6,Yes,National Social Assistance Programme (NSAP),31,0
+80,Female,Karnataka,Urban,15945,No,Yes,Yes,Yes,Yes,Yes,Yes,No,None,0,Yes,Primary,28,No,National Social Assistance Programme (NSAP),43,0
+66,Female,Tamil Nadu,Urban,22080,No,Yes,Yes,Yes,No,No,No,No,None,2,Yes,Primary,23,Yes,National Social Assistance Programme (NSAP),41,0
+72,Male,Tamil Nadu,Semi-Urban,2285,No,No,No,Yes,Yes,Yes,No,No,Full,4,No,Secondary,26,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),35,0
+66,Male,Gujarat,Rural,14294,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Full,3,No,Secondary,20,No,Varishtha Pension Bima Yojana,64,1
+65,Male,Kerala,Urban,12771,Yes,Yes,Yes,No,No,Yes,Yes,Yes,Full,3,Yes,Illiterate,15,Yes,Rashtriya Vayoshri Yojana,43,0
+84,Female,Maharashtra,Semi-Urban,5037,No,No,Yes,Yes,No,Yes,Yes,No,Partial,0,No,Secondary,16,Yes,Annapurna Scheme,17,0
+76,Female,West Bengal,Urban,3853,No,Yes,No,Yes,Yes,No,No,No,None,3,Yes,Illiterate,22,No,Senior Citizen Savings Scheme (SCSS),64,1
+81,Male,Bihar,Rural,16407,No,Yes,Yes,Yes,No,No,No,No,None,4,Yes,Primary,34,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),31,0
+60,Male,Tamil Nadu,Rural,4075,No,No,No,Yes,No,No,No,No,Full,5,Yes,Secondary,7,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),5,0
+84,Male,Uttar Pradesh,Semi-Urban,13410,No,Yes,Yes,Yes,No,Yes,No,No,Partial,0,No,Illiterate,15,No,National Social Assistance Programme (NSAP),28,0
+64,Male,Kerala,Semi-Urban,20910,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Full,2,Yes,Secondary,23,No,National Social Assistance Programme (NSAP),69,1
+72,Male,Maharashtra,Urban,7444,Yes,No,No,Yes,No,No,No,No,None,0,No,Illiterate,4,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),63,1
+75,Male,Rajasthan,Rural,13277,Yes,Yes,Yes,Yes,Yes,No,No,No,None,3,Yes,Secondary,17,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),73,1
+68,Male,Tamil Nadu,Urban,17106,Yes,Yes,Yes,Yes,No,Yes,No,No,Full,5,Yes,Illiterate,30,No,Rashtriya Vayoshri Yojana,54,1
+68,Female,Bihar,Semi-Urban,329,No,Yes,Yes,No,No,No,No,No,None,1,No,Illiterate,28,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),69,1
+61,Female,Bihar,Rural,22425,Yes,No,Yes,Yes,No,Yes,No,No,Partial,2,Yes,Illiterate,24,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),92,1
+68,Male,Maharashtra,Semi-Urban,24673,Yes,Yes,Yes,Yes,No,Yes,No,No,Full,5,No,Secondary,26,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),57,1
+78,Female,Tamil Nadu,Rural,24762,No,Yes,Yes,Yes,No,No,No,No,Partial,3,Yes,Illiterate,16,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),96,1
+78,Male,West Bengal,Urban,10259,No,No,Yes,Yes,No,Yes,No,No,Partial,4,No,Secondary,2,Yes,Varishtha Pension Bima Yojana,100,1
+62,Male,Madhya Pradesh,Urban,17363,Yes,No,Yes,Yes,No,No,Yes,No,Partial,2,No,Secondary,34,Yes,Annapurna Scheme,29,0
+78,Female,West Bengal,Rural,13856,Yes,No,Yes,No,Yes,Yes,No,No,Full,3,No,Secondary,11,No,State Senior Citizen Pension Scheme,52,1
+79,Female,Bihar,Rural,12877,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Partial,4,No,Primary,3,Yes,Senior Citizen Savings Scheme (SCSS),91,1
+64,Female,Rajasthan,Rural,22480,Yes,No,Yes,Yes,No,Yes,No,Yes,None,5,No,Illiterate,22,No,Varishtha Pension Bima Yojana,88,1
+68,Male,Gujarat,Rural,6630,No,Yes,No,Yes,Yes,No,No,No,None,3,Yes,Illiterate,29,Yes,State Senior Citizen Pension Scheme,49,0
+62,Male,Gujarat,Urban,3810,No,Yes,Yes,Yes,No,No,Yes,No,Partial,3,No,Secondary,6,No,Senior Citizen Savings Scheme (SCSS),68,1
+67,Female,Karnataka,Rural,2180,No,Yes,Yes,Yes,Yes,Yes,No,No,None,3,No,Illiterate,39,Yes,Rashtriya Vayoshri Yojana,70,1
+83,Female,West Bengal,Urban,15141,Yes,Yes,No,Yes,No,No,Yes,No,Partial,5,No,Illiterate,30,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),82,1
+61,Female,Bihar,Rural,10945,Yes,Yes,Yes,Yes,No,Yes,No,No,None,4,No,Primary,37,No,State Senior Citizen Pension Scheme,68,1
+66,Male,Kerala,Rural,4889,No,No,Yes,Yes,No,No,Yes,Yes,Partial,1,No,Primary,11,No,Varishtha Pension Bima Yojana,64,1
+69,Male,Maharashtra,Semi-Urban,22124,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Full,3,No,Secondary,32,No,Varishtha Pension Bima Yojana,58,1
+67,Female,Maharashtra,Rural,22102,No,No,Yes,Yes,No,No,Yes,Yes,Partial,5,No,Illiterate,14,Yes,State Senior Citizen Pension Scheme,61,1
+84,Male,Maharashtra,Rural,22540,No,Yes,Yes,Yes,No,No,Yes,Yes,None,5,No,Secondary,36,No,Varishtha Pension Bima Yojana,80,1
+77,Female,Karnataka,Rural,4135,Yes,No,Yes,No,No,Yes,No,No,None,4,Yes,Graduate,20,No,Varishtha Pension Bima Yojana,26,0
+66,Female,Gujarat,Rural,5289,No,No,No,No,Yes,Yes,Yes,Yes,Partial,0,No,Illiterate,22,No,Annapurna Scheme,34,0
+60,Female,Karnataka,Rural,11552,No,Yes,Yes,Yes,No,No,No,No,Full,1,No,Illiterate,32,No,National Social Assistance Programme (NSAP),20,0
+78,Female,Karnataka,Rural,23382,No,No,Yes,No,Yes,Yes,No,Yes,Partial,3,Yes,Primary,20,No,Senior Citizen Savings Scheme (SCSS),60,1
+65,Female,Maharashtra,Rural,22072,No,No,Yes,No,No,Yes,Yes,No,Partial,2,Yes,Primary,27,No,Senior Citizen Savings Scheme (SCSS),65,1
+66,Female,West Bengal,Rural,9393,Yes,No,No,Yes,Yes,Yes,No,No,Partial,4,No,Primary,18,Yes,State Senior Citizen Pension Scheme,27,0
+81,Female,Gujarat,Rural,1885,Yes,Yes,No,Yes,No,No,No,No,Full,0,No,Illiterate,35,No,Varishtha Pension Bima Yojana,50,1
+75,Female,West Bengal,Urban,20293,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Full,2,No,Secondary,33,No,State Senior Citizen Pension Scheme,72,1
+77,Male,Maharashtra,Rural,825,No,No,No,No,No,No,No,No,Partial,5,Yes,Illiterate,23,Yes,Annapurna Scheme,25,0
+62,Male,Kerala,Rural,20293,Yes,Yes,Yes,Yes,No,No,No,No,None,2,No,Primary,8,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),66,1
+66,Male,Maharashtra,Urban,15525,No,Yes,Yes,Yes,No,Yes,No,No,None,5,No,Graduate,29,No,Varishtha Pension Bima Yojana,84,1
+69,Male,Kerala,Rural,2417,Yes,No,No,Yes,No,Yes,No,Yes,Full,3,No,Illiterate,5,No,Senior Citizen Savings Scheme (SCSS),41,0
+68,Female,Uttar Pradesh,Rural,20754,Yes,No,Yes,Yes,Yes,No,No,No,Partial,5,Yes,Primary,3,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),60,1
+67,Male,Tamil Nadu,Urban,6336,Yes,No,No,Yes,Yes,No,Yes,No,Full,4,Yes,Primary,10,No,Rashtriya Vayoshri Yojana,71,1
+79,Female,Tamil Nadu,Semi-Urban,4781,No,No,Yes,Yes,No,Yes,No,No,Full,2,Yes,Primary,33,No,Senior Citizen Savings Scheme (SCSS),75,1
+75,Female,Madhya Pradesh,Rural,23378,Yes,Yes,Yes,Yes,No,No,No,Yes,None,2,No,Primary,25,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),95,1
+62,Female,Madhya Pradesh,Rural,6762,Yes,Yes,Yes,Yes,No,Yes,Yes,No,None,5,No,Primary,37,No,Varishtha Pension Bima Yojana,82,1
+82,Male,Tamil Nadu,Rural,7257,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Partial,0,No,Primary,14,Yes,Varishtha Pension Bima Yojana,96,1
+75,Male,Gujarat,Urban,567,Yes,Yes,No,Yes,Yes,No,No,No,Partial,5,No,Illiterate,36,No,National Social Assistance Programme (NSAP),97,1
+60,Male,Rajasthan,Semi-Urban,4536,No,Yes,Yes,Yes,Yes,Yes,No,No,Full,4,Yes,Illiterate,7,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),55,1
+70,Male,Bihar,Semi-Urban,4905,No,No,Yes,Yes,Yes,Yes,No,No,Full,1,Yes,Primary,7,Yes,State Senior Citizen Pension Scheme,89,1
+74,Male,Maharashtra,Rural,3626,No,No,No,Yes,Yes,No,No,No,Partial,3,No,Illiterate,27,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),45,0
+78,Female,Kerala,Rural,615,No,Yes,No,No,Yes,No,Yes,No,None,1,No,Secondary,19,No,Rashtriya Vayoshri Yojana,49,0
+75,Male,Madhya Pradesh,Urban,10281,Yes,Yes,No,Yes,No,No,Yes,No,Partial,0,No,Secondary,7,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),57,1
+72,Female,Uttar Pradesh,Rural,13254,Yes,Yes,Yes,Yes,No,No,No,No,None,0,No,Primary,3,Yes,State Senior Citizen Pension Scheme,54,1
+76,Female,Maharashtra,Semi-Urban,14228,Yes,No,Yes,Yes,No,No,Yes,No,None,4,Yes,Illiterate,7,Yes,National Social Assistance Programme (NSAP),66,1
+72,Female,Bihar,Urban,10196,No,No,Yes,Yes,No,Yes,No,Yes,Full,2,Yes,Illiterate,6,No,Rashtriya Vayoshri Yojana,24,0
+72,Male,Bihar,Urban,12447,No,Yes,Yes,Yes,No,Yes,Yes,No,None,4,Yes,Primary,31,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),28,0
+60,Female,Karnataka,Urban,17241,No,Yes,Yes,No,No,No,No,No,Partial,5,No,Primary,7,No,National Social Assistance Programme (NSAP),32,0
+74,Male,Madhya Pradesh,Rural,8667,No,Yes,Yes,Yes,No,No,No,Yes,None,3,Yes,Illiterate,5,Yes,National Social Assistance Programme (NSAP),40,0
+66,Female,Gujarat,Urban,16039,No,Yes,Yes,No,No,No,No,No,Partial,0,Yes,Primary,18,No,Senior Citizen Savings Scheme (SCSS),70,1
+79,Female,Uttar Pradesh,Urban,6608,Yes,No,Yes,No,Yes,No,No,No,None,3,Yes,Secondary,29,Yes,Annapurna Scheme,83,1
+70,Male,Bihar,Urban,14639,No,Yes,No,Yes,Yes,No,Yes,No,Partial,5,Yes,Primary,27,Yes,Varishtha Pension Bima Yojana,76,1
+64,Male,Maharashtra,Semi-Urban,6569,Yes,No,Yes,No,No,No,No,No,Partial,5,Yes,Secondary,1,No,State Senior Citizen Pension Scheme,40,0
+82,Female,Maharashtra,Rural,16350,No,Yes,Yes,Yes,No,No,No,No,None,5,No,Illiterate,24,Yes,National Social Assistance Programme (NSAP),37,0
+72,Female,Uttar Pradesh,Rural,17063,Yes,No,Yes,Yes,No,No,No,No,None,4,Yes,Graduate,39,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),97,1
+63,Male,Karnataka,Rural,633,Yes,Yes,Yes,Yes,No,Yes,No,No,Full,5,No,Primary,30,No,Annapurna Scheme,57,1
+64,Male,Tamil Nadu,Rural,13074,No,Yes,Yes,Yes,No,No,Yes,No,Partial,4,Yes,Illiterate,19,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),96,1
+67,Female,Uttar Pradesh,Urban,23211,No,Yes,Yes,No,Yes,No,No,No,Partial,3,No,Graduate,39,No,Rashtriya Vayoshri Yojana,38,0
+69,Female,Tamil Nadu,Urban,11991,Yes,Yes,Yes,Yes,No,No,Yes,No,Full,2,No,Secondary,30,Yes,Annapurna Scheme,67,1
+76,Female,Bihar,Rural,17293,No,Yes,Yes,Yes,No,No,No,No,Partial,2,No,Illiterate,3,No,Rashtriya Vayoshri Yojana,23,0
+70,Male,Madhya Pradesh,Semi-Urban,16878,No,Yes,Yes,No,Yes,Yes,No,Yes,None,5,Yes,Illiterate,38,Yes,Rashtriya Vayoshri Yojana,47,0
+64,Female,Gujarat,Rural,4402,Yes,No,No,No,Yes,Yes,No,No,Full,4,No,Primary,36,Yes,State Senior Citizen Pension Scheme,66,1
+64,Female,Tamil Nadu,Rural,1615,No,Yes,Yes,Yes,Yes,No,Yes,No,None,4,No,Illiterate,13,No,Rashtriya Vayoshri Yojana,72,1
+63,Female,Tamil Nadu,Semi-Urban,21113,No,Yes,No,Yes,Yes,No,Yes,Yes,None,2,No,Graduate,11,No,Rashtriya Vayoshri Yojana,44,0
+66,Male,Madhya Pradesh,Rural,17905,No,Yes,Yes,Yes,Yes,No,Yes,No,Partial,4,Yes,Primary,20,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),34,0
+68,Female,Gujarat,Semi-Urban,7111,No,No,Yes,Yes,Yes,No,Yes,No,None,3,No,Illiterate,14,No,State Senior Citizen Pension Scheme,62,1
+73,Male,Karnataka,Rural,3273,Yes,Yes,No,Yes,Yes,Yes,No,No,Partial,2,Yes,Illiterate,26,No,National Social Assistance Programme (NSAP),89,1
+80,Female,Rajasthan,Rural,271,No,Yes,No,Yes,No,No,No,No,Partial,3,Yes,Primary,1,Yes,Varishtha Pension Bima Yojana,65,1
+78,Male,Kerala,Urban,16557,Yes,No,No,Yes,No,No,Yes,Yes,Partial,3,No,Secondary,15,Yes,Senior Citizen Savings Scheme (SCSS),72,1
+72,Male,Rajasthan,Urban,21348,Yes,Yes,Yes,No,No,Yes,No,No,Partial,4,Yes,Secondary,38,Yes,Varishtha Pension Bima Yojana,77,1
+82,Male,Kerala,Rural,20673,No,Yes,Yes,No,No,No,No,No,Full,3,Yes,Illiterate,18,Yes,Varishtha Pension Bima Yojana,84,1
+75,Male,Kerala,Urban,17116,No,No,No,Yes,No,Yes,Yes,No,None,5,No,Primary,32,No,Rashtriya Vayoshri Yojana,0,0
+67,Male,Bihar,Rural,19129,No,No,Yes,Yes,Yes,No,Yes,No,None,0,No,Primary,1,Yes,National Social Assistance Programme (NSAP),26,0
+60,Male,West Bengal,Rural,3199,No,Yes,Yes,No,No,Yes,No,No,None,0,No,Primary,20,No,State Senior Citizen Pension Scheme,91,1
+77,Female,Bihar,Urban,1134,No,No,No,No,No,No,No,No,Partial,4,No,Primary,10,No,Varishtha Pension Bima Yojana,22,0
+77,Male,Uttar Pradesh,Urban,2673,Yes,No,Yes,Yes,No,Yes,No,No,None,5,No,Primary,28,Yes,Annapurna Scheme,80,1
+62,Female,West Bengal,Rural,20600,No,Yes,Yes,No,No,No,No,No,None,4,No,Secondary,14,No,Rashtriya Vayoshri Yojana,13,0
+68,Female,Maharashtra,Urban,11346,No,Yes,Yes,Yes,No,Yes,No,No,Partial,5,No,Graduate,27,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),87,1
+82,Female,Bihar,Urban,8076,No,Yes,No,Yes,No,No,No,No,Full,1,No,Graduate,8,Yes,Rashtriya Vayoshri Yojana,0,0
+62,Female,Kerala,Rural,1886,No,No,Yes,Yes,No,No,Yes,No,Full,2,No,Secondary,34,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),32,0
+82,Male,Uttar Pradesh,Rural,16455,No,Yes,Yes,No,No,Yes,Yes,No,Full,4,No,Secondary,39,Yes,Annapurna Scheme,37,0
+74,Male,Uttar Pradesh,Rural,5353,Yes,Yes,Yes,No,No,No,No,No,None,2,No,Primary,9,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),74,1
+76,Male,Maharashtra,Urban,23011,Yes,No,Yes,No,No,No,No,No,Full,0,Yes,Illiterate,30,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),58,1
+61,Male,Maharashtra,Urban,13329,No,Yes,No,Yes,No,Yes,No,Yes,Partial,4,No,Graduate,7,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),73,1
+68,Female,Karnataka,Urban,14776,Yes,No,Yes,Yes,No,No,No,No,Partial,4,No,Illiterate,25,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),51,1
+74,Male,Rajasthan,Rural,20531,No,Yes,Yes,Yes,No,Yes,Yes,No,None,1,No,Primary,15,No,Annapurna Scheme,61,1
+78,Male,Bihar,Rural,17868,Yes,Yes,Yes,No,Yes,Yes,Yes,No,Partial,1,No,Primary,36,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),67,1
+77,Male,Maharashtra,Rural,3299,No,Yes,Yes,Yes,Yes,No,No,Yes,Partial,2,Yes,Graduate,8,No,Senior Citizen Savings Scheme (SCSS),84,1
+82,Male,Rajasthan,Rural,21806,Yes,No,No,No,No,No,No,No,Partial,1,No,Primary,29,Yes,Senior Citizen Savings Scheme (SCSS),52,1
+72,Male,Karnataka,Urban,10419,Yes,Yes,Yes,Yes,No,No,No,No,None,0,Yes,Graduate,36,Yes,National Social Assistance Programme (NSAP),73,1
+79,Female,Gujarat,Urban,4250,No,Yes,No,Yes,Yes,No,No,No,Partial,5,No,Illiterate,7,Yes,Senior Citizen Savings Scheme (SCSS),50,1
+65,Female,Tamil Nadu,Semi-Urban,3307,No,No,Yes,Yes,No,No,Yes,No,Partial,0,No,Primary,1,No,Annapurna Scheme,24,0
+82,Male,Kerala,Semi-Urban,16339,No,No,Yes,Yes,No,No,No,Yes,Partial,5,Yes,Graduate,36,Yes,Varishtha Pension Bima Yojana,95,1
+66,Male,Madhya Pradesh,Rural,21442,Yes,Yes,No,Yes,Yes,No,No,Yes,None,3,No,Illiterate,24,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),65,1
+82,Male,Rajasthan,Rural,3892,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Partial,3,Yes,Illiterate,2,No,Varishtha Pension Bima Yojana,67,1
+73,Female,Karnataka,Urban,3414,No,No,Yes,Yes,Yes,Yes,No,No,Full,5,No,Secondary,20,No,National Social Assistance Programme (NSAP),32,0
+64,Female,Rajasthan,Semi-Urban,19225,No,Yes,Yes,Yes,Yes,Yes,No,No,Full,5,Yes,Illiterate,21,Yes,State Senior Citizen Pension Scheme,68,1
+74,Female,Tamil Nadu,Rural,11050,No,No,No,No,Yes,Yes,No,No,Full,5,No,Secondary,21,Yes,National Social Assistance Programme (NSAP),9,0
+66,Male,Gujarat,Urban,5521,No,No,Yes,Yes,No,Yes,No,No,Partial,0,No,Primary,11,Yes,National Social Assistance Programme (NSAP),15,0
+77,Female,Bihar,Urban,4270,No,Yes,Yes,Yes,No,Yes,Yes,No,Partial,3,Yes,Illiterate,30,No,Varishtha Pension Bima Yojana,69,1
+70,Male,Uttar Pradesh,Urban,22595,Yes,Yes,Yes,Yes,Yes,Yes,No,Yes,Partial,1,Yes,Graduate,32,No,Varishtha Pension Bima Yojana,81,1
+84,Female,Bihar,Urban,3022,No,Yes,Yes,No,No,Yes,No,Yes,Full,5,No,Graduate,14,No,Annapurna Scheme,32,0
+81,Male,West Bengal,Rural,16375,Yes,No,Yes,Yes,No,No,No,No,Full,5,No,Primary,27,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),90,1
+78,Male,West Bengal,Rural,1706,Yes,No,Yes,No,No,No,Yes,No,Partial,3,Yes,Secondary,34,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),41,0
+63,Male,Rajasthan,Urban,17976,No,Yes,Yes,Yes,Yes,Yes,No,No,Partial,0,Yes,Secondary,1,No,Varishtha Pension Bima Yojana,80,1
+72,Female,Madhya Pradesh,Semi-Urban,22414,No,Yes,Yes,Yes,No,No,No,No,Partial,5,Yes,Secondary,29,No,Annapurna Scheme,41,0
+68,Male,Uttar Pradesh,Rural,6584,No,No,Yes,Yes,No,No,No,No,Partial,4,Yes,Illiterate,19,Yes,Varishtha Pension Bima Yojana,96,1
+63,Female,West Bengal,Rural,10266,No,No,Yes,Yes,Yes,No,No,No,None,4,No,Illiterate,22,No,State Senior Citizen Pension Scheme,58,1
+65,Female,Madhya Pradesh,Rural,2861,Yes,No,Yes,Yes,No,No,No,Yes,Partial,0,No,Illiterate,35,Yes,Senior Citizen Savings Scheme (SCSS),60,1
+63,Male,Gujarat,Rural,9634,No,Yes,No,Yes,No,Yes,Yes,No,Partial,4,Yes,Illiterate,32,Yes,National Social Assistance Programme (NSAP),33,0
+81,Male,West Bengal,Urban,9628,No,Yes,Yes,Yes,Yes,Yes,No,No,Partial,1,Yes,Secondary,16,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),31,0
+81,Female,Rajasthan,Rural,21815,No,No,Yes,Yes,No,No,Yes,No,Full,0,No,Primary,16,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),88,1
+71,Male,Bihar,Semi-Urban,24241,No,Yes,Yes,Yes,No,No,No,No,Partial,3,No,Secondary,10,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),30,0
+72,Male,Bihar,Urban,1711,Yes,No,Yes,Yes,Yes,No,No,Yes,Full,2,Yes,Illiterate,7,No,Varishtha Pension Bima Yojana,62,1
+66,Female,Rajasthan,Semi-Urban,19184,Yes,No,Yes,Yes,Yes,Yes,No,No,None,1,No,Secondary,12,No,Senior Citizen Savings Scheme (SCSS),93,1
+84,Female,Kerala,Urban,20515,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Partial,1,No,Primary,26,No,Rashtriya Vayoshri Yojana,73,1
+63,Male,Uttar Pradesh,Urban,17229,Yes,No,Yes,Yes,Yes,No,No,No,None,0,No,Secondary,25,No,Rashtriya Vayoshri Yojana,80,1
+79,Male,Maharashtra,Rural,2060,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Partial,0,No,Primary,29,No,Varishtha Pension Bima Yojana,63,1
+78,Male,Gujarat,Rural,13584,Yes,No,Yes,Yes,No,Yes,No,Yes,None,0,No,Illiterate,5,No,Annapurna Scheme,90,1
+65,Male,Karnataka,Urban,16204,Yes,Yes,No,Yes,No,Yes,Yes,No,Partial,5,No,Illiterate,9,No,Senior Citizen Savings Scheme (SCSS),75,1
+60,Male,Kerala,Rural,12096,No,Yes,Yes,Yes,Yes,No,Yes,No,Partial,1,No,Primary,16,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),94,1
+70,Female,Bihar,Semi-Urban,24354,Yes,Yes,Yes,Yes,Yes,No,No,Yes,Full,1,No,Illiterate,26,Yes,Senior Citizen Savings Scheme (SCSS),92,1
+68,Female,Gujarat,Rural,10002,Yes,No,Yes,Yes,Yes,Yes,No,No,Full,5,No,Primary,5,No,State Senior Citizen Pension Scheme,51,1
+66,Female,Uttar Pradesh,Semi-Urban,1326,Yes,Yes,No,Yes,No,Yes,No,No,None,5,No,Secondary,17,No,Rashtriya Vayoshri Yojana,59,1
+84,Female,Tamil Nadu,Semi-Urban,8620,No,Yes,No,Yes,No,Yes,No,No,Full,4,No,Graduate,18,No,Annapurna Scheme,40,0
+79,Female,Tamil Nadu,Rural,171,No,Yes,Yes,Yes,No,Yes,Yes,No,None,5,No,Illiterate,18,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),74,1
+68,Female,West Bengal,Semi-Urban,6323,No,No,Yes,Yes,No,Yes,No,Yes,Full,4,Yes,Primary,18,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),61,1
+73,Male,Uttar Pradesh,Urban,15389,Yes,No,Yes,Yes,Yes,No,No,Yes,Partial,3,No,Secondary,32,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),95,1
+75,Female,Karnataka,Rural,4511,Yes,No,No,No,Yes,Yes,Yes,Yes,Full,2,No,Graduate,32,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),25,0
+78,Female,Maharashtra,Urban,11972,No,Yes,Yes,Yes,No,Yes,No,No,Partial,5,Yes,Primary,10,No,State Senior Citizen Pension Scheme,70,1
+78,Male,Madhya Pradesh,Rural,22947,No,No,Yes,Yes,No,Yes,No,No,Partial,4,No,Primary,4,Yes,Rashtriya Vayoshri Yojana,9,0
+65,Male,Tamil Nadu,Urban,15194,No,Yes,No,No,Yes,No,No,Yes,Full,5,No,Secondary,31,No,Varishtha Pension Bima Yojana,37,0
+62,Female,Bihar,Urban,12906,No,Yes,No,Yes,No,No,No,No,Full,1,No,Secondary,3,Yes,National Social Assistance Programme (NSAP),20,0
+74,Male,Maharashtra,Semi-Urban,16581,No,No,Yes,Yes,No,No,Yes,No,None,5,Yes,Primary,34,Yes,State Senior Citizen Pension Scheme,49,0
+60,Female,Madhya Pradesh,Rural,7008,Yes,Yes,Yes,No,Yes,Yes,No,No,Partial,4,No,Graduate,22,Yes,Varishtha Pension Bima Yojana,82,1
+84,Male,Gujarat,Semi-Urban,8694,No,Yes,Yes,No,No,Yes,Yes,No,None,1,Yes,Primary,35,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),33,0
+72,Male,Rajasthan,Urban,3107,No,Yes,Yes,No,No,No,Yes,No,Full,5,No,Secondary,5,No,State Senior Citizen Pension Scheme,100,1
+75,Female,Madhya Pradesh,Urban,19574,Yes,Yes,Yes,No,No,No,Yes,No,None,2,No,Primary,13,No,National Social Assistance Programme (NSAP),80,1
+72,Male,Madhya Pradesh,Urban,15715,No,Yes,Yes,Yes,No,No,No,Yes,Partial,1,No,Secondary,6,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),16,0
+83,Female,Kerala,Rural,15510,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,None,0,Yes,Illiterate,32,Yes,Varishtha Pension Bima Yojana,100,1
+72,Female,Maharashtra,Urban,23727,No,No,Yes,Yes,No,Yes,Yes,No,Partial,1,Yes,Primary,31,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),88,1
+74,Female,Tamil Nadu,Rural,1438,No,No,No,Yes,No,Yes,No,No,None,0,No,Graduate,8,Yes,State Senior Citizen Pension Scheme,58,1
+80,Male,Gujarat,Semi-Urban,689,Yes,Yes,Yes,No,No,No,No,No,Full,2,Yes,Secondary,12,No,State Senior Citizen Pension Scheme,100,1
+76,Male,Gujarat,Rural,5297,Yes,No,No,Yes,No,Yes,Yes,No,Full,1,No,Secondary,10,Yes,State Senior Citizen Pension Scheme,67,1
+62,Male,Gujarat,Rural,20446,No,Yes,Yes,Yes,No,No,No,No,Partial,2,Yes,Primary,6,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),8,0
+80,Male,Madhya Pradesh,Semi-Urban,15654,Yes,No,Yes,Yes,No,Yes,Yes,No,None,2,Yes,Secondary,27,No,Rashtriya Vayoshri Yojana,55,1
+66,Male,Kerala,Semi-Urban,6598,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Full,1,No,Primary,26,Yes,State Senior Citizen Pension Scheme,57,1
+74,Female,Rajasthan,Rural,7026,No,Yes,Yes,Yes,No,Yes,No,No,None,0,No,Illiterate,14,Yes,Rashtriya Vayoshri Yojana,12,0
+73,Male,West Bengal,Urban,14046,Yes,No,No,No,Yes,Yes,Yes,No,Partial,0,Yes,Secondary,34,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),47,0
+76,Female,Rajasthan,Rural,19328,Yes,Yes,Yes,Yes,No,No,No,No,Partial,2,Yes,Primary,12,Yes,Varishtha Pension Bima Yojana,92,1
+71,Female,Bihar,Urban,17716,No,No,Yes,No,No,Yes,Yes,Yes,Partial,2,Yes,Primary,18,No,Varishtha Pension Bima Yojana,52,1
+74,Male,Rajasthan,Urban,9376,No,Yes,Yes,Yes,Yes,Yes,Yes,No,None,3,No,Primary,18,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),41,0
+69,Female,Rajasthan,Urban,594,No,Yes,No,Yes,No,No,Yes,No,Full,3,Yes,Primary,23,No,Annapurna Scheme,44,0
+72,Female,Bihar,Rural,8486,No,Yes,Yes,No,No,Yes,No,No,None,0,No,Primary,1,No,Varishtha Pension Bima Yojana,56,1
+68,Male,Tamil Nadu,Rural,3851,No,No,Yes,No,No,No,Yes,Yes,Full,4,Yes,Primary,20,No,Rashtriya Vayoshri Yojana,36,0
+84,Male,Rajasthan,Rural,20927,No,Yes,No,No,No,Yes,No,No,Partial,0,Yes,Illiterate,3,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),44,0
+82,Male,Bihar,Semi-Urban,3684,Yes,Yes,Yes,Yes,No,Yes,No,No,Partial,3,Yes,Primary,23,Yes,Varishtha Pension Bima Yojana,70,1
+75,Male,Kerala,Urban,6259,Yes,No,Yes,Yes,No,No,No,No,Partial,4,No,Illiterate,11,Yes,State Senior Citizen Pension Scheme,46,0
+79,Male,Kerala,Urban,9388,No,Yes,Yes,No,No,Yes,No,No,None,4,Yes,Secondary,15,No,State Senior Citizen Pension Scheme,73,1
+81,Male,Kerala,Urban,17384,No,No,No,No,No,Yes,Yes,Yes,Partial,3,Yes,Primary,16,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),35,0
+77,Female,Madhya Pradesh,Urban,4522,No,No,No,No,No,Yes,No,No,Full,2,Yes,Illiterate,24,No,National Social Assistance Programme (NSAP),11,0
+69,Female,Maharashtra,Rural,12721,No,No,Yes,No,Yes,Yes,Yes,No,Full,5,No,Primary,20,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),13,0
+78,Male,Kerala,Rural,9054,Yes,Yes,Yes,Yes,No,No,Yes,No,None,0,No,Primary,29,No,Senior Citizen Savings Scheme (SCSS),93,1
+62,Female,Kerala,Semi-Urban,9305,No,No,Yes,Yes,No,Yes,No,Yes,None,4,No,Primary,4,No,National Social Assistance Programme (NSAP),29,0
+65,Male,Gujarat,Semi-Urban,4111,Yes,Yes,No,Yes,No,Yes,Yes,Yes,Partial,2,No,Secondary,25,No,Varishtha Pension Bima Yojana,41,0
+81,Female,Uttar Pradesh,Semi-Urban,19423,Yes,Yes,Yes,Yes,No,No,Yes,No,None,1,Yes,Illiterate,16,No,Varishtha Pension Bima Yojana,75,1
+71,Male,Rajasthan,Rural,20955,No,Yes,Yes,No,No,No,No,No,Full,1,Yes,Primary,15,No,Varishtha Pension Bima Yojana,67,1
+76,Female,Gujarat,Semi-Urban,23438,Yes,No,Yes,No,No,Yes,No,No,None,3,Yes,Illiterate,27,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),72,1
+61,Female,Rajasthan,Rural,10426,No,Yes,Yes,Yes,No,Yes,Yes,No,Partial,2,Yes,Illiterate,26,No,Annapurna Scheme,26,0
+83,Female,Karnataka,Rural,14984,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Partial,5,No,Graduate,4,Yes,Varishtha Pension Bima Yojana,91,1
+61,Female,Tamil Nadu,Urban,23707,No,Yes,No,Yes,No,No,Yes,Yes,Partial,3,Yes,Illiterate,18,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),9,0
+60,Female,Uttar Pradesh,Rural,15846,Yes,Yes,Yes,Yes,No,No,No,Yes,Partial,4,No,Secondary,19,No,National Social Assistance Programme (NSAP),69,1
+77,Male,West Bengal,Semi-Urban,12703,No,No,Yes,No,Yes,Yes,No,No,Full,5,No,Primary,8,Yes,State Senior Citizen Pension Scheme,61,1
+77,Female,Maharashtra,Urban,2410,Yes,No,Yes,Yes,Yes,No,Yes,No,Partial,4,Yes,Graduate,20,Yes,National Social Assistance Programme (NSAP),69,1
+83,Female,Maharashtra,Rural,11155,No,No,Yes,No,No,No,No,No,Full,0,Yes,Illiterate,4,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),62,1
+82,Female,Madhya Pradesh,Urban,13404,No,Yes,Yes,Yes,Yes,No,No,No,None,5,No,Illiterate,21,Yes,Varishtha Pension Bima Yojana,100,1
+79,Female,Karnataka,Urban,8303,No,No,Yes,Yes,No,No,Yes,No,None,5,Yes,Graduate,26,No,Senior Citizen Savings Scheme (SCSS),100,1
+77,Male,Bihar,Semi-Urban,5095,Yes,Yes,No,Yes,No,No,No,No,None,5,No,Graduate,32,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),57,1
+72,Female,Madhya Pradesh,Urban,2317,Yes,Yes,Yes,No,No,No,No,No,Full,2,No,Illiterate,20,No,National Social Assistance Programme (NSAP),87,1
+71,Male,West Bengal,Rural,442,No,No,Yes,No,No,No,No,No,None,5,Yes,Primary,34,Yes,Varishtha Pension Bima Yojana,42,0
+84,Male,Bihar,Semi-Urban,21264,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Partial,4,No,Secondary,22,No,Annapurna Scheme,68,1
+71,Male,Gujarat,Semi-Urban,6218,Yes,No,Yes,No,No,No,No,No,Full,5,Yes,Secondary,30,Yes,Senior Citizen Savings Scheme (SCSS),73,1
+83,Male,Madhya Pradesh,Rural,2358,Yes,Yes,Yes,Yes,No,Yes,No,No,Partial,1,Yes,Illiterate,32,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),99,1
+79,Male,Bihar,Urban,5543,Yes,No,Yes,Yes,No,No,Yes,No,None,1,Yes,Secondary,31,Yes,Annapurna Scheme,69,1
+82,Male,Karnataka,Rural,2234,No,No,Yes,Yes,No,No,No,No,Full,0,Yes,Illiterate,5,No,Senior Citizen Savings Scheme (SCSS),72,1
+79,Male,Madhya Pradesh,Semi-Urban,17653,Yes,Yes,No,Yes,No,No,Yes,Yes,Full,1,Yes,Secondary,39,Yes,Annapurna Scheme,74,1
+66,Male,Gujarat,Rural,14016,No,Yes,No,Yes,No,Yes,No,No,Partial,0,No,Secondary,9,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),61,1
+73,Female,Madhya Pradesh,Urban,21950,No,Yes,Yes,Yes,No,Yes,No,Yes,Full,5,No,Illiterate,15,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),100,1
+71,Male,West Bengal,Rural,2241,Yes,No,Yes,No,No,No,No,No,Partial,2,No,Illiterate,39,Yes,Rashtriya Vayoshri Yojana,68,1
+82,Female,Maharashtra,Rural,5091,Yes,Yes,No,No,No,Yes,No,No,Partial,2,No,Primary,18,No,Senior Citizen Savings Scheme (SCSS),41,0
+78,Male,Tamil Nadu,Urban,4758,No,Yes,Yes,Yes,Yes,Yes,No,No,Partial,5,No,Secondary,21,Yes,Varishtha Pension Bima Yojana,77,1
+68,Female,Rajasthan,Rural,22322,Yes,Yes,Yes,Yes,No,No,No,No,Full,4,No,Illiterate,15,Yes,Varishtha Pension Bima Yojana,90,1
+78,Male,Kerala,Rural,9472,No,Yes,No,Yes,No,No,No,No,None,2,Yes,Secondary,21,No,National Social Assistance Programme (NSAP),47,0
+62,Female,Gujarat,Semi-Urban,23634,No,No,Yes,Yes,No,No,No,No,None,2,Yes,Illiterate,5,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),90,1
+62,Male,Bihar,Urban,23289,No,Yes,Yes,Yes,No,Yes,No,No,Full,2,Yes,Primary,22,No,State Senior Citizen Pension Scheme,60,1
+66,Male,Karnataka,Urban,9740,Yes,No,Yes,Yes,Yes,Yes,No,No,None,0,Yes,Illiterate,1,Yes,National Social Assistance Programme (NSAP),68,1
+80,Female,Gujarat,Semi-Urban,19504,No,Yes,No,No,No,Yes,No,No,Full,0,Yes,Illiterate,37,No,State Senior Citizen Pension Scheme,50,1
+67,Female,Maharashtra,Semi-Urban,16108,Yes,No,Yes,Yes,No,No,Yes,Yes,Partial,0,Yes,Secondary,9,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),59,1
+60,Female,Bihar,Rural,2749,Yes,No,Yes,Yes,No,No,Yes,No,Partial,0,No,Primary,25,Yes,National Social Assistance Programme (NSAP),78,1
+73,Female,Maharashtra,Urban,8001,No,Yes,Yes,No,Yes,Yes,Yes,No,None,0,Yes,Graduate,1,No,State Senior Citizen Pension Scheme,45,0
+75,Female,Rajasthan,Rural,6659,No,Yes,Yes,Yes,No,Yes,No,No,None,0,No,Secondary,22,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),44,0
+70,Female,Madhya Pradesh,Rural,19981,No,Yes,Yes,Yes,No,No,No,No,Full,3,Yes,Primary,35,No,State Senior Citizen Pension Scheme,69,1
+69,Male,Madhya Pradesh,Rural,7385,No,Yes,No,No,No,Yes,No,No,Partial,2,Yes,Illiterate,32,No,Varishtha Pension Bima Yojana,42,0
+81,Female,West Bengal,Urban,1941,No,No,No,Yes,No,No,No,No,Partial,0,No,Primary,8,Yes,Senior Citizen Savings Scheme (SCSS),57,1
+80,Male,West Bengal,Rural,18528,No,Yes,Yes,Yes,No,No,No,Yes,None,2,No,Illiterate,33,Yes,Varishtha Pension Bima Yojana,90,1
+64,Male,Bihar,Rural,16625,No,Yes,Yes,Yes,No,Yes,Yes,No,None,1,No,Primary,20,No,National Social Assistance Programme (NSAP),44,0
+61,Female,Maharashtra,Semi-Urban,15464,Yes,Yes,Yes,No,No,No,No,Yes,Partial,1,Yes,Graduate,39,No,Rashtriya Vayoshri Yojana,49,0
+65,Female,Madhya Pradesh,Urban,16183,Yes,No,No,No,No,Yes,No,No,Partial,1,No,Illiterate,17,Yes,Rashtriya Vayoshri Yojana,40,0
+76,Male,West Bengal,Rural,12864,Yes,Yes,Yes,Yes,No,No,Yes,No,Partial,3,Yes,Primary,34,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),67,1
+64,Male,Madhya Pradesh,Rural,6364,Yes,Yes,Yes,Yes,No,Yes,No,No,Full,1,No,Primary,15,Yes,Varishtha Pension Bima Yojana,95,1
+64,Female,Kerala,Rural,13068,Yes,No,Yes,Yes,Yes,Yes,Yes,Yes,Partial,3,Yes,Graduate,20,No,Senior Citizen Savings Scheme (SCSS),100,1
+73,Male,Gujarat,Urban,5242,No,Yes,Yes,Yes,No,Yes,Yes,No,None,0,No,Illiterate,4,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),32,0
+74,Male,Uttar Pradesh,Rural,5350,No,No,No,Yes,Yes,No,Yes,No,Partial,4,Yes,Illiterate,20,Yes,Rashtriya Vayoshri Yojana,38,0
+74,Female,West Bengal,Urban,22731,Yes,Yes,No,No,No,No,No,No,Full,1,Yes,Secondary,39,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),60,1
+77,Male,West Bengal,Semi-Urban,10934,No,Yes,Yes,Yes,Yes,No,No,No,None,5,No,Primary,10,Yes,Varishtha Pension Bima Yojana,93,1
+80,Male,Gujarat,Urban,2919,No,Yes,Yes,Yes,Yes,No,Yes,No,Full,1,Yes,Primary,20,No,State Senior Citizen Pension Scheme,100,1
+79,Male,Kerala,Rural,21045,No,No,Yes,Yes,No,Yes,No,No,Partial,2,No,Secondary,15,No,Rashtriya Vayoshri Yojana,21,0
+67,Female,Madhya Pradesh,Rural,9106,No,Yes,No,Yes,Yes,Yes,No,No,None,0,Yes,Primary,5,No,National Social Assistance Programme (NSAP),42,0
+70,Male,Madhya Pradesh,Rural,21170,No,No,Yes,Yes,No,No,No,No,Partial,3,No,Illiterate,4,No,Varishtha Pension Bima Yojana,91,1
+76,Male,Karnataka,Urban,21269,No,Yes,Yes,Yes,Yes,No,Yes,No,Full,0,No,Illiterate,26,No,State Senior Citizen Pension Scheme,63,1
+69,Female,Rajasthan,Semi-Urban,2046,Yes,No,Yes,Yes,No,No,No,No,None,2,Yes,Primary,39,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),89,1
+61,Female,Madhya Pradesh,Rural,8799,No,Yes,Yes,Yes,No,No,No,No,Partial,3,No,Illiterate,35,No,National Social Assistance Programme (NSAP),29,0
+74,Female,Uttar Pradesh,Urban,2418,No,Yes,Yes,Yes,No,No,No,No,None,1,No,Graduate,37,No,Annapurna Scheme,52,1
+65,Female,Madhya Pradesh,Urban,9460,Yes,Yes,Yes,Yes,No,No,No,No,Partial,2,No,Illiterate,28,No,National Social Assistance Programme (NSAP),63,1
+61,Female,Bihar,Rural,23485,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Full,1,Yes,Illiterate,28,No,State Senior Citizen Pension Scheme,58,1
+66,Female,Kerala,Semi-Urban,15093,Yes,No,Yes,Yes,Yes,No,No,No,Partial,3,Yes,Illiterate,17,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),55,1
+83,Male,West Bengal,Urban,5023,No,Yes,Yes,Yes,No,Yes,No,No,Full,5,Yes,Secondary,30,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),65,1
+63,Male,Bihar,Rural,4787,No,No,Yes,Yes,No,No,No,No,Partial,4,No,Secondary,24,No,Rashtriya Vayoshri Yojana,31,0
+76,Male,Uttar Pradesh,Semi-Urban,23466,No,No,Yes,Yes,No,Yes,Yes,Yes,Partial,5,Yes,Primary,20,No,Annapurna Scheme,10,0
+74,Male,Tamil Nadu,Urban,6590,No,No,No,Yes,No,Yes,No,No,Full,4,No,Illiterate,3,No,Rashtriya Vayoshri Yojana,11,0
+72,Female,Gujarat,Urban,2233,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Partial,3,Yes,Primary,15,Yes,Senior Citizen Savings Scheme (SCSS),74,1
+81,Female,West Bengal,Rural,17391,Yes,Yes,Yes,Yes,No,Yes,No,No,None,1,Yes,Secondary,3,Yes,Varishtha Pension Bima Yojana,100,1
+69,Male,Tamil Nadu,Rural,6728,No,No,Yes,No,No,Yes,No,No,Partial,0,No,Illiterate,6,Yes,State Senior Citizen Pension Scheme,55,1
+76,Male,Uttar Pradesh,Urban,11157,No,No,Yes,Yes,No,Yes,No,No,Partial,2,No,Secondary,33,Yes,Annapurna Scheme,10,0
+79,Female,Maharashtra,Rural,21134,Yes,Yes,Yes,No,Yes,Yes,No,No,Full,1,Yes,Secondary,10,Yes,Varishtha Pension Bima Yojana,80,1
+77,Female,Uttar Pradesh,Urban,19008,No,No,Yes,No,No,No,Yes,No,None,4,No,Illiterate,25,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),30,0
+69,Male,Kerala,Rural,23010,No,Yes,Yes,No,No,Yes,No,No,Partial,1,No,Secondary,27,No,Annapurna Scheme,48,0
+82,Male,Uttar Pradesh,Rural,11258,No,Yes,Yes,Yes,No,Yes,No,No,None,3,Yes,Illiterate,34,Yes,Varishtha Pension Bima Yojana,100,1
+63,Female,Rajasthan,Rural,15839,No,Yes,No,Yes,Yes,Yes,No,No,Full,4,Yes,Graduate,23,Yes,Rashtriya Vayoshri Yojana,31,0
+74,Male,Maharashtra,Rural,2920,No,No,Yes,No,No,Yes,Yes,No,None,0,Yes,Secondary,25,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),26,0
+84,Male,Karnataka,Urban,23531,No,No,Yes,Yes,No,No,No,No,Full,3,Yes,Graduate,3,No,Senior Citizen Savings Scheme (SCSS),100,1
+62,Male,Bihar,Urban,10985,No,No,Yes,No,No,No,Yes,No,None,2,Yes,Primary,31,Yes,State Senior Citizen Pension Scheme,58,1
+79,Female,Rajasthan,Rural,12282,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Partial,0,No,Illiterate,33,No,Rashtriya Vayoshri Yojana,78,1
+67,Female,Gujarat,Rural,12875,No,Yes,Yes,No,Yes,Yes,No,No,Full,2,No,Primary,39,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),70,1
+72,Female,Madhya Pradesh,Rural,22399,No,No,No,Yes,Yes,Yes,No,No,Partial,0,Yes,Primary,34,Yes,National Social Assistance Programme (NSAP),12,0
+79,Male,Kerala,Semi-Urban,20827,No,Yes,No,Yes,Yes,Yes,No,Yes,Full,3,No,Illiterate,2,No,Varishtha Pension Bima Yojana,62,1
+72,Female,Uttar Pradesh,Rural,11969,No,Yes,Yes,Yes,No,No,No,No,None,4,No,Secondary,1,Yes,Annapurna Scheme,68,1
+73,Female,Kerala,Rural,8086,Yes,Yes,No,Yes,No,No,Yes,No,None,1,Yes,Primary,8,No,Senior Citizen Savings Scheme (SCSS),75,1
+81,Female,Rajasthan,Urban,7148,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Full,5,No,Illiterate,24,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),19,0
+76,Male,Rajasthan,Rural,6537,Yes,Yes,Yes,Yes,No,Yes,No,No,Full,2,Yes,Primary,31,Yes,National Social Assistance Programme (NSAP),72,1
+82,Male,Tamil Nadu,Urban,508,No,Yes,Yes,No,Yes,Yes,No,No,None,5,No,Primary,29,Yes,State Senior Citizen Pension Scheme,95,1
+73,Male,Bihar,Semi-Urban,24357,Yes,Yes,Yes,No,No,Yes,No,No,Partial,0,Yes,Graduate,26,No,Annapurna Scheme,65,1
+82,Female,Karnataka,Rural,14937,Yes,No,Yes,Yes,No,Yes,No,No,None,1,Yes,Primary,10,Yes,State Senior Citizen Pension Scheme,45,0
+63,Female,Tamil Nadu,Semi-Urban,21033,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,None,0,No,Secondary,19,No,National Social Assistance Programme (NSAP),66,1
+67,Male,West Bengal,Semi-Urban,15285,No,No,No,Yes,Yes,Yes,Yes,No,Full,5,No,Illiterate,31,Yes,Senior Citizen Savings Scheme (SCSS),83,1
+78,Female,Uttar Pradesh,Semi-Urban,14520,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Full,0,No,Primary,36,No,Senior Citizen Savings Scheme (SCSS),85,1
+80,Male,Bihar,Rural,4441,Yes,No,No,Yes,No,No,No,No,Partial,1,No,Illiterate,8,No,Senior Citizen Savings Scheme (SCSS),55,1
+69,Male,Kerala,Urban,2872,No,Yes,Yes,Yes,No,No,No,No,Full,2,Yes,Illiterate,21,No,Annapurna Scheme,43,0
+61,Male,West Bengal,Semi-Urban,8632,No,Yes,Yes,Yes,No,No,No,No,Partial,5,No,Primary,15,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),99,1
+76,Male,Kerala,Rural,15436,No,Yes,Yes,Yes,No,Yes,No,No,None,3,Yes,Secondary,16,No,National Social Assistance Programme (NSAP),31,0
+72,Male,Gujarat,Semi-Urban,307,Yes,Yes,No,Yes,Yes,Yes,No,No,Partial,4,Yes,Secondary,24,Yes,Senior Citizen Savings Scheme (SCSS),57,1
+75,Male,West Bengal,Urban,732,No,No,Yes,No,No,Yes,No,No,Full,4,Yes,Illiterate,10,No,State Senior Citizen Pension Scheme,87,1
+79,Female,Kerala,Rural,5594,No,No,Yes,Yes,No,No,No,No,Full,1,No,Primary,31,No,Rashtriya Vayoshri Yojana,5,0
+71,Male,Uttar Pradesh,Urban,18222,No,Yes,Yes,No,No,Yes,No,No,Full,5,No,Primary,13,No,Annapurna Scheme,28,0
+77,Male,Kerala,Semi-Urban,12523,No,No,Yes,Yes,Yes,Yes,Yes,No,None,5,No,Graduate,9,No,State Senior Citizen Pension Scheme,49,0
+84,Female,Madhya Pradesh,Rural,8951,No,Yes,No,No,No,Yes,No,No,None,4,Yes,Primary,20,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),47,0
+64,Female,Tamil Nadu,Urban,3405,Yes,No,Yes,Yes,No,No,Yes,No,Partial,4,No,Illiterate,25,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),61,1
+62,Female,Madhya Pradesh,Rural,21458,No,No,Yes,No,Yes,Yes,No,No,Partial,0,Yes,Primary,9,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),70,1
+77,Female,Gujarat,Rural,11150,No,No,Yes,Yes,Yes,Yes,No,Yes,None,5,No,Illiterate,19,No,Senior Citizen Savings Scheme (SCSS),81,1
+67,Male,Bihar,Semi-Urban,10777,No,No,Yes,No,Yes,Yes,No,No,Partial,1,No,Graduate,25,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),74,1
+80,Male,Gujarat,Urban,18512,Yes,Yes,Yes,Yes,No,No,No,No,Full,0,Yes,Primary,19,No,Rashtriya Vayoshri Yojana,44,0
+76,Female,Uttar Pradesh,Semi-Urban,20558,No,No,Yes,Yes,Yes,Yes,Yes,No,None,4,Yes,Primary,17,No,Rashtriya Vayoshri Yojana,54,1
+65,Male,Kerala,Rural,11535,Yes,No,Yes,Yes,No,No,No,No,Partial,5,No,Secondary,18,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),64,1
+61,Male,Bihar,Semi-Urban,23279,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Full,5,No,Graduate,38,Yes,State Senior Citizen Pension Scheme,65,1
+76,Male,Maharashtra,Semi-Urban,23694,No,No,Yes,Yes,No,Yes,Yes,Yes,None,4,No,Secondary,21,No,Senior Citizen Savings Scheme (SCSS),88,1
+76,Male,Kerala,Urban,3683,No,Yes,Yes,Yes,No,No,No,No,Full,0,No,Illiterate,20,No,State Senior Citizen Pension Scheme,100,1
+64,Male,Rajasthan,Urban,6959,No,Yes,No,Yes,No,No,Yes,No,Partial,3,No,Illiterate,24,Yes,National Social Assistance Programme (NSAP),35,0
+82,Male,West Bengal,Rural,6448,Yes,Yes,Yes,Yes,Yes,No,Yes,No,None,4,Yes,Primary,22,Yes,Annapurna Scheme,100,1
+73,Male,Tamil Nadu,Semi-Urban,9345,No,No,Yes,Yes,No,No,No,Yes,None,1,No,Secondary,14,Yes,Annapurna Scheme,40,0
+76,Male,Gujarat,Rural,5454,No,No,Yes,Yes,Yes,Yes,No,Yes,Full,5,Yes,Primary,30,No,Varishtha Pension Bima Yojana,80,1
+67,Male,Karnataka,Rural,1375,No,Yes,Yes,Yes,No,Yes,Yes,Yes,Full,5,No,Graduate,35,Yes,National Social Assistance Programme (NSAP),48,0
+70,Male,Madhya Pradesh,Rural,1217,No,No,Yes,Yes,No,Yes,No,Yes,Partial,4,Yes,Graduate,38,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),47,0
+60,Male,Kerala,Semi-Urban,19622,No,No,Yes,Yes,No,No,No,No,None,5,No,Primary,3,No,National Social Assistance Programme (NSAP),32,0
+72,Male,Madhya Pradesh,Urban,23071,No,No,Yes,Yes,Yes,No,No,No,None,0,No,Illiterate,10,No,Varishtha Pension Bima Yojana,76,1
+82,Female,Uttar Pradesh,Rural,21755,No,Yes,Yes,No,No,No,No,No,Full,0,No,Illiterate,8,Yes,State Senior Citizen Pension Scheme,78,1
+68,Female,Rajasthan,Rural,14619,Yes,Yes,Yes,No,Yes,Yes,No,No,Partial,1,No,Primary,31,Yes,Annapurna Scheme,81,1
+73,Male,Maharashtra,Rural,4905,Yes,No,No,Yes,Yes,No,No,Yes,Full,2,No,Illiterate,7,Yes,Senior Citizen Savings Scheme (SCSS),48,0
+60,Female,Maharashtra,Rural,14503,No,Yes,Yes,Yes,No,No,No,No,Partial,4,No,Illiterate,13,No,Varishtha Pension Bima Yojana,75,1
+81,Female,Gujarat,Rural,23603,No,No,Yes,No,No,No,No,No,Partial,4,No,Primary,20,No,Varishtha Pension Bima Yojana,66,1
+84,Female,Karnataka,Urban,5839,No,No,Yes,No,No,No,Yes,Yes,None,4,No,Illiterate,19,No,Annapurna Scheme,47,0
+82,Female,Karnataka,Urban,11240,No,No,Yes,No,No,No,No,Yes,None,1,Yes,Primary,28,No,Rashtriya Vayoshri Yojana,15,0
+84,Male,Uttar Pradesh,Semi-Urban,13992,No,Yes,Yes,No,Yes,No,No,No,Full,1,Yes,Primary,32,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),84,1
+76,Female,Tamil Nadu,Urban,20122,No,Yes,No,Yes,No,Yes,No,No,Partial,2,No,Illiterate,33,Yes,Senior Citizen Savings Scheme (SCSS),70,1
+64,Male,Uttar Pradesh,Rural,24795,No,No,Yes,No,No,Yes,No,No,Partial,2,No,Secondary,8,Yes,Annapurna Scheme,6,0
+78,Male,Madhya Pradesh,Urban,10620,No,Yes,Yes,Yes,Yes,No,Yes,No,Partial,1,Yes,Illiterate,3,No,Senior Citizen Savings Scheme (SCSS),90,1
+73,Male,Rajasthan,Rural,21470,No,Yes,Yes,No,No,No,No,No,Partial,0,Yes,Secondary,34,No,Varishtha Pension Bima Yojana,68,1
+78,Female,Kerala,Semi-Urban,19004,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Partial,1,Yes,Primary,34,No,State Senior Citizen Pension Scheme,68,1
+62,Male,Karnataka,Rural,19180,Yes,No,Yes,Yes,No,No,No,No,Partial,5,No,Illiterate,7,No,Varishtha Pension Bima Yojana,93,1
+79,Male,Madhya Pradesh,Rural,23212,No,Yes,No,No,No,Yes,Yes,No,Partial,4,Yes,Illiterate,20,Yes,Senior Citizen Savings Scheme (SCSS),52,1
+60,Female,Madhya Pradesh,Rural,16302,No,No,Yes,Yes,No,No,Yes,No,None,3,Yes,Primary,11,Yes,Annapurna Scheme,25,0
+68,Female,Uttar Pradesh,Rural,15244,No,Yes,No,No,Yes,Yes,Yes,No,Partial,2,Yes,Illiterate,38,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),44,0
+70,Male,Rajasthan,Urban,10049,Yes,Yes,Yes,Yes,Yes,Yes,No,No,Full,0,Yes,Illiterate,14,No,Rashtriya Vayoshri Yojana,82,1
+81,Female,Rajasthan,Semi-Urban,1013,Yes,Yes,No,Yes,No,No,No,No,Partial,2,No,Illiterate,19,No,National Social Assistance Programme (NSAP),88,1
+82,Female,Kerala,Rural,1982,No,No,Yes,Yes,No,Yes,No,No,Partial,0,Yes,Secondary,37,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),61,1
+63,Male,West Bengal,Urban,10789,No,Yes,No,Yes,No,No,No,Yes,None,3,Yes,Primary,7,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),13,0
+72,Female,Maharashtra,Semi-Urban,6751,Yes,No,Yes,No,Yes,No,No,No,None,0,Yes,Illiterate,22,No,State Senior Citizen Pension Scheme,56,1
+77,Female,Tamil Nadu,Urban,21116,No,Yes,Yes,Yes,Yes,No,No,No,Full,5,No,Secondary,35,No,State Senior Citizen Pension Scheme,78,1
+62,Female,Kerala,Rural,14448,Yes,No,Yes,Yes,Yes,Yes,Yes,No,Full,1,No,Illiterate,7,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),85,1
+68,Male,Madhya Pradesh,Semi-Urban,11459,Yes,No,No,No,No,No,No,Yes,Full,3,No,Illiterate,2,Yes,National Social Assistance Programme (NSAP),47,0
+82,Female,Kerala,Urban,8611,No,No,No,No,Yes,Yes,Yes,No,Partial,5,Yes,Primary,14,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),13,0
+76,Female,Karnataka,Rural,5234,Yes,No,Yes,Yes,Yes,No,No,No,Partial,3,No,Primary,1,Yes,Rashtriya Vayoshri Yojana,79,1
+60,Male,Tamil Nadu,Rural,18864,No,Yes,Yes,Yes,Yes,No,No,No,Partial,2,No,Primary,37,Yes,National Social Assistance Programme (NSAP),27,0
+82,Male,Karnataka,Rural,5650,Yes,No,Yes,Yes,No,No,Yes,No,Partial,5,No,Illiterate,31,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),71,1
+82,Male,Bihar,Rural,22144,Yes,No,No,No,No,Yes,No,No,Partial,2,Yes,Primary,34,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),60,1
+74,Female,West Bengal,Rural,18261,Yes,No,Yes,Yes,Yes,No,No,No,Partial,0,Yes,Primary,32,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),84,1
+70,Female,Gujarat,Semi-Urban,22429,Yes,Yes,No,Yes,Yes,Yes,No,No,None,4,No,Primary,30,No,National Social Assistance Programme (NSAP),83,1
+79,Female,West Bengal,Urban,9979,No,Yes,Yes,No,No,Yes,No,Yes,Full,0,Yes,Illiterate,18,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),28,0
+75,Male,Bihar,Urban,8691,No,Yes,Yes,Yes,No,No,Yes,No,Full,0,No,Illiterate,23,No,Varishtha Pension Bima Yojana,93,1
+65,Female,Madhya Pradesh,Rural,3815,No,No,Yes,No,No,No,Yes,No,Partial,2,No,Graduate,37,Yes,Varishtha Pension Bima Yojana,46,0
+78,Female,Maharashtra,Semi-Urban,11156,No,No,Yes,Yes,Yes,No,No,No,Partial,4,No,Primary,18,Yes,Senior Citizen Savings Scheme (SCSS),94,1
+64,Male,Rajasthan,Urban,973,No,Yes,Yes,No,No,Yes,Yes,No,Partial,4,No,Primary,23,Yes,Varishtha Pension Bima Yojana,44,0
+84,Male,Bihar,Rural,2599,Yes,No,Yes,Yes,No,Yes,Yes,No,Partial,5,No,Primary,21,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),57,1
+60,Female,West Bengal,Semi-Urban,11782,Yes,Yes,Yes,No,No,No,Yes,No,None,1,Yes,Illiterate,21,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),60,1
+71,Female,Bihar,Urban,20660,Yes,Yes,Yes,Yes,No,No,No,No,Full,5,No,Secondary,13,Yes,Rashtriya Vayoshri Yojana,52,1
+64,Male,West Bengal,Urban,15613,Yes,No,Yes,Yes,No,No,No,Yes,Partial,0,No,Primary,23,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),39,0
+74,Female,Bihar,Rural,10559,No,No,Yes,No,Yes,Yes,No,Yes,Partial,3,Yes,Secondary,32,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),22,0
+72,Female,West Bengal,Urban,13553,No,No,No,Yes,No,No,Yes,No,None,4,No,Secondary,20,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),67,1
+62,Male,Karnataka,Urban,4536,Yes,No,Yes,No,Yes,No,No,Yes,Partial,1,No,Secondary,27,No,National Social Assistance Programme (NSAP),55,1
+62,Female,Tamil Nadu,Semi-Urban,16129,No,Yes,Yes,Yes,No,No,Yes,No,Full,4,No,Illiterate,28,Yes,Varishtha Pension Bima Yojana,91,1
+78,Female,Rajasthan,Rural,11913,No,Yes,No,Yes,No,No,No,No,None,5,No,Primary,20,No,Rashtriya Vayoshri Yojana,6,0
+68,Male,Tamil Nadu,Semi-Urban,10220,No,Yes,Yes,Yes,No,No,Yes,Yes,Full,3,Yes,Graduate,2,Yes,Senior Citizen Savings Scheme (SCSS),100,1
+69,Male,Madhya Pradesh,Rural,1737,No,No,Yes,No,Yes,Yes,Yes,Yes,Partial,5,No,Graduate,36,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),42,0
+71,Female,Bihar,Semi-Urban,20581,Yes,No,Yes,Yes,No,No,No,Yes,Full,4,No,Primary,17,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),84,1
+75,Female,Kerala,Urban,17633,Yes,Yes,Yes,Yes,No,Yes,No,No,Full,1,No,Primary,5,No,Annapurna Scheme,72,1
+65,Female,Uttar Pradesh,Rural,20328,No,Yes,Yes,Yes,No,No,No,No,Partial,2,No,Primary,4,No,Varishtha Pension Bima Yojana,90,1
+84,Male,West Bengal,Semi-Urban,15534,No,Yes,Yes,Yes,Yes,No,No,No,Partial,4,No,Graduate,7,No,Varishtha Pension Bima Yojana,76,1
+76,Male,Karnataka,Rural,11651,No,Yes,Yes,Yes,No,Yes,No,No,Partial,1,No,Illiterate,23,Yes,Annapurna Scheme,45,0
+68,Male,West Bengal,Rural,19897,No,Yes,Yes,No,No,No,No,Yes,None,4,No,Illiterate,11,No,Senior Citizen Savings Scheme (SCSS),57,1
+72,Male,Madhya Pradesh,Rural,20239,No,Yes,Yes,No,Yes,No,No,No,Full,3,No,Secondary,17,No,State Senior Citizen Pension Scheme,66,1
+63,Male,Karnataka,Semi-Urban,6621,No,No,Yes,Yes,No,Yes,No,No,Partial,4,No,Secondary,21,Yes,Varishtha Pension Bima Yojana,94,1
+76,Male,West Bengal,Rural,21288,No,No,Yes,Yes,Yes,Yes,No,No,None,1,Yes,Illiterate,17,No,National Social Assistance Programme (NSAP),21,0
+60,Female,Tamil Nadu,Semi-Urban,14620,Yes,No,Yes,Yes,No,No,No,No,None,1,No,Secondary,32,Yes,Rashtriya Vayoshri Yojana,51,1
+60,Female,Tamil Nadu,Rural,925,Yes,Yes,Yes,Yes,No,Yes,Yes,No,None,0,Yes,Primary,4,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),88,1
+79,Female,West Bengal,Urban,14662,No,No,No,Yes,No,Yes,No,No,Partial,5,No,Secondary,21,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),20,0
+70,Female,Bihar,Rural,6073,No,Yes,Yes,No,No,No,Yes,Yes,Full,3,Yes,Secondary,20,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),19,0
+66,Male,Karnataka,Rural,21524,Yes,No,No,No,No,No,No,No,Partial,3,Yes,Secondary,5,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),45,0
+70,Female,Gujarat,Rural,11091,No,No,Yes,Yes,No,Yes,Yes,No,Partial,4,No,Illiterate,30,Yes,Annapurna Scheme,31,0
+68,Female,Gujarat,Rural,22679,No,Yes,Yes,Yes,No,No,No,Yes,Partial,5,No,Illiterate,28,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),83,1
+63,Female,West Bengal,Semi-Urban,19290,No,No,No,Yes,No,Yes,Yes,No,Full,0,No,Illiterate,29,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),7,0
+65,Female,Madhya Pradesh,Rural,21184,Yes,No,No,Yes,No,No,No,No,Full,1,Yes,Primary,33,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),55,1
+62,Male,Kerala,Rural,4412,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Full,2,No,Secondary,4,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),41,0
+60,Female,Maharashtra,Urban,6501,Yes,No,No,Yes,Yes,Yes,Yes,Yes,None,0,No,Secondary,16,Yes,Rashtriya Vayoshri Yojana,66,1
+63,Female,Madhya Pradesh,Rural,10897,Yes,No,Yes,Yes,No,No,No,No,None,3,Yes,Primary,23,No,Senior Citizen Savings Scheme (SCSS),100,1
+71,Female,Gujarat,Rural,16959,No,Yes,Yes,Yes,Yes,No,No,No,Full,1,Yes,Illiterate,34,No,Annapurna Scheme,36,0
+81,Male,Rajasthan,Urban,8796,No,No,No,Yes,Yes,Yes,Yes,No,None,0,No,Primary,32,Yes,State Senior Citizen Pension Scheme,38,0
+61,Female,Tamil Nadu,Urban,7750,Yes,Yes,Yes,Yes,Yes,Yes,Yes,No,Full,5,No,Secondary,38,No,Rashtriya Vayoshri Yojana,74,1
+65,Male,Kerala,Rural,10224,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Partial,5,No,Primary,19,No,Annapurna Scheme,82,1
+84,Female,Tamil Nadu,Urban,20344,No,Yes,Yes,No,No,No,No,No,None,3,Yes,Graduate,17,Yes,Annapurna Scheme,67,1
+66,Male,Tamil Nadu,Rural,18814,Yes,No,Yes,No,No,Yes,Yes,Yes,Full,3,No,Secondary,31,Yes,Annapurna Scheme,58,1
+68,Male,Gujarat,Semi-Urban,15346,Yes,Yes,Yes,Yes,Yes,No,No,No,None,1,No,Secondary,9,No,National Social Assistance Programme (NSAP),76,1
+79,Female,Rajasthan,Rural,23055,No,Yes,Yes,Yes,No,No,Yes,No,Partial,2,Yes,Graduate,34,No,Senior Citizen Savings Scheme (SCSS),100,1
+73,Male,Gujarat,Semi-Urban,3571,No,No,Yes,Yes,No,No,No,No,Partial,4,Yes,Illiterate,26,Yes,Annapurna Scheme,29,0
+79,Male,Kerala,Rural,12056,Yes,No,Yes,Yes,Yes,Yes,No,Yes,None,2,No,Illiterate,31,No,Varishtha Pension Bima Yojana,76,1
+70,Male,Maharashtra,Urban,185,Yes,No,No,Yes,No,No,No,No,Partial,3,No,Graduate,5,Yes,State Senior Citizen Pension Scheme,70,1
+75,Female,Bihar,Rural,6952,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Full,0,Yes,Graduate,4,Yes,Annapurna Scheme,60,1
+84,Female,West Bengal,Urban,20080,No,Yes,Yes,Yes,Yes,No,No,No,Partial,1,Yes,Primary,9,No,Rashtriya Vayoshri Yojana,43,0
+62,Female,Bihar,Rural,24558,Yes,Yes,Yes,Yes,No,Yes,Yes,No,None,1,No,Illiterate,13,Yes,Varishtha Pension Bima Yojana,95,1
+65,Male,West Bengal,Rural,6294,Yes,No,Yes,Yes,No,No,No,No,None,0,No,Illiterate,29,Yes,State Senior Citizen Pension Scheme,59,1
+80,Male,Bihar,Rural,1504,No,No,Yes,Yes,No,No,No,No,Partial,0,Yes,Secondary,37,Yes,National Social Assistance Programme (NSAP),37,0
+69,Female,Karnataka,Semi-Urban,15628,Yes,No,Yes,Yes,No,Yes,No,No,None,1,No,Illiterate,11,No,State Senior Citizen Pension Scheme,51,1
+66,Male,Kerala,Rural,11284,No,No,Yes,Yes,Yes,No,Yes,No,Partial,1,Yes,Illiterate,12,No,National Social Assistance Programme (NSAP),8,0
+63,Female,Maharashtra,Urban,13616,No,Yes,Yes,Yes,No,No,No,No,Full,0,Yes,Illiterate,34,No,National Social Assistance Programme (NSAP),29,0
+79,Female,Madhya Pradesh,Semi-Urban,6409,No,No,Yes,No,No,No,Yes,No,None,3,Yes,Illiterate,13,Yes,Annapurna Scheme,52,1
+60,Male,West Bengal,Rural,12964,Yes,No,Yes,Yes,No,Yes,No,Yes,None,3,No,Primary,2,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),57,1
+67,Male,Tamil Nadu,Rural,22984,No,Yes,No,Yes,No,No,No,No,None,4,Yes,Primary,3,Yes,Annapurna Scheme,67,1
+77,Female,Maharashtra,Urban,1046,No,Yes,Yes,No,Yes,No,Yes,No,Full,3,No,Secondary,9,No,State Senior Citizen Pension Scheme,100,1
+73,Male,Maharashtra,Semi-Urban,16795,Yes,Yes,Yes,No,Yes,Yes,No,No,Full,1,No,Graduate,22,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),68,1
+73,Female,West Bengal,Rural,9600,No,Yes,Yes,Yes,No,No,Yes,No,Partial,0,Yes,Secondary,29,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),84,1
+65,Female,Gujarat,Rural,5560,Yes,Yes,Yes,Yes,Yes,No,No,No,Partial,4,No,Illiterate,19,No,Varishtha Pension Bima Yojana,92,1
+69,Male,Rajasthan,Urban,6816,Yes,No,Yes,Yes,No,Yes,Yes,Yes,Partial,3,Yes,Illiterate,2,No,Varishtha Pension Bima Yojana,75,1
+61,Female,Uttar Pradesh,Urban,9465,Yes,No,Yes,No,No,Yes,No,No,None,4,No,Illiterate,38,No,Varishtha Pension Bima Yojana,66,1
+71,Male,Gujarat,Rural,10694,No,No,No,No,No,No,No,No,Full,4,No,Secondary,4,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),9,0
+80,Female,Karnataka,Rural,24274,No,No,No,Yes,No,Yes,No,No,None,2,Yes,Secondary,35,Yes,Varishtha Pension Bima Yojana,81,1
+74,Male,Uttar Pradesh,Rural,21741,Yes,Yes,No,Yes,No,No,No,Yes,Partial,1,Yes,Primary,17,No,National Social Assistance Programme (NSAP),73,1
+79,Male,Bihar,Rural,5565,No,Yes,Yes,Yes,No,No,No,Yes,Full,2,Yes,Primary,13,No,National Social Assistance Programme (NSAP),28,0
+83,Male,Rajasthan,Semi-Urban,23032,No,Yes,Yes,Yes,Yes,Yes,No,No,Partial,0,Yes,Primary,18,Yes,State Senior Citizen Pension Scheme,78,1
+81,Male,Madhya Pradesh,Urban,9412,Yes,No,Yes,Yes,Yes,No,No,No,None,1,No,Primary,7,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),69,1
+73,Female,Karnataka,Semi-Urban,18713,Yes,Yes,Yes,Yes,No,No,No,No,Partial,1,Yes,Primary,15,No,National Social Assistance Programme (NSAP),63,1
+79,Male,Kerala,Rural,10830,Yes,Yes,Yes,Yes,No,No,No,No,Full,3,No,Primary,24,Yes,Rashtriya Vayoshri Yojana,45,0
+66,Female,Gujarat,Urban,23699,Yes,No,Yes,Yes,No,Yes,Yes,No,Partial,5,Yes,Graduate,7,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),53,1
+66,Male,Madhya Pradesh,Urban,335,Yes,No,Yes,Yes,No,Yes,No,No,Full,2,Yes,Illiterate,17,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),70,1
+61,Male,West Bengal,Semi-Urban,21771,No,No,Yes,Yes,Yes,Yes,Yes,No,Partial,0,No,Secondary,19,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),0,0
+81,Male,Gujarat,Semi-Urban,22251,Yes,Yes,No,Yes,Yes,No,No,No,Full,4,Yes,Illiterate,23,No,Rashtriya Vayoshri Yojana,79,1
+73,Male,Madhya Pradesh,Rural,3708,Yes,Yes,No,No,No,Yes,No,No,Partial,1,Yes,Illiterate,37,Yes,Senior Citizen Savings Scheme (SCSS),38,0
+68,Female,Tamil Nadu,Rural,3369,Yes,No,No,Yes,No,Yes,Yes,No,Partial,5,Yes,Graduate,26,No,National Social Assistance Programme (NSAP),84,1
+67,Male,Karnataka,Semi-Urban,10130,No,No,Yes,No,No,No,Yes,No,Partial,0,Yes,Illiterate,37,No,State Senior Citizen Pension Scheme,46,0
+77,Male,Madhya Pradesh,Rural,24136,Yes,Yes,Yes,Yes,No,Yes,No,No,None,1,Yes,Primary,36,No,National Social Assistance Programme (NSAP),67,1
+65,Male,West Bengal,Semi-Urban,23430,Yes,Yes,No,Yes,No,Yes,No,No,Partial,4,No,Illiterate,32,Yes,Annapurna Scheme,57,1
+76,Male,Maharashtra,Urban,17489,Yes,Yes,Yes,No,Yes,No,Yes,No,None,5,No,Primary,13,Yes,Senior Citizen Savings Scheme (SCSS),64,1
+71,Male,Maharashtra,Rural,23451,Yes,Yes,Yes,Yes,No,Yes,No,No,None,1,No,Primary,23,No,Varishtha Pension Bima Yojana,90,1
+81,Female,Karnataka,Urban,665,No,No,No,No,No,No,No,No,Full,0,Yes,Primary,13,No,National Social Assistance Programme (NSAP),36,0
+81,Male,Rajasthan,Rural,1935,No,No,No,Yes,No,No,No,No,None,0,No,Graduate,31,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),41,0
+74,Male,Rajasthan,Rural,16073,Yes,No,No,Yes,Yes,Yes,Yes,No,None,0,No,Graduate,32,No,Annapurna Scheme,80,1
+84,Male,Uttar Pradesh,Semi-Urban,19121,No,No,Yes,No,No,Yes,Yes,Yes,None,3,No,Primary,6,Yes,National Social Assistance Programme (NSAP),33,0
+68,Male,Karnataka,Urban,22669,No,Yes,No,Yes,Yes,Yes,Yes,No,Full,5,No,Illiterate,21,Yes,Senior Citizen Savings Scheme (SCSS),74,1
+77,Female,Maharashtra,Semi-Urban,14367,Yes,Yes,Yes,Yes,Yes,No,Yes,No,None,3,Yes,Secondary,2,No,Varishtha Pension Bima Yojana,80,1
+84,Male,Gujarat,Urban,1443,No,No,No,No,Yes,Yes,Yes,No,Full,5,No,Secondary,11,Yes,Annapurna Scheme,22,0
+79,Male,West Bengal,Semi-Urban,13262,Yes,Yes,Yes,Yes,No,No,Yes,No,Full,2,No,Primary,25,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),100,1
+80,Male,West Bengal,Urban,21912,Yes,Yes,No,Yes,No,No,No,No,Partial,0,No,Primary,24,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),65,1
+69,Male,West Bengal,Semi-Urban,21321,No,No,Yes,Yes,Yes,No,No,No,Full,1,No,Secondary,18,Yes,State Senior Citizen Pension Scheme,62,1
+71,Female,Tamil Nadu,Rural,13572,Yes,No,Yes,Yes,Yes,No,Yes,No,Partial,2,Yes,Primary,8,No,Senior Citizen Savings Scheme (SCSS),97,1
+60,Female,Kerala,Rural,19675,Yes,Yes,Yes,Yes,No,Yes,No,No,Full,5,No,Illiterate,8,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),49,0
+70,Male,Bihar,Semi-Urban,15629,No,No,Yes,Yes,No,No,No,No,None,2,No,Secondary,26,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),92,1
+79,Female,Bihar,Urban,16212,No,No,Yes,Yes,Yes,No,No,Yes,Partial,5,Yes,Illiterate,25,No,State Senior Citizen Pension Scheme,61,1
+73,Female,Kerala,Semi-Urban,23762,No,Yes,Yes,No,No,No,No,Yes,Partial,3,No,Primary,10,No,Rashtriya Vayoshri Yojana,0,0
+64,Male,Madhya Pradesh,Urban,11861,Yes,Yes,Yes,Yes,No,No,No,No,Partial,0,No,Illiterate,9,No,Senior Citizen Savings Scheme (SCSS),99,1
+76,Female,West Bengal,Rural,19257,No,No,Yes,Yes,No,No,No,No,Partial,2,No,Illiterate,11,Yes,Rashtriya Vayoshri Yojana,12,0
+74,Female,Tamil Nadu,Rural,20948,No,Yes,No,No,No,Yes,No,No,Full,1,No,Graduate,17,No,State Senior Citizen Pension Scheme,55,1
+70,Male,Uttar Pradesh,Rural,2534,Yes,Yes,Yes,Yes,No,No,No,No,Partial,1,Yes,Primary,30,No,National Social Assistance Programme (NSAP),98,1
+84,Female,Tamil Nadu,Urban,763,No,No,No,No,No,No,No,Yes,None,5,Yes,Graduate,1,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),43,0
+75,Female,Gujarat,Rural,22143,Yes,Yes,Yes,No,Yes,No,No,No,Partial,4,No,Secondary,22,Yes,Senior Citizen Savings Scheme (SCSS),61,1
+83,Female,Karnataka,Rural,12713,No,Yes,Yes,Yes,No,No,No,No,Full,2,Yes,Illiterate,33,Yes,State Senior Citizen Pension Scheme,60,1
+64,Female,Maharashtra,Rural,22282,No,Yes,Yes,Yes,No,No,No,Yes,Partial,3,No,Primary,27,No,Senior Citizen Savings Scheme (SCSS),85,1
+60,Male,Gujarat,Rural,3963,No,Yes,No,Yes,No,Yes,No,No,Partial,3,No,Graduate,18,No,Annapurna Scheme,29,0
+72,Female,Kerala,Semi-Urban,14602,Yes,Yes,Yes,No,No,Yes,No,No,Partial,5,No,Secondary,3,Yes,Varishtha Pension Bima Yojana,65,1
+71,Male,Bihar,Urban,7172,No,Yes,Yes,Yes,No,No,Yes,No,Partial,4,No,Secondary,28,Yes,State Senior Citizen Pension Scheme,65,1
+79,Female,Tamil Nadu,Semi-Urban,21983,No,Yes,Yes,Yes,No,Yes,No,No,None,1,No,Secondary,5,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),31,0
+70,Female,Gujarat,Rural,5831,Yes,Yes,Yes,Yes,No,Yes,Yes,No,None,2,Yes,Primary,6,Yes,Senior Citizen Savings Scheme (SCSS),100,1
+79,Male,Karnataka,Urban,1545,Yes,Yes,Yes,Yes,No,Yes,Yes,No,None,0,No,Illiterate,21,No,Senior Citizen Savings Scheme (SCSS),61,1
+75,Female,Rajasthan,Rural,7699,No,Yes,Yes,Yes,Yes,No,No,No,Partial,0,Yes,Graduate,39,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),22,0
+67,Female,Maharashtra,Rural,2297,Yes,No,No,Yes,Yes,Yes,Yes,No,Full,5,No,Primary,35,No,National Social Assistance Programme (NSAP),74,1
+71,Male,West Bengal,Urban,22098,Yes,No,Yes,Yes,No,Yes,No,Yes,Full,4,Yes,Illiterate,39,Yes,National Social Assistance Programme (NSAP),44,0
+66,Male,Tamil Nadu,Rural,23145,No,Yes,Yes,Yes,No,Yes,No,No,Full,5,No,Illiterate,14,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),85,1
+60,Female,Kerala,Rural,19077,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Partial,1,Yes,Illiterate,27,Yes,National Social Assistance Programme (NSAP),71,1
+80,Male,Karnataka,Urban,4692,No,No,No,Yes,No,Yes,No,Yes,Full,5,Yes,Graduate,17,Yes,Rashtriya Vayoshri Yojana,24,0
+66,Female,Rajasthan,Rural,24151,No,No,Yes,Yes,Yes,Yes,Yes,No,None,2,Yes,Illiterate,12,No,Senior Citizen Savings Scheme (SCSS),98,1
+84,Female,Maharashtra,Semi-Urban,1573,No,No,Yes,Yes,Yes,No,Yes,Yes,None,5,Yes,Primary,25,Yes,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),49,0
+84,Male,Bihar,Rural,11701,No,No,Yes,Yes,No,Yes,Yes,No,None,4,Yes,Illiterate,36,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),97,1
+78,Female,Madhya Pradesh,Rural,11946,No,No,Yes,No,No,Yes,No,Yes,Partial,5,No,Primary,34,No,Senior Citizen Savings Scheme (SCSS),56,1
+60,Female,Karnataka,Urban,1606,No,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Partial,1,No,Primary,22,Yes,Senior Citizen Savings Scheme (SCSS),55,1
+73,Male,Karnataka,Semi-Urban,9315,Yes,No,Yes,Yes,No,No,No,No,Full,5,No,Graduate,35,No,National Social Assistance Programme (NSAP),43,0
+65,Male,Maharashtra,Urban,21855,Yes,Yes,Yes,Yes,No,No,No,No,Full,5,No,Secondary,29,No,State Senior Citizen Pension Scheme,76,1
+64,Female,Kerala,Semi-Urban,15758,No,Yes,Yes,Yes,No,No,No,Yes,None,1,No,Illiterate,10,Yes,Senior Citizen Savings Scheme (SCSS),87,1
+64,Female,Tamil Nadu,Rural,1256,No,No,Yes,Yes,No,Yes,No,No,Full,1,Yes,Primary,3,Yes,Annapurna Scheme,6,0
+74,Male,Tamil Nadu,Semi-Urban,6761,Yes,No,Yes,Yes,No,No,No,Yes,None,5,Yes,Secondary,12,No,State Senior Citizen Pension Scheme,54,1
+66,Female,West Bengal,Semi-Urban,9243,Yes,Yes,Yes,Yes,No,No,No,No,Partial,3,No,Secondary,6,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),63,1
+76,Male,Maharashtra,Rural,18485,Yes,Yes,Yes,Yes,No,No,No,No,None,3,Yes,Primary,4,Yes,National Social Assistance Programme (NSAP),75,1
+65,Female,Bihar,Rural,22728,No,Yes,Yes,Yes,Yes,Yes,Yes,No,None,3,No,Secondary,8,No,Senior Citizen Savings Scheme (SCSS),82,1
+60,Male,Kerala,Rural,11055,No,Yes,Yes,Yes,No,No,No,Yes,Full,0,Yes,Illiterate,27,No,Varishtha Pension Bima Yojana,93,1
+66,Male,West Bengal,Urban,2415,No,No,Yes,No,No,Yes,No,No,None,3,Yes,Secondary,5,No,Rashtriya Vayoshri Yojana,26,0
+69,Male,Kerala,Urban,18462,No,Yes,Yes,Yes,No,No,No,No,Full,4,No,Primary,22,Yes,Annapurna Scheme,31,0
+71,Female,Madhya Pradesh,Urban,19615,No,No,Yes,Yes,Yes,No,Yes,No,Partial,2,No,Primary,10,No,State Senior Citizen Pension Scheme,47,0
+79,Female,Tamil Nadu,Rural,2981,No,No,Yes,Yes,No,No,Yes,Yes,Partial,1,Yes,Illiterate,34,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),50,1
+78,Male,Bihar,Urban,19028,No,No,No,Yes,No,Yes,No,Yes,None,5,No,Primary,39,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),61,1
+71,Female,Madhya Pradesh,Rural,4059,Yes,No,Yes,Yes,No,No,No,Yes,Partial,3,No,Secondary,14,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),51,1
+84,Female,Gujarat,Semi-Urban,13979,Yes,Yes,No,Yes,Yes,No,Yes,No,Full,4,Yes,Illiterate,15,No,Varishtha Pension Bima Yojana,65,1
+60,Female,West Bengal,Rural,21899,No,Yes,Yes,No,No,No,No,No,Full,3,No,Secondary,4,No,Rashtriya Vayoshri Yojana,16,0
+72,Female,Karnataka,Semi-Urban,1093,No,Yes,No,No,No,No,No,No,Partial,5,No,Secondary,18,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),48,0
+64,Male,Rajasthan,Rural,23226,No,Yes,No,Yes,Yes,Yes,No,No,None,0,Yes,Illiterate,25,No,Senior Citizen Savings Scheme (SCSS),84,1
+67,Male,Madhya Pradesh,Urban,17835,No,No,Yes,No,No,No,Yes,Yes,Partial,5,No,Primary,35,No,State Senior Citizen Pension Scheme,49,0
+71,Male,Tamil Nadu,Rural,5587,Yes,Yes,Yes,No,No,No,Yes,No,Full,0,No,Primary,37,No,National Social Assistance Programme (NSAP),71,1
+77,Female,Bihar,Rural,11862,No,Yes,Yes,Yes,No,No,No,No,None,2,Yes,Illiterate,20,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),44,0
+69,Male,Madhya Pradesh,Urban,11114,Yes,Yes,No,Yes,No,Yes,No,No,None,4,Yes,Illiterate,7,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),85,1
+64,Female,West Bengal,Rural,10232,Yes,Yes,Yes,Yes,No,No,No,Yes,None,2,No,Illiterate,27,No,State Senior Citizen Pension Scheme,65,1
+65,Female,Rajasthan,Urban,8210,No,Yes,Yes,No,No,No,No,Yes,Full,5,No,Illiterate,30,No,Varishtha Pension Bima Yojana,51,1
+65,Female,Tamil Nadu,Rural,18226,No,No,Yes,No,No,No,No,Yes,Partial,2,No,Primary,26,Yes,Senior Citizen Savings Scheme (SCSS),64,1
+65,Female,Tamil Nadu,Urban,970,Yes,Yes,Yes,Yes,No,No,Yes,No,Full,4,Yes,Illiterate,2,Yes,Varishtha Pension Bima Yojana,77,1
+77,Male,Tamil Nadu,Rural,597,No,Yes,Yes,Yes,No,Yes,No,Yes,Full,2,Yes,Secondary,3,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),56,1
+65,Male,Uttar Pradesh,Urban,23175,No,No,Yes,No,Yes,Yes,No,No,None,4,No,Primary,22,No,National Social Assistance Programme (NSAP),32,0
+69,Male,Bihar,Urban,21485,Yes,Yes,Yes,Yes,No,Yes,No,No,Full,1,No,Secondary,3,Yes,Varishtha Pension Bima Yojana,100,1
+77,Male,Maharashtra,Rural,13403,No,No,Yes,Yes,No,Yes,No,No,Partial,2,No,Illiterate,27,Yes,National Social Assistance Programme (NSAP),14,0
+68,Male,Rajasthan,Rural,4599,Yes,Yes,Yes,Yes,Yes,No,Yes,No,Partial,5,No,Primary,5,Yes,National Social Assistance Programme (NSAP),64,1
+76,Female,Maharashtra,Semi-Urban,1713,No,No,Yes,Yes,No,No,No,No,None,2,No,Illiterate,12,No,Senior Citizen Savings Scheme (SCSS),72,1
+71,Male,Tamil Nadu,Urban,2869,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Partial,0,No,Illiterate,23,Yes,State Senior Citizen Pension Scheme,100,1
+65,Female,Gujarat,Rural,9600,Yes,Yes,Yes,Yes,Yes,No,No,No,None,5,No,Secondary,10,No,Annapurna Scheme,94,1
+79,Female,Tamil Nadu,Rural,16383,No,Yes,Yes,Yes,No,No,No,Yes,Full,1,No,Illiterate,36,Yes,Annapurna Scheme,35,0
+63,Male,Uttar Pradesh,Urban,22817,Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,None,1,Yes,Illiterate,7,Yes,Rashtriya Vayoshri Yojana,78,1
+73,Female,Gujarat,Urban,22211,No,No,Yes,Yes,No,Yes,No,No,None,5,No,Primary,25,No,Rashtriya Vayoshri Yojana,16,0
+75,Female,Madhya Pradesh,Urban,11817,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Full,3,Yes,Primary,38,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),66,1
+64,Female,Tamil Nadu,Semi-Urban,19526,No,No,Yes,No,Yes,Yes,No,Yes,Full,5,No,Illiterate,12,No,National Social Assistance Programme (NSAP),22,0
+75,Female,Karnataka,Urban,19925,Yes,Yes,No,Yes,Yes,Yes,Yes,No,Full,4,No,Primary,9,Yes,Rashtriya Vayoshri Yojana,67,1
+66,Male,Gujarat,Rural,13038,No,Yes,No,Yes,No,No,No,No,Partial,3,Yes,Primary,3,No,National Social Assistance Programme (NSAP),21,0
+77,Male,Bihar,Urban,18689,No,Yes,Yes,No,No,No,No,Yes,None,3,No,Graduate,3,No,State Senior Citizen Pension Scheme,62,1
+73,Male,West Bengal,Urban,17830,No,Yes,Yes,Yes,No,Yes,No,Yes,None,4,No,Secondary,13,No,National Social Assistance Programme (NSAP),43,0
+71,Female,Kerala,Semi-Urban,5203,No,Yes,Yes,Yes,Yes,No,No,No,Full,0,No,Graduate,25,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),33,0
+84,Male,Bihar,Rural,10180,No,No,Yes,No,No,Yes,No,No,Full,0,No,Primary,6,No,Annapurna Scheme,39,0
+70,Female,Gujarat,Semi-Urban,9895,No,No,Yes,Yes,No,Yes,No,No,None,3,No,Primary,4,No,National Social Assistance Programme (NSAP),33,0
+62,Female,Uttar Pradesh,Semi-Urban,461,Yes,No,No,Yes,No,No,No,No,Full,5,No,Illiterate,25,Yes,Varishtha Pension Bima Yojana,58,1
+71,Male,Kerala,Rural,5704,No,No,Yes,Yes,No,No,Yes,No,Full,0,No,Secondary,33,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),62,1
+62,Male,Bihar,Semi-Urban,834,No,Yes,Yes,Yes,No,Yes,No,No,Partial,1,No,Primary,39,No,National Social Assistance Programme (NSAP),56,1
+82,Female,Kerala,Urban,11279,No,Yes,No,Yes,No,Yes,No,No,Partial,1,Yes,Primary,14,Yes,Senior Citizen Savings Scheme (SCSS),86,1
+60,Male,West Bengal,Rural,13722,Yes,Yes,No,No,Yes,No,No,Yes,Full,3,Yes,Illiterate,23,No,State Senior Citizen Pension Scheme,59,1
+76,Male,Bihar,Rural,14227,No,Yes,Yes,Yes,No,Yes,No,No,Partial,2,No,Secondary,5,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),94,1
+79,Female,Karnataka,Rural,7782,No,No,No,Yes,Yes,No,Yes,Yes,Full,1,No,Illiterate,12,No,State Senior Citizen Pension Scheme,30,0
+66,Male,Madhya Pradesh,Rural,4354,No,Yes,Yes,Yes,Yes,Yes,No,Yes,Full,1,No,Illiterate,11,Yes,State Senior Citizen Pension Scheme,100,1
+84,Female,Kerala,Urban,23089,No,Yes,Yes,Yes,No,No,No,No,Partial,4,No,Illiterate,23,No,Rashtriya Vayoshri Yojana,8,0
+79,Female,Karnataka,Urban,24709,No,Yes,Yes,Yes,No,Yes,Yes,No,Full,3,No,Graduate,6,Yes,Rashtriya Vayoshri Yojana,13,0
+81,Male,Bihar,Urban,11194,Yes,No,Yes,Yes,No,Yes,No,No,None,3,Yes,Primary,9,No,State Senior Citizen Pension Scheme,64,1
+80,Male,West Bengal,Urban,6487,No,Yes,Yes,Yes,Yes,Yes,No,No,Partial,2,No,Illiterate,20,Yes,Senior Citizen Savings Scheme (SCSS),93,1
+66,Female,Gujarat,Semi-Urban,17699,No,No,Yes,Yes,No,No,Yes,No,Partial,2,No,Primary,14,Yes,Varishtha Pension Bima Yojana,100,1
+76,Female,Gujarat,Urban,12466,No,No,Yes,Yes,Yes,Yes,No,No,None,3,No,Secondary,36,Yes,Annapurna Scheme,39,0
+75,Female,West Bengal,Rural,21627,Yes,No,Yes,Yes,No,Yes,No,Yes,Partial,3,No,Illiterate,29,No,Annapurna Scheme,53,1
+68,Female,Maharashtra,Urban,19639,No,Yes,Yes,No,Yes,Yes,No,Yes,None,5,No,Graduate,26,No,State Senior Citizen Pension Scheme,78,1
+78,Female,Uttar Pradesh,Rural,20447,No,Yes,Yes,Yes,No,Yes,No,No,Partial,5,Yes,Primary,35,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),31,0
+70,Female,Rajasthan,Semi-Urban,12703,No,No,Yes,Yes,No,No,No,Yes,Full,1,No,Secondary,30,No,Rashtriya Vayoshri Yojana,17,0
+81,Male,Rajasthan,Rural,788,Yes,Yes,Yes,Yes,Yes,No,No,No,None,0,Yes,Illiterate,15,No,National Social Assistance Programme (NSAP),100,1
+62,Male,Bihar,Urban,18206,Yes,Yes,Yes,Yes,No,No,Yes,No,Full,2,Yes,Illiterate,20,No,Senior Citizen Savings Scheme (SCSS),100,1
+69,Male,Rajasthan,Urban,19139,Yes,Yes,Yes,Yes,No,No,No,Yes,None,3,No,Primary,23,No,Rashtriya Vayoshri Yojana,42,0
+82,Female,West Bengal,Urban,20451,Yes,Yes,Yes,No,No,No,No,Yes,Partial,1,No,Secondary,5,Yes,Annapurna Scheme,63,1
+60,Male,Bihar,Urban,23527,No,Yes,Yes,Yes,No,Yes,Yes,No,Full,2,No,Illiterate,35,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),100,1
+64,Male,West Bengal,Urban,15640,Yes,Yes,Yes,Yes,Yes,No,No,No,None,0,No,Primary,14,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),52,1
+80,Female,Karnataka,Rural,16477,No,No,Yes,Yes,No,No,No,No,Partial,1,Yes,Illiterate,26,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),93,1
+63,Female,Madhya Pradesh,Semi-Urban,9144,No,Yes,No,No,Yes,Yes,No,Yes,Partial,1,Yes,Primary,4,No,National Social Assistance Programme (NSAP),29,0
+83,Female,West Bengal,Urban,7015,Yes,No,No,Yes,No,No,No,No,Partial,1,Yes,Primary,14,No,Rashtriya Vayoshri Yojana,33,0
+60,Male,Rajasthan,Semi-Urban,22158,Yes,Yes,Yes,Yes,No,No,No,No,Full,0,No,Illiterate,31,No,Annapurna Scheme,54,1
+72,Male,Gujarat,Urban,24271,No,Yes,Yes,No,No,Yes,No,No,Partial,0,No,Graduate,36,Yes,National Social Assistance Programme (NSAP),39,0
+64,Female,Madhya Pradesh,Semi-Urban,16128,Yes,Yes,No,Yes,Yes,No,No,No,Partial,2,Yes,Illiterate,30,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),51,1
+77,Male,Rajasthan,Semi-Urban,20502,Yes,Yes,Yes,Yes,No,No,No,No,Partial,5,No,Secondary,30,No,Varishtha Pension Bima Yojana,82,1
+65,Female,Gujarat,Semi-Urban,5204,No,No,Yes,Yes,No,No,No,Yes,None,4,Yes,Illiterate,17,Yes,National Social Assistance Programme (NSAP),27,0
+71,Female,Rajasthan,Rural,7508,No,Yes,Yes,Yes,No,Yes,No,No,Full,2,No,Primary,22,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),23,0
+75,Male,Rajasthan,Rural,12811,Yes,No,Yes,Yes,Yes,No,Yes,No,None,3,No,Illiterate,11,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),67,1
+78,Female,Rajasthan,Urban,14482,Yes,Yes,Yes,Yes,Yes,Yes,No,No,None,3,No,Primary,36,Yes,Annapurna Scheme,88,1
+78,Male,Bihar,Rural,11573,Yes,No,Yes,Yes,No,Yes,Yes,No,None,2,Yes,Primary,29,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),90,1
+63,Male,Karnataka,Rural,16192,No,Yes,Yes,Yes,No,No,No,No,Full,1,No,Illiterate,9,Yes,Senior Citizen Savings Scheme (SCSS),90,1
+61,Male,Uttar Pradesh,Urban,16149,Yes,Yes,Yes,Yes,No,Yes,No,Yes,Partial,4,Yes,Primary,8,No,Annapurna Scheme,40,0
+64,Female,Rajasthan,Urban,5442,No,Yes,Yes,Yes,No,No,Yes,No,Full,5,No,Illiterate,13,No,Rashtriya Vayoshri Yojana,15,0
+63,Female,Maharashtra,Rural,260,No,Yes,No,No,No,Yes,No,No,None,2,No,Secondary,10,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),14,0
+69,Female,Gujarat,Urban,8405,No,No,Yes,Yes,Yes,No,No,No,Partial,3,No,Illiterate,35,Yes,Rashtriya Vayoshri Yojana,47,0
+76,Female,Rajasthan,Rural,18271,Yes,No,Yes,No,Yes,No,No,No,Partial,0,No,Primary,29,Yes,Pradhan Mantri Vaya Vandana Yojana (PMVVY),81,1
+70,Male,Madhya Pradesh,Urban,15740,No,Yes,Yes,Yes,No,No,No,No,Full,1,No,Illiterate,13,Yes,Annapurna Scheme,44,0
+76,Male,Bihar,Urban,3748,No,Yes,No,No,No,No,Yes,Yes,Full,3,No,Primary,15,No,Indira Gandhi National Old Age Pension Scheme (IGNOAPS),34,0
+84,Female,Rajasthan,Rural,19650,No,No,Yes,Yes,No,Yes,No,No,Full,0,No,Illiterate,19,No,Senior Citizen Savings Scheme (SCSS),99,1
+69,Female,Madhya Pradesh,Rural,15685,No,Yes,No,No,Yes,No,Yes,No,Partial,3,Yes,Primary,25,No,Pradhan Mantri Vaya Vandana Yojana (PMVVY),35,0

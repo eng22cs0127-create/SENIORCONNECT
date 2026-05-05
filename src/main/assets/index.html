@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeniorConnect - Premium Voice-Enabled Support</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <style>
+        /* ── RESET ── */
+        *{margin:0;padding:0;box-sizing:border-box;}
+
+        /* ── CSS VARIABLES ── */
+        :root{
+          --gold:#d4af37;--dark-gold:#b8941f;--light-gold:#f5e090;
+          --navy:#1a1f3a;--deep-navy:#0f1420;
+          --white:#ffffff;--cream:#faf8f5;--gray:#f5f5f5;
+          --border:#e5e5e5;--text:#1a1a1a;--muted:#666666;
+          --emerald:#2d5f4d;--ruby:#8b1538;
+          --sh-sm:0 2px 12px rgba(0,0,0,.08);
+          --sh-md:0 4px 20px rgba(0,0,0,.12);
+          --sh-lg:0 8px 32px rgba(0,0,0,.16);
+          --sh-xl:0 12px 48px rgba(0,0,0,.20);
+        }
+
+        /* ── BODY ── */
+        body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);font-size:16px;line-height:1.6;overflow-x:hidden;}
+
+        /* ══════════════════════════════════
+           AUTH PAGE — SPLIT SCREEN
+        ══════════════════════════════════ */
+        #auth-container{min-height:100vh;display:flex;}
+
+        /* LEFT panel */
+        .auth-left{
+          flex:1.1;
+          position:relative;overflow:hidden;
+          display:flex;flex-direction:column;justify-content:flex-end;
+          padding:56px 52px;
+        }
+        .auth-left-bg{
+          position:absolute;inset:0;
+          background-image:url('https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=1200&q=85&auto=format&fit=crop');
+          background-size:cover;background-position:center top;
+          z-index:0;
+        }
+        .auth-left-overlay{
+          position:absolute;inset:0;
+          background:linear-gradient(
+            to bottom,
+            rgba(10,14,30,.08) 0%,
+            rgba(10,14,30,.15) 40%,
+            rgba(10,14,30,.72) 72%,
+            rgba(10,14,30,.88) 100%
+          );
+          z-index:1;
+        }
+        .auth-left::after{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gold),var(--light-gold),var(--gold));z-index:10;}
+        .auth-glow{position:absolute;top:8%;left:50%;transform:translateX(-50%);width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(212,175,55,.08) 0%,transparent 70%);pointer-events:none;z-index:2;}
+
+        /* Floating badges */
+        .scheme-badge{
+          position:absolute;background:rgba(255,255,255,.13);backdrop-filter:blur(14px);
+          border:1px solid rgba(212,175,55,.35);border-radius:12px;padding:10px 16px;
+          color:#fff;font-size:12.5px;font-weight:500;display:flex;align-items:center;gap:8px;
+          animation:floatUp 4s ease-in-out infinite;
+          z-index:5;white-space:nowrap;box-shadow:0 4px 20px rgba(0,0,0,.2);
+        }
+        .scheme-badge:nth-child(2){top:7%;  left:6%;  animation-delay:0s;}
+        .scheme-badge:nth-child(3){top:18%; right:5%; animation-delay:0.8s;}
+        .scheme-badge:nth-child(4){top:31%; left:4%;  animation-delay:1.6s;}
+        .scheme-badge:nth-child(5){top:44%; right:5%; animation-delay:2.4s;}
+        .scheme-badge:nth-child(6){top:57%; left:5%;  animation-delay:3.2s;}
+        .scheme-badge:nth-child(7){top:70%; right:5%; animation-delay:1.0s;}
+        .scheme-badge:nth-child(8){top:82%; left:6%;  animation-delay:2.0s;}
+        @keyframes floatUp{0%,100%{transform:translateY(0);}50%{transform:translateY(-9px);}}
+        .bdot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px var(--gold);flex-shrink:0;}
+
+        /* Human photo illustration */
+        .auth-illus{
+          position:absolute;bottom:220px;left:50%;transform:translateX(-50%);
+          width:260px;height:320px;z-index:4;
+          display:flex;align-items:flex-end;justify-content:center;
+        }
+        .auth-illus img{
+          width:100%;height:100%;object-fit:cover;object-position:top center;
+          border-radius:140px 140px 0 0;
+          filter:drop-shadow(0 20px 50px rgba(212,175,55,.18));
+          mask-image:linear-gradient(to bottom,black 70%,transparent 100%);
+          -webkit-mask-image:linear-gradient(to bottom,black 70%,transparent 100%);
+        }
+        .auth-photo-glow{
+          position:absolute;bottom:0;left:50%;transform:translateX(-50%);
+          width:220px;height:220px;border-radius:50%;
+          background:radial-gradient(circle,rgba(212,175,55,.22) 0%,transparent 70%);
+          pointer-events:none;z-index:0;
+        }
+
+        /* Left text */
+        .auth-left-text{
+          position:relative;z-index:6;
+          background:linear-gradient(to top,rgba(10,14,30,.85) 0%,rgba(10,14,30,.6) 60%,transparent 100%);
+          padding-top:28px;
+        }
+        .auth-left-text h2{
+          font-family:'Playfair Display',serif;color:#fff;
+          font-size:2.2em;font-weight:700;line-height:1.28;margin-bottom:16px;
+          background:linear-gradient(135deg,#fff 50%,var(--gold) 100%);
+          -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+        }
+        .auth-left-text p{color:rgba(255,255,255,.6);font-size:.98em;line-height:1.75;margin-bottom:28px;max-width:360px;}
+        .auth-stats{display:flex;gap:28px;flex-wrap:wrap;}
+        .astat{display:flex;flex-direction:column;gap:3px;}
+        .astat-n{color:var(--gold);font-size:1.8em;font-weight:700;font-family:'Playfair Display',serif;}
+        .astat-l{color:rgba(255,255,255,.45);font-size:.75em;text-transform:uppercase;letter-spacing:1px;}
+
+        /* RIGHT panel */
+        .auth-right{
+          flex:.9;background:#fdfcf8;
+          display:flex;align-items:center;justify-content:center;
+          padding:56px 44px;position:relative;overflow-y:auto;
+        }
+        .auth-right::before{content:'';position:absolute;top:0;left:0;bottom:0;width:1px;background:linear-gradient(180deg,transparent,rgba(212,175,55,.25),transparent);}
+        .auth-wrap{width:100%;max-width:400px;}
+
+        /* Brand */
+        .auth-brand{display:flex;align-items:center;gap:14px;margin-bottom:40px;}
+        .auth-brand-icon{
+          width:50px;height:50px;border-radius:13px;
+          background:linear-gradient(135deg,var(--navy),var(--deep-navy));
+          display:flex;align-items:center;justify-content:center;font-size:24px;
+          box-shadow:0 6px 20px rgba(26,31,58,.3);border:1px solid rgba(212,175,55,.2);
+        }
+        .auth-brand h1{font-family:'Playfair Display',serif;color:var(--navy);font-size:1.45em;font-weight:700;}
+        .auth-brand span{color:#aaa;font-size:.72em;letter-spacing:.8px;text-transform:uppercase;}
+
+        /* Form panels */
+        .auth-panel{display:none;}
+        .auth-panel.active{display:block;animation:panelIn .4s cubic-bezier(.4,0,.2,1);}
+        @keyframes panelIn{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
+        .auth-panel h2{font-family:'Playfair Display',serif;color:var(--navy);font-size:1.9em;font-weight:700;margin-bottom:5px;}
+        .auth-tag{color:#aaa;font-size:.88em;margin-bottom:30px;}
+
+        /* Fields */
+        .afield{margin-bottom:16px;}
+        .afield label{display:block;color:var(--navy);font-size:.73em;font-weight:700;text-transform:uppercase;letter-spacing:1.2px;margin-bottom:7px;}
+        .ainput-wrap{position:relative;}
+        .ainput-wrap .ficon{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:14px;pointer-events:none;}
+        .ainput-wrap input{
+          width:100%;padding:13px 14px 13px 40px;
+          font-size:14.5px;font-family:'DM Sans',sans-serif;
+          border:1.5px solid #e8e0cc;border-radius:11px;
+          background:#fff;color:var(--navy);transition:all .3s;outline:none;
+        }
+        .ainput-wrap input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.1);}
+        .ainput-wrap input::placeholder{color:#c0b8a8;}
+
+        /* Submit */
+        .abtn{
+          width:100%;padding:14.5px;margin-top:6px;
+          background:linear-gradient(135deg,var(--navy) 0%,#2d3768 100%);
+          color:#fff;border:none;border-radius:11px;
+          font-family:'DM Sans',sans-serif;font-size:15px;font-weight:700;
+          cursor:pointer;position:relative;overflow:hidden;
+          transition:all .4s;letter-spacing:.3px;
+          box-shadow:0 6px 24px rgba(26,31,58,.25);
+        }
+        .abtn::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(212,175,55,.2),transparent);transition:left .5s;}
+        .abtn:hover::before{left:100%;}
+        .abtn:hover{background:linear-gradient(135deg,var(--gold),var(--dark-gold));color:var(--deep-navy);transform:translateY(-2px);box-shadow:0 10px 32px rgba(212,175,55,.38);}
+
+        .aswitch{text-align:center;color:#aaa;font-size:.87em;margin-top:20px;}
+        .aswitch a{color:var(--gold);text-decoration:none;font-weight:700;}
+        .aswitch a:hover{text-decoration:underline;}
+
+        /* ══════════════════════════════════
+           MAIN APP
+        ══════════════════════════════════ */
+        #main-app{display:none;flex-direction:column;min-height:100vh;position:relative;}
+        #main-app.visible{display:flex;}
+
+        /* ── DYNAMIC BACKGROUND SYSTEM ── */
+        #bg-layer{position:fixed;inset:0;z-index:-1;}
+        .bg-slide{
+          position:absolute;inset:0;
+          background-size:cover;background-position:center;background-repeat:no-repeat;
+          opacity:0;transition:opacity .9s cubic-bezier(.4,0,.2,1);
+        }
+        .bg-slide.bg-active{opacity:1;}
+        .bg-home{
+          background-color:#faf8f5;
+          background-image:
+            linear-gradient(135deg,rgba(255,252,245,.55) 0%,rgba(250,244,230,.50) 100%),
+            url('https://images.unsplash.com/photo-1504439904031-93ded9f93e4e?w=1600&q=85&auto=format&fit=crop');
+          background-size:cover;
+          background-position:center 15%;
+        }
+        .bg-schemes{
+          background-color:#faf8f5;
+          background-image:
+            linear-gradient(135deg,rgba(250,248,245,.78) 0%,rgba(240,235,220,.75) 100%),
+            url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1600&q=80&auto=format&fit=crop');
+        }
+        .bg-mental{
+          background-color:#1a2e26;
+          background-image:
+            linear-gradient(135deg,rgba(15,20,32,.3) 0%,rgba(42,107,85,.2) 100%),
+            url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1600&q=80&auto=format&fit=crop');
+        }
+        .bg-assistant{
+          background-color:#f0f0ff;
+          background-image:
+            linear-gradient(135deg,rgba(248,246,255,.8) 0%,rgba(235,240,255,.76) 100%),
+            url('https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?w=1600&q=80&auto=format&fit=crop');
+        }
+        /* Active nav highlight */
+        .nav-btn.nav-active{
+          background:linear-gradient(135deg,var(--gold),var(--dark-gold));
+          color:var(--deep-navy);border-color:var(--gold);
+          box-shadow:0 6px 24px rgba(212,175,55,.4);
+        }
+        /* Glass effect on cards & nav */
+        .luxury-card{background:rgba(255,255,255,.93);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);}
+        .luxury-nav{background:rgba(255,255,255,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);}
+        .luxury-header{background:linear-gradient(135deg,rgba(26,31,58,.97),rgba(15,20,32,.97));backdrop-filter:blur(8px);}
+
+        /* Header */
+        .luxury-header{background:linear-gradient(135deg,var(--navy),var(--deep-navy));padding:28px 24px;box-shadow:var(--sh-lg);position:relative;overflow:hidden;}
+        .luxury-header::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gold),#c0c0c0,var(--gold));}
+        .header-content{max-width:1400px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;}
+        .logo-section{display:flex;align-items:center;gap:18px;}
+        .logo-icon{font-size:48px;filter:drop-shadow(0 4px 8px rgba(212,175,55,.3));}
+        .logo-text h1{
+          font-family:'Playfair Display',serif;color:#fff;font-size:2.2em;font-weight:700;margin-bottom:3px;
+          background:linear-gradient(135deg,#fff,var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+        }
+        .logo-text p{color:rgba(255,255,255,.8);font-size:1em;}
+        .logout-btn{
+          background:linear-gradient(135deg,var(--gold),var(--dark-gold));color:var(--deep-navy);
+          border:none;padding:11px 22px;border-radius:10px;cursor:pointer;
+          font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px;
+          transition:all .3s;font-family:'DM Sans',sans-serif;
+        }
+        .logout-btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(212,175,55,.38);}
+
+        /* Nav */
+        .luxury-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;background:#fff;padding:18px 20px;box-shadow:var(--sh-md);position:sticky;top:0;z-index:100;border-bottom:1px solid var(--border);}
+        .nav-btn{
+          background:linear-gradient(135deg,var(--navy),var(--deep-navy));color:#fff;
+          border:2px solid transparent;padding:14px 24px;font-size:16px;border-radius:12px;
+          cursor:pointer;transition:all .4s;font-weight:600;display:flex;align-items:center;gap:8px;
+          box-shadow:var(--sh-sm);position:relative;overflow:hidden;font-family:'DM Sans',sans-serif;
+        }
+        .nav-btn::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(212,175,55,.3),transparent);transition:left .6s;}
+        .nav-btn:hover::before{left:100%;}
+        .nav-btn:hover{transform:translateY(-3px);box-shadow:var(--sh-lg);border-color:var(--gold);}
+        .nav-icon{font-size:20px;}.nav-text{font-size:15px;}
+
+        /* Main content area */
+        .content-section{display:none;animation:fadeIn .5s ease;}
+        .content-section.active{display:block;}
+        @keyframes fadeIn{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+
+        /* Profile card — compact */
+        .luxury-card{background:#fff;border-radius:20px;box-shadow:var(--sh-md);padding:40px;position:relative;overflow:hidden;border:1px solid var(--border);}
+        .luxury-card::before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--gold),#c0c0c0,var(--gold));}
+        .profile-card{max-width:500px;margin:0 auto;padding:0;overflow:hidden;}
+        .card-header{
+          background:linear-gradient(135deg,var(--navy),var(--deep-navy));
+          padding:28px 32px 24px;position:relative;overflow:hidden;
+        }
+        .card-header::before{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),var(--light-gold),var(--gold),transparent);}
+        .card-header::after{content:'✦';position:absolute;right:26px;top:50%;transform:translateY(-50%);font-size:72px;color:rgba(212,175,55,.05);}
+        .card-header h2{
+          font-family:'Playfair Display',serif;color:#fff;font-size:1.55em;font-weight:700;margin-bottom:5px;
+          background:linear-gradient(135deg,#fff 40%,var(--gold) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+        }
+        .card-subtitle{color:rgba(255,255,255,.5);font-size:.83em;}
+        .luxury-form{padding:22px 32px 30px;display:flex;flex-direction:column;gap:15px;}
+        .form-group{display:flex;flex-direction:column;gap:6px;}
+        .luxury-label{display:flex;align-items:center;gap:7px;font-weight:700;color:var(--navy);font-size:.71em;text-transform:uppercase;letter-spacing:1.4px;}
+        .label-icon{font-size:13px;}
+        .luxury-select,.luxury-input{
+          width:100%;padding:11px 14px;font-size:14px;
+          border:1.5px solid rgba(212,175,55,.2);border-radius:9px;
+          background:#fdfcf8;color:var(--navy);font-family:'DM Sans',inherit;
+          font-weight:500;transition:all .3s;outline:none;
+        }
+        .luxury-select:focus,.luxury-input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,55,.1);background:#fff;}
+        .luxury-select:hover,.luxury-input:hover{border-color:rgba(212,175,55,.4);}
+        .luxury-btn{border:none;padding:14px 28px;font-size:15px;border-radius:11px;cursor:pointer;font-weight:700;transition:all .4s;display:flex;align-items:center;justify-content:center;gap:9px;box-shadow:var(--sh-md);position:relative;overflow:hidden;font-family:'DM Sans',sans-serif;}
+        .luxury-btn::before{content:'';position:absolute;top:50%;left:50%;width:0;height:0;border-radius:50%;background:rgba(255,255,255,.2);transform:translate(-50%,-50%);transition:width .6s,height .6s;}
+        .luxury-btn:hover::before{width:300px;height:300px;}
+        .luxury-btn-primary{background:linear-gradient(135deg,var(--gold),var(--dark-gold));color:var(--deep-navy);}
+        .luxury-btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 36px rgba(212,175,55,.45);}
+        .luxury-btn-secondary{background:linear-gradient(135deg,var(--navy),var(--deep-navy));color:#fff;}
+        .luxury-btn-secondary:hover{transform:translateY(-3px);box-shadow:var(--sh-xl);}
+        .btn-icon{font-size:18px;}.btn-text{position:relative;z-index:1;}
+
+        /* Section headers */
+        .section-header{text-align:center;margin-bottom:44px;position:relative;}
+        .section-header::after{content:'';display:block;width:52px;height:3px;background:linear-gradient(90deg,var(--gold),var(--light-gold),var(--gold));margin:12px auto 0;border-radius:2px;}
+        .section-header h2{font-family:'Playfair Display',serif;color:var(--navy);font-size:2.2em;font-weight:700;}
+        .section-subtitle{color:var(--muted);font-size:1.05em;}
+
+        /* Schemes */
+        .schemes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:26px;}
+        .scheme-card{background:#fff;border-radius:16px;padding:30px;box-shadow:var(--sh-sm);border:1px solid var(--border);transition:all .4s;position:relative;overflow:hidden;}
+        .scheme-card::before{content:'';position:absolute;top:0;left:0;width:5px;height:100%;background:linear-gradient(180deg,var(--gold),var(--dark-gold));}
+        .scheme-card:hover{transform:translateY(-8px);box-shadow:var(--sh-lg);border-color:var(--gold);}
+        .scheme-level{display:inline-block;background:linear-gradient(135deg,var(--navy),var(--deep-navy));color:#fff;padding:7px 16px;border-radius:20px;font-size:.82em;font-weight:600;margin-bottom:14px;}
+        .scheme-card h3{color:var(--navy);font-size:1.35em;margin-bottom:12px;font-weight:700;}
+        .scheme-card p{color:var(--muted);margin-bottom:18px;line-height:1.65;}
+        .scheme-link{display:inline-flex;align-items:center;gap:7px;background:linear-gradient(135deg,var(--gold),var(--dark-gold));color:var(--deep-navy);padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:600;transition:all .3s;}
+        .scheme-link:hover{transform:translateX(4px);}
+        .qr-code{margin-top:20px;padding-top:20px;border-top:1px solid var(--border);text-align:center;}
+        .qr-code p{font-size:.85em;color:var(--muted);margin-bottom:12px;}
+        .qr-code img{border:3px solid var(--border);border-radius:10px;padding:8px;background:#fff;}
+        .no-results{text-align:center;padding:70px 20px;color:var(--muted);font-size:1.2em;grid-column:1/-1;}
+
+        /* Wellbeing */
+        .mental-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;}
+        .mental-card{
+          background:#fff;border-radius:20px;padding:36px 28px 30px;text-align:center;
+          position:relative;overflow:hidden;border:1px solid rgba(212,175,55,.1);
+          box-shadow:0 6px 28px rgba(26,31,58,.07);
+          transition:all .45s cubic-bezier(.34,1.56,.64,1);
+        }
+        .mental-card::before{
+          content:'';position:absolute;top:0;left:0;right:0;height:4px;
+          background:linear-gradient(90deg,var(--gold),var(--light-gold),var(--gold));
+          transform:scaleX(0);transform-origin:left;transition:transform .45s;border-radius:20px 20px 0 0;
+        }
+        .mental-card::after{
+          content:'';position:absolute;bottom:-55px;right:-55px;
+          width:160px;height:160px;border-radius:50%;
+          background:radial-gradient(circle,rgba(212,175,55,.07) 0%,transparent 70%);
+          transition:all .45s;pointer-events:none;
+        }
+        .mental-card:hover{transform:translateY(-10px) scale(1.01);box-shadow:0 22px 56px rgba(26,31,58,.13),0 0 0 1px rgba(212,175,55,.18);}
+        .mental-card:hover::before{transform:scaleX(1);}
+        .mental-card:hover::after{bottom:-25px;right:-25px;width:210px;height:210px;}
+        .mental-icon{font-size:58px;display:block;margin-bottom:16px;filter:drop-shadow(0 4px 10px rgba(212,175,55,.15));transition:transform .5s cubic-bezier(.34,1.56,.64,1),filter .4s;line-height:1;}
+        .mental-card:hover .mental-icon{transform:scale(1.18) rotate(-7deg);filter:drop-shadow(0 8px 22px rgba(212,175,55,.38));}
+        .mental-card h3{font-family:'Playfair Display',serif;color:var(--navy);font-size:1.3em;margin-bottom:9px;font-weight:700;}
+        .mental-card p{color:#999;font-size:.88em;margin-bottom:22px;line-height:1.6;}
+        .tips-list{list-style:none;padding:0;text-align:left;}
+        .tips-list li{padding:9px 0 9px 24px;color:#666;border-bottom:1px solid rgba(212,175,55,.1);font-size:.86em;position:relative;line-height:1.5;}
+        .tips-list li:last-child{border-bottom:none;}
+        .tips-list li::before{content:'✦';position:absolute;left:0;top:11px;color:var(--gold);font-size:9px;}
+        .wb-btn{
+          background:transparent;color:var(--navy);border:1.5px solid rgba(212,175,55,.3);
+          border-radius:50px;padding:12px 24px;font-size:12.5px;font-weight:700;
+          cursor:pointer;position:relative;overflow:hidden;transition:all .38s;
+          display:flex;align-items:center;justify-content:center;gap:7px;
+          width:100%;text-transform:uppercase;letter-spacing:.8px;font-family:'DM Sans',sans-serif;
+        }
+        .wb-btn::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--gold),var(--light-gold),var(--dark-gold));opacity:0;transition:opacity .35s;z-index:0;}
+        .wb-btn:hover::after{opacity:1;}
+        .wb-btn:hover{color:var(--deep-navy);border-color:var(--gold);transform:translateY(-3px);box-shadow:0 7px 24px rgba(212,175,55,.35);}
+        .wb-btn .btn-icon,.wb-btn .btn-text{position:relative;z-index:1;}
+
+        /* Chatbot */
+        .luxury-chatbot{position:fixed;bottom:110px;right:28px;width:400px;max-height:620px;background:#fff;border-radius:22px;box-shadow:var(--sh-xl);display:flex;flex-direction:column;transition:all .4s cubic-bezier(.4,0,.2,1);z-index:1000;border:1px solid var(--border);}
+        .luxury-chatbot.chatbot-hidden{transform:translateY(calc(100% + 150px)) scale(.9);opacity:0;pointer-events:none;}
+        .chatbot-header{background:linear-gradient(135deg,var(--navy),var(--deep-navy));padding:22px;border-radius:22px 22px 0 0;display:flex;justify-content:space-between;align-items:center;position:relative;}
+        .chatbot-header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),#c0c0c0,var(--gold));}
+        .chatbot-header-content{display:flex;align-items:center;gap:12px;}
+        .chatbot-avatar{font-size:32px;}
+        .chatbot-info h3{color:#fff;font-size:1.2em;font-weight:700;margin-bottom:3px;}
+        .chatbot-status{color:rgba(255,255,255,.75);font-size:.82em;}
+        .chatbot-close{background:rgba(255,255,255,.15);border:none;color:#fff;font-size:24px;width:38px;height:38px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s;}
+        .chatbot-close:hover{background:rgba(255,255,255,.25);transform:rotate(90deg);}
+        .chat-window{flex:1;overflow-y:auto;padding:24px;max-height:460px;background:var(--gray);}
+        .chat-message{margin-bottom:18px;display:flex;flex-direction:column;animation:msgIn .3s ease-out;}
+        @keyframes msgIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+        .bot-message{align-items:flex-start;}.user-message{align-items:flex-end;}
+        .message-bubble{padding:14px 18px;border-radius:16px;max-width:85%;font-size:15px;line-height:1.6;box-shadow:var(--sh-sm);}
+        .bot-message .message-bubble{background:#fff;color:var(--text);border-bottom-left-radius:5px;border:1px solid var(--border);}
+        .user-message .message-bubble{background:linear-gradient(135deg,var(--navy),var(--deep-navy));color:#fff;border-bottom-right-radius:5px;}
+        .chat-input-area{padding:18px;border-top:1px solid var(--border);background:#fff;border-radius:0 0 22px 22px;}
+        .luxury-voice-btn{width:100%;background:linear-gradient(135deg,var(--emerald),#1f4d3a);color:#fff;border:none;padding:16px;font-size:16px;border-radius:11px;cursor:pointer;font-weight:600;transition:all .4s;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:var(--sh-md);}
+        .luxury-voice-btn:hover{transform:translateY(-2px);box-shadow:var(--sh-lg);}
+        .luxury-voice-btn.listening{background:linear-gradient(135deg,var(--ruby),#6b0f2b);animation:vPulse 1.5s infinite;}
+        @keyframes vPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.05);}}
+        .voice-icon{font-size:22px;}
+
+        /* Floating mic */
+        .floating-mic{position:fixed;bottom:28px;right:28px;width:72px;height:72px;background:linear-gradient(135deg,var(--gold),var(--dark-gold));border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:var(--sh-xl);transition:all .4s;z-index:999;border:3px solid #fff;}
+        .floating-mic:hover{transform:scale(1.14);}
+        .floating-mic.listening{background:linear-gradient(135deg,var(--ruby),#6b0f2b);animation:fPulse 1.5s infinite;}
+        @keyframes fPulse{0%,100%{box-shadow:var(--sh-xl);}50%{box-shadow:0 0 0 12px rgba(139,21,56,.3);}}
+        .floating-mic-icon{font-size:32px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.2));}
+        .floating-mic-pulse{position:absolute;width:100%;height:100%;border-radius:50%;border:3px solid var(--gold);animation:pRing 2s infinite;opacity:0;}
+        @keyframes pRing{0%{transform:scale(1);opacity:.8;}100%{transform:scale(1.5);opacity:0;}}
+
+        /* Overlays */
+        .breathing-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,rgba(26,31,58,.95),rgba(15,20,32,.95));display:flex;align-items:center;justify-content:center;z-index:2000;transition:all .4s;}
+        .breathing-overlay.overlay-hidden{opacity:0;pointer-events:none;}
+        .breathing-close{position:absolute;top:36px;right:36px;background:rgba(212,175,55,.2);border:3px solid var(--gold);color:var(--gold);font-size:36px;width:56px;height:56px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s;}
+        .breathing-close:hover{background:rgba(212,175,55,.3);transform:rotate(90deg) scale(1.1);}
+        .breathing-content{text-align:center;}
+        .breathing-circle{width:220px;height:220px;border-radius:50%;background:linear-gradient(135deg,var(--emerald),#1f4d3a);animation:breathe 6s infinite ease-in-out;box-shadow:0 0 80px rgba(45,95,77,.6),0 0 120px rgba(45,95,77,.3);margin:0 auto;}
+        @keyframes breathe{0%,100%{transform:scale(1);}50%{transform:scale(1.5);}}
+        .breathing-text{color:var(--gold);font-size:2.2em;font-weight:700;margin-top:44px;text-shadow:0 2px 20px rgba(212,175,55,.4);}
+        .breathing-instruction{color:rgba(255,255,255,.65);font-size:1.1em;margin-top:14px;}
+        .meditation-icon{font-size:110px;margin-bottom:36px;animation:gPulse 3s infinite ease-in-out;}
+        @keyframes gPulse{0%,100%{transform:scale(1);opacity:1;}50%{transform:scale(1.1);opacity:.8;}}
+
+        /* Footer */
+        .luxury-footer{background:linear-gradient(135deg,var(--navy),var(--deep-navy));color:#fff;text-align:center;padding:28px 20px;position:relative;}
+        .luxury-footer::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),#c0c0c0,var(--gold));}
+        .footer-content p{font-size:1em;margin-bottom:6px;}
+        .footer-tagline{color:rgba(255,255,255,.65);font-size:.9em;}
+
+        /* Mobile */
+        @media(max-width:960px){
+          .auth-left{display:none;}
+          .auth-right{flex:1;padding:40px 28px;}
+        }
+        @media(max-width:600px){
+          .luxury-form{padding:18px 20px 26px;}
+          .card-header{padding:22px 20px;}
+          .mental-grid{grid-template-columns:1fr;}
+          .luxury-chatbot{width:calc(100% - 36px);right:18px;}
+        }
+    </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════
+     AUTH PAGE
+═══════════════════════════ -->
+<div id="auth-container">
+
+    <!-- LEFT panel -->
+    <div class="auth-left">
+        <div class="auth-left-bg"></div>
+        <div class="auth-left-overlay"></div>
+        <div class="auth-glow"></div>
+
+        <!-- Floating scheme badges — staggered along edges -->
+        <div class="scheme-badge"><div class="bdot"></div>PM Vaya Vandana Yojana</div>
+        <div class="scheme-badge"><div class="bdot"></div>Ayushman Bharat Senior</div>
+        <div class="scheme-badge"><div class="bdot"></div>Indira Gandhi Pension</div>
+        <div class="scheme-badge"><div class="bdot"></div>Rashtriya Vayoshri Yojana</div>
+        <div class="scheme-badge"><div class="bdot"></div>Senior Citizen Savings Scheme</div>
+        <div class="scheme-badge"><div class="bdot"></div>National Pension Scheme</div>
+        <div class="scheme-badge"><div class="bdot"></div>Sandhya Suraksha Yojana</div>
+
+        <!-- Real Indian elderly photo -->
+        <div class="auth-illus">
+            <div class="auth-photo-glow"></div>
+            <img
+                    src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=520&q=85&auto=format&fit=crop"
+                    alt="Happy Indian senior citizen"
+                    onerror="this.src='https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=520&q=85&auto=format&fit=crop'"
+            />
+        </div>
+
+        <div class="auth-left-text">
+            <h2>Government Welfare<br>Made Simple for You</h2>
+            <p>Discover pension schemes, health benefits, and financial support programs for Indian senior citizens — all in one place.</p>
+            <div class="auth-stats">
+                <div class="astat"><span class="astat-n">20+</span><span class="astat-l">Schemes</span></div>
+                <div class="astat"><span class="astat-n">5</span><span class="astat-l">Languages</span></div>
+                <div class="astat"><span class="astat-n">Free</span><span class="astat-l">Always</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RIGHT panel -->
+    <div class="auth-right">
+        <div class="auth-wrap">
+            <div class="auth-brand">
+                <div class="auth-brand-icon">🏛️</div>
+                <div><h1 style="font-family:'Playfair Display',serif;color:#1a1f3a;font-size:1.45em;font-weight:700;">SeniorConnect</h1>
+                    <span style="color:#aaa;font-size:.72em;letter-spacing:.8px;text-transform:uppercase;">WELFARE PLATFORM</span></div>
+            </div>
+
+            <!-- LOGIN -->
+            <div id="login-form" class="auth-panel active">
+                <h2>Welcome Back</h2>
+                <p class="auth-tag">Sign in to your welfare dashboard</p>
+                <div class="afield">
+                    <label>Email Address</label>
+                    <div class="ainput-wrap"><span class="ficon">📧</span><input type="email" id="login-email" placeholder="Enter your email"></div>
+                </div>
+                <div class="afield">
+                    <label>Password</label>
+                    <div class="ainput-wrap"><span class="ficon">🔒</span><input type="password" id="login-password" placeholder="Enter your password"></div>
+                </div>
+                <button class="abtn" onclick="handleLogin()">Sign In →</button>
+                <p class="aswitch">New here? <a href="#" onclick="showRegisterForm();return false;">Create an account</a></p>
+            </div>
+
+            <!-- REGISTER -->
+            <div id="register-form" class="auth-panel">
+                <h2>Create Account</h2>
+                <p class="auth-tag">Join thousands of senior citizens</p>
+                <div class="afield">
+                    <label>Full Name</label>
+                    <div class="ainput-wrap"><span class="ficon">👤</span><input type="text" id="register-name" placeholder="Your full name"></div>
+                </div>
+                <div class="afield">
+                    <label>Email Address</label>
+                    <div class="ainput-wrap"><span class="ficon">📧</span><input type="email" id="register-email" placeholder="Enter your email"></div>
+                </div>
+                <div class="afield">
+                    <label>Password</label>
+                    <div class="ainput-wrap"><span class="ficon">🔒</span><input type="password" id="register-password" placeholder="Minimum 6 characters"></div>
+                </div>
+                <div class="afield">
+                    <label>Confirm Password</label>
+                    <div class="ainput-wrap"><span class="ficon">🔒</span><input type="password" id="register-confirm-password" placeholder="Confirm password"></div>
+                </div>
+                <button class="abtn" onclick="handleRegister(event)">Create Account →</button>
+                <p class="aswitch">Already registered? <a href="#" onclick="showLoginForm();return false;">Sign in here</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- END AUTH -->
+
+
+<!-- ═══════════════════════════
+     MAIN APP
+═══════════════════════════ -->
+<div id="main-app">
+
+    <!-- Dynamic background slides -->
+    <div id="bg-layer">
+        <div class="bg-slide bg-home bg-active" id="bg-home"></div>
+        <div class="bg-slide bg-schemes"        id="bg-schemes"></div>
+        <div class="bg-slide bg-mental"         id="bg-mental"></div>
+        <div class="bg-slide bg-assistant"      id="bg-assistant"></div>
+    </div>
+
+    <header class="luxury-header">
+        <div class="header-content">
+            <div class="logo-section">
+                <div class="logo-icon">🏛️</div>
+                <div class="logo-text"><h1>SeniorConnect</h1><p>Premium Voice-Enabled Support for Senior Citizens</p></div>
+            </div>
+            <button class="logout-btn" onclick="handleLogout()">🚪 Logout</button>
+        </div>
+    </header>
+
+    <nav class="luxury-nav">
+        <button class="nav-btn" onclick="navigateToSection('home')"><span class="nav-icon">🏠</span><span class="nav-text">Home</span></button>
+        <button class="nav-btn" onclick="navigateToSection('schemes')"><span class="nav-icon">📋</span><span class="nav-text">Schemes</span></button>
+        <button class="nav-btn" onclick="navigateToSection('mental')"><span class="nav-icon">🧘</span><span class="nav-text">Wellbeing</span></button>
+        <button class="nav-btn" onclick="toggleChatbot()"><span class="nav-icon">💬</span><span class="nav-text">Assistant</span></button>
+    </nav>
+
+    <main class="luxury-main">
+        <!-- HOME -->
+        <section id="home-section" class="content-section active">
+            <div class="luxury-card profile-card">
+                <div class="card-header">
+                    <h2>Your Profile Details</h2>
+                    <p class="card-subtitle">Help us find the best schemes for you</p>
+                </div>
+                <div class="luxury-form">
+                    <div class="form-group">
+                        <label for="language" class="luxury-label"><span class="label-icon">🌐</span><span>Preferred Language</span></label>
+                        <select id="language" class="luxury-select" onchange="handleLanguageChange()">
+                            <option value="en-IN">English</option>
+                            <option value="hi-IN">हिंदी (Hindi)</option>
+                            <option value="kn-IN">ಕನ್ನಡ (Kannada)</option>
+                            <option value="ta-IN">தமிழ் (Tamil)</option>
+                            <option value="te-IN">తెలుగు (Telugu)</option>
+                            <option value="ml-IN">മലയാളം (Malayalam)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="age" class="luxury-label"><span class="label-icon">👤</span><span>Your Age</span></label>
+                        <select id="age" class="luxury-select"></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="state" class="luxury-label"><span class="label-icon">📍</span><span>Your State</span></label>
+                        <select id="state" class="luxury-select"></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="income" class="luxury-label"><span class="label-icon">💰</span><span>Monthly Income (₹)</span></label>
+                        <input type="number" id="income" class="luxury-input" placeholder="Enter your monthly income" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="bplCard" class="luxury-label"><span class="label-icon">📋</span><span>BPL Card</span></label>
+                        <select id="bplCard" class="luxury-select">
+                            <option value="No">No</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="aadharLinked" class="luxury-label"><span class="label-icon">🪪</span><span>Aadhar Linked to Bank</span></label>
+                        <select id="aadharLinked" class="luxury-select">
+                            <option value="Yes">Yes</option>
+                            <option value="No">No</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="bankAccount" class="luxury-label"><span class="label-icon">🏦</span><span>Has Bank Account</span></label>
+                        <select id="bankAccount" class="luxury-select">
+                            <option value="Yes">Yes</option>
+                            <option value="No">No</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="disability" class="luxury-label"><span class="label-icon">♿</span><span>Disability</span></label>
+                        <select id="disability" class="luxury-select">
+                            <option value="No">No</option>
+                            <option value="Yes">Yes</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="familySupport" class="luxury-label"><span class="label-icon">👨‍👩‍👧</span><span>Family Support</span></label>
+                        <select id="familySupport" class="luxury-select">
+                            <option value="Partial">Partial</option>
+                            <option value="None">None</option>
+                            <option value="Full">Full</option>
+                        </select>
+                    </div>
+                    <button class="luxury-btn luxury-btn-primary" onclick="handleFindSchemes()">
+                        <span class="btn-icon">🤖</span><span class="btn-text">Find My Best Schemes (AI Ranked)</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCHEMES -->
+        <section id="schemes-section" class="content-section">
+            <div class="schemes-container">
+                <div class="section-header"><h2>Your Eligible Schemes</h2><p class="section-subtitle">Government welfare programs designed for you</p></div>
+                <div id="scheme-results" class="schemes-grid"></div>
+            </div>
+        </section>
+
+        <!-- WELLBEING -->
+        <section id="mental-section" class="content-section">
+            <div class="mental-container">
+                <div class="section-header"><h2>Mental Wellbeing Support</h2><p class="section-subtitle">Take care of your mind and spirit</p></div>
+                <div class="mental-grid">
+                    <div class="luxury-card mental-card"><div class="mental-icon">🌬️</div><h3>Guided Breathing</h3><p>Calm your mind with deep breathing</p><button class="wb-btn" onclick="startBreathingExercise()"><span class="btn-icon">▶️</span><span class="btn-text">Start Exercise</span></button></div>
+                    <div class="luxury-card mental-card"><div class="mental-icon">🧘</div><h3>Body Scan Meditation</h3><p>Relax each part of your body</p><button class="wb-btn" onclick="startBodyScanMeditation()"><span class="btn-icon">▶️</span><span class="btn-text">Start Meditation</span></button></div>
+                    <div class="luxury-card mental-card"><div class="mental-icon">💪</div><h3>Muscle Relaxation</h3><p>Release tension from your muscles</p><button class="wb-btn" onclick="startProgressiveMuscleRelaxation()"><span class="btn-icon">▶️</span><span class="btn-text">Start Exercise</span></button></div>
+                    <div class="luxury-card mental-card"><div class="mental-icon">🌸</div><h3>Guided Visualization</h3><p>Imagine peaceful, calming scenes</p><button class="wb-btn" onclick="startGuidedVisualization()"><span class="btn-icon">▶️</span><span class="btn-text">Start Visualization</span></button></div>
+                    <div class="luxury-card mental-card"><div class="mental-icon">📞</div><h3>Tele-MANAS Helpline</h3><p>24×7 Mental Health Support</p><button class="wb-btn" onclick="callTeleManas()"><span class="btn-icon">📱</span><span class="btn-text">Call 14416</span></button></div>
+                    <div class="luxury-card mental-card"><div class="mental-icon">💡</div><h3>Self-Care Tips</h3><ul class="tips-list"><li>Practice daily breathing exercises</li><li>Stay physically active</li><li>Connect with loved ones regularly</li><li>Maintain a consistent sleep schedule</li><li>Spend time in nature</li></ul></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- CHATBOT -->
+    <div id="chatbot-container" class="luxury-chatbot chatbot-hidden">
+        <div class="chatbot-header"><div class="chatbot-header-content"><div class="chatbot-avatar">🤖</div><div class="chatbot-info"><h3>SeniorConnect Assistant</h3><p class="chatbot-status">Online</p></div></div><button class="chatbot-close" onclick="toggleChatbot()">✕</button></div>
+        <div id="chat-window" class="chat-window"></div>
+        <div class="chat-input-area"><button class="luxury-voice-btn" id="voice-toggle" onclick="toggleVoiceRecognition()"><span class="voice-icon">🎤</span><span class="voice-text">Tap to Speak</span></button></div>
+    </div>
+
+    <!-- OVERLAYS -->
+    <div id="breathing-overlay" class="breathing-overlay overlay-hidden"><button class="breathing-close" onclick="stopBreathingExercise()">✕</button><div class="breathing-content"><div id="breathing-circle" class="breathing-circle"></div><p id="breathing-text" class="breathing-text">Breathe In</p><p class="breathing-instruction">Follow the circle's rhythm</p></div></div>
+    <div id="meditation-overlay" class="breathing-overlay overlay-hidden"><button class="breathing-close" onclick="stopBodyScanMeditation()">✕</button><div class="breathing-content"><div class="meditation-icon">🧘</div><p id="meditation-text" class="breathing-text">Relax your toes and feet</p><p class="breathing-instruction">Focus on each body part</p></div></div>
+    <div id="pmr-overlay" class="breathing-overlay overlay-hidden"><button class="breathing-close" onclick="stopProgressiveMuscleRelaxation()">✕</button><div class="breathing-content"><div class="meditation-icon">💪</div><p id="pmr-text" class="breathing-text">Tense your fists. Hold for 5 seconds.</p><p class="breathing-instruction">Follow the instructions</p></div></div>
+    <div id="visualization-overlay" class="breathing-overlay overlay-hidden"><button class="breathing-close" onclick="stopGuidedVisualization()">✕</button><div class="breathing-content"><div class="meditation-icon">🌸</div><p id="visualization-text" class="breathing-text">Close your eyes and breathe deeply</p><p class="breathing-instruction">Imagine the peaceful scene</p></div></div>
+
+    <div id="floating-mic" class="floating-mic" onclick="toggleVoiceRecognition()"><span class="floating-mic-icon">🎤</span><span class="floating-mic-pulse"></span></div>
+
+    <footer class="luxury-footer"><div class="footer-content"><p>© 2026 SeniorConnect - Empowering Indian Senior Citizens</p><p class="footer-tagline">Made with ❤️ for our elders</p></div></footer>
+</div>
+<!-- END MAIN APP -->
+
+
+
+<!-- All app logic is now cleanly in app.js only -->
+<script src="schema.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
